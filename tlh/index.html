@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=a2ef8235">
+  <link rel="stylesheet" href="../assets/style.css?v=4e6955f0">
   <script>
     document.documentElement.classList.add("js");
     try { var t = localStorage.getItem("labiomics-theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
@@ -602,6 +602,35 @@
       </div>
     </section>
 
+    <section id="evolucao" class="section evo" aria-labelledby="evo-title">
+      <div class="evo-rays" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="evo-head" data-reveal>
+          <p class="kicker">Theodosius Dobzhansky, 1973</p>
+          <blockquote class="evo-quote">
+            <p id="evo-title"><em>yIn choH</em> wovmoHbe'chugh, yInQeD Daq pagh yajlu'.</p>
+            <footer lang="en">“Nothing in biology makes sense except in the light of evolution.”</footer>
+          </blockquote>
+          <p class="evo-lead">yInQeD Hoch muvmoHbogh qech 'oH yIn choH'e', 'ej naDev wIta'bogh Hoch yajmoH. tlhegh wIchelDI', qun wIchel. Hoch QeDpa' Qul ghel: genome Daq nuq ghItlhpu' natural selection, drift, poH je?</p>
+        </div>
+        <svg class="evo-clado" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path class="evo-root" d="M300 0V22"/>
+            <path d="M300 22H100V90M300 22V90M300 22H500V90"/>
+          </g>
+        </svg>
+        <ol class="evo-grid">
+          <li style="--k:0"><span class="evo-n" aria-hidden="true">01</span><b>genomics 'ej mitogenomics</b><span>genome wIchelDI', Segh qun ja'; neotropical ghotI' phylogeny chenqa'moH mitogenome.</span></li>
+          <li style="--k:1"><span class="evo-n" aria-hidden="true">02</span><b>DIrar 'ej PAM mIllogh</b><span>DIrar DamI'DI', cha' tlhegh chevbogh choH 'ar DaSIm. yIn choH Sor lo'taHvIS PAM chenmoH Dayhoff.</span></li>
+          <li style="--k:2"><span class="evo-n" aria-hidden="true">03</span><b>transcriptomics</b><span>Seghmey rap gene ghomHom je Qu' 'agh; yIn choHtaHvIS, lncRNAs nom moj 'ej nom ngab.</span></li>
+          <li style="--k:3"><span class="evo-n" aria-hidden="true">04</span><b>microbiome 'ej virome</b><span>tay' choH rewbe' mach je; disbiosis 'oH ngo' rarghach QIH'e'.</span></li>
+          <li style="--k:4"><span class="evo-n" aria-hidden="true">05</span><b>resistome</b><span>antimicrobial resistance 'oH DaH natural selection'e': qo'Daq, Qel pa'Daq je.</span></li>
+          <li style="--k:5"><span class="evo-n" aria-hidden="true">06</span><b>mitochondria peptide</b><span>mitochondria velqa' NUMTs je DamuvHa'DI', mitochondria vo' nucleus Daq DNA vIHghach qun DalaD.</span></li>
+        </ol>
+        <div data-reveal><p class="ref">Dobzhansky T. Nothing in Biology Makes Sense except in the Light of Evolution. <span class="nw"><em>Am Biol Teach</em> 1973;35(3):125–129.</span> <a href="https://doi.org/10.2307/4444260" target="_blank" rel="noopener">doi:10.2307/4444260</a></p></div>
+      </div>
+    </section>
+
     <section id="oportunidades" class="section opp">
       <div class="wrap">
         <div class="section-head opp-head" data-reveal>
@@ -764,25 +793,6 @@
           <div><span class="cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><dt>ngoq poS</dt><dd><a href="https://github.com/LaBiOmicS" target="_blank" rel="noopener">github.com/LaBiOmicS</a></dd></div>
         </dl>
       </div>
-      <section class="evo" id="evolucao" aria-labelledby="evo-title" data-reveal>
-        <div class="evo-head">
-          <p class="kicker">Theodosius Dobzhansky, 1973</p>
-          <blockquote class="evo-quote">
-            <p id="evo-title"><em>yIn choH</em> wovmoHbe'chugh, yInQeD Daq pagh yajlu'.</p>
-            <footer lang="en">“Nothing in biology makes sense except in the light of evolution.”</footer>
-          </blockquote>
-          <p class="evo-lead">yInQeD Hoch muvmoHbogh qech 'oH yIn choH'e', 'ej naDev wIta'bogh Hoch yajmoH. tlhegh wIchelDI', qun wIchel. Hoch QeDpa' Qul ghel: genome Daq nuq ghItlhpu' natural selection, drift, poH je?</p>
-        </div>
-        <ol class="evo-tree">
-          <li style="--k:0"><b>genomics 'ej mitogenomics</b><span>genome wIchelDI', Segh qun ja'; neotropical ghotI' phylogeny chenqa'moH mitogenome.</span></li>
-          <li style="--k:1"><b>DIrar 'ej PAM mIllogh</b><span>DIrar DamI'DI', cha' tlhegh chevbogh choH 'ar DaSIm. yIn choH Sor lo'taHvIS PAM chenmoH Dayhoff.</span></li>
-          <li style="--k:2"><b>transcriptomics</b><span>Seghmey rap gene ghomHom je Qu' 'agh; yIn choHtaHvIS, lncRNAs nom moj 'ej nom ngab.</span></li>
-          <li style="--k:3"><b>microbiome 'ej virome</b><span>tay' choH rewbe' mach je; disbiosis 'oH ngo' rarghach QIH'e'.</span></li>
-          <li style="--k:4"><b>resistome</b><span>antimicrobial resistance 'oH DaH natural selection'e': qo'Daq, Qel pa'Daq je.</span></li>
-          <li style="--k:5"><b>mitochondria peptide</b><span>mitochondria velqa' NUMTs je DamuvHa'DI', mitochondria vo' nucleus Daq DNA vIHghach qun DalaD.</span></li>
-        </ol>
-        <p class="ref">Dobzhansky T. Nothing in Biology Makes Sense except in the Light of Evolution. <span class="nw"><em>Am Biol Teach</em> 1973;35(3):125–129.</span> <a href="https://doi.org/10.2307/4444260" target="_blank" rel="noopener">doi:10.2307/4444260</a></p>
-      </section>
       <div class="footer-inner">
         <img class="footer-emblem" src="../images/emblema-labiomics.png" srcset="../images/emblema-labiomics@2x.png 2x, ../images/emblema-labiomics@3x.png 3x" width="200" height="143" loading="lazy" decoding="async" alt="LaBiOmicS · yIn De'QeD 'ej 'omIgh QeD QeDpa'">
         <div class="footer-text">
@@ -850,6 +860,6 @@
 
   <script>window.I18N = {"ui":{"decimal":".","rotator":["yIn De'QeD","De'wI' Qub Qul","ghojmoHmeH De' teH"],"statLines":"Qul tlheghmey","statTools":"luch poS","statOpen":"ngoq poS","platforms":"jan","topics":"Qu'mey","language":"Hol","license":"chaw'","version":"mI'","projectSite":"jInmol Daq","docs":"ghItlh","engines":"QuQmey","howToRun":"chay' Qap","copyCmd":"ra' velqa'","workflow":"workflow","prevPage":"nav ret","prev":"ret","page":"nav","nextPage":"nav veb","next":"veb","of":"/","projectsNoun":"jInmolmey","workflowsNoun":"workflowmey","all":"Hoch","bothEngines":"cha' QuQ","wfSoon":"workflow wa'DIch ghoS. <a href=\"https://github.com/LaBiOmicS\" target=\"_blank\" rel=\"noopener\">LaBiOmicS GitHub<\/a> yIlegh.","aminoacids":{"A":["Ala","Alanine"],"R":["Arg","Arginine"],"N":["Asn","Asparagine"],"D":["Asp","Aspartate"],"C":["Cys","Cysteine"],"Q":["Gln","Glutamine"],"E":["Glu","Glutamate"],"G":["Gly","Glycine"],"H":["His","Histidine"],"I":["Ile","Isoleucine"],"L":["Leu","Leucine"],"K":["Lys","Lysine"],"M":["Met","Methionine"],"F":["Phe","Phenylalanine"],"P":["Pro","Proline"],"S":["Ser","Serine"],"T":["Thr","Threonine"],"W":["Trp","Tryptophan"],"Y":["Tyr","Tyrosine"],"V":["Val","Valine"],"*":["Stop","stop codon"],"X":["???","undetermined"]},"length":"tIq","bp":"bp","gcContent":"GC","codons":"codonmey","protein":"protein","codon":"codon","badSeq":"tlhegh mIgh: A, C, G, T (U ghap) yIlo', 3 nt puS","cmd":{"help":"QaH","ls":"ls","open":"legh","filter":"wIv","about":"maH","lines":"tlhegh","areas":"yoS","translate":"mugh","dna":"dna","contact":"Qum","theme":"rItlh","clear":"teq"},"catArg":{"all":"Hoch","ensino":"ghojmoH"},"help":{"ls":"jInmolmey 'ang (yIchu')","open":"jInmol 'ang","filter":"jInmolmey wIv","about":"QeDpa'","lines":"Qul tlheghmey","areas":"Qu' yoSmey","translate":"DNA → protein","dna":"tlhegh chu' chenmoH","contact":"QeDpa' Qum","theme":"wov/Hurgh choH","clear":"Qorwagh teq"},"argProject":"jInmol","aboutLine":"yIn De'QeD 'ej 'omIgh QeD QeDpa'","aboutSub":"Menegidio QeDpa' · QeD poS · chenqa'laHghach","usage":"lo':","min3":"3 nt puS","seeDogma":"yIn mIw Qorwagh yIlegh","themeIs":"rItlh:","dark":"Hurgh","light":"wov","notFoundProj":"jInmol tu'lu'be':","tryLs":"ls yInID","opening":"poSmoHlu'taH","badCat":"Segh Sovbe'lu':","filterIs":"wIvlu':","sudoDenied":"Qo'!","sudoMsg":"naDev Hoch QeD poS. sudo poQbe'lu'.","notFoundCmd":"jIyajbe':","typeHelpShort":"yIghItlh","termCmd":"ra'","typeHelpPre":"yIghItlh","typeHelpPost":"ra'mey DaleghmeH","axes":{"exatas":"mI' QeD 'ej De'wI'","biologicas":"yInQeD 'ej pIv"},"mail":{"subject":"[LaBiOmicS] {level} vIneH ({axis})","hello":"nuqneH, LaBiOmicS!\n\npongwIj ","name":"ponglIj","from":" 'oH. ","course":"ghojmoH ghom 'ej DuSaQ","interest":" vIghoj. ","axis":" vIneH; He: ","topics":"Qu' vISaHbogh: ","cv":"ghItlhwIj: ","bye":"maja'chuqjaj.\n\nQapla'!","to":"HevwI'","subj":"meq","lowerLevel":false},"copied":"velqa'lu'!","facts":["nuqneH! Mr. DNA jIH, LaBiOmicS DNA tlhegh.","3100 'uy' base cha' ghaj ghot genome.","A T je, C G je: wIchevlaHbe'!","DNA cha'puj wa'logh jIrDI', 10.5 base cha' tu'lu'.","wa' ghot cell DNA DatIqmoHchugh, 2 meter tIq.","64 codon, 20 amino acid neH. law'qu'. Dun!","wa' lam ghop 1000 bacteria Segh law' ghaj.","bIQuj DaneH'a'? Dung \"Mr. DNA tlhej yIQuj\" yIchu'!"],"isStop":"codon mev 'oH!","protReady":"protein rIn:","nothingYet":"mugh pagh.","hudCodon":"codon","hudBases":"base","hudProtein":"protein","quitGame":"Quj yImej","playGame":"Mr. DNA tlhej yIQuj","gameStart":"base yIboS! wej DaboSDI', codon vImugh.","closeMenu":"HIDjolev yISoQmoH","openMenu":"HIDjolev yIpoSmoH"},"categories":{"bio":"yIn De'QeD","ia":"Qul De'wI' Qub luch","ensino":"ghojmoH 'ej De' poS"},"projects":{"nextSSR":{"summary":"microsatellite (SSR) nom 'ej lugh wInej, MISA rap; ra' tlhegh pagh De'wI' Qorwagh Daq.","details":"A drop-in MISA replacement written in Rust, with byte-for-byte identical output in compatibility mode. Native mode finds imperfect SSRs, designs primers and checks by in silico PCR that each pair amplifies a single product. HTML report, GFF3, BED and TSV; in the browser, data is analyzed locally, with no upload.","platforms":["CLI","Browser"],"tags":["microsatellites","MISA","primers","in silico PCR","WebAssembly"],"extraLabel":"Qorwagh Daq yIQap"},"q2-periobiome":{"summary":"QIIME 2 luch: Ho' bIng 16S rRNA De' lo'taHvIS Socransky ghom disbiosis mI' je SIm.","details":"For each sample, it reports the relative abundance of the Socransky complexes, the SMDI (49-species and simplified versions), PC2014_moderate and quality-control measures, each reference traceable to the literature. Validated on 16 public 16S datasets, with an offline HTML report and group comparisons.","tags":["oral microbiome","periodontitis","16S rRNA","dysbiosis","QIIME 2"]},"academic-peer-review":{"summary":"De'wI' Qub QaHbogh QeD ghItlh nuD ghom; DevwI' nuD ghItlh je.","details":"Deterministic audit before the review (statcheck, citations and retractions via OpenAlex, FAIR, AI provenance, hidden content, journal scope). Reports in Markdown, CSV, JSON and PDF.","tags":["peer review","research integrity","OpenAlex","statcheck"]},"congress-abstract-review":{"summary":"ghom ghItlh nuD: chut wIpab, Hoch chut mI' nob, ghom vaD mI' tetlh.","details":"Independent reviewers score each rubric criterion and the plugin suggests acceptance or rejection. Useful for the scientific committee and for authors who want to review their abstract before submitting.","tags":["scientific events","rubric","call for abstracts"]},"whoqol-toolkit":{"summary":"WHO chut lo'taHvIS WHOQOL ghelmey mI', mI' boS QeD je.","details":"Supports WHOQOL-BREF, OLD, EUROHIS-QOL 8, HIV, SRPB, DIS and WHOQOL-100. Produces APA tables, figures and a methods and results draft from a tested, deterministic Python package.","tags":["quality of life","psychometrics","WHOQOL-BREF","MCP"]},"HumaninFinder":{"summary":"mitogenome, contig, nucleus genome je Daq Humanin SHLP1-6 je wISam 'ej wIper.","details":"Locates each peptide by its position in the MT-RNR2 gene with HMM profiles, telling mitochondrial copies apart from NUMTs. Available on PyPI, as a Docker container and as a browser app.","platforms":["CLI","PyPI","Container","Browser"],"tags":["mitochondrial peptides","MT-RNR2","HMM","genomics"],"extraLabel":"Qorwagh Daq yIQap"},"EpiDados":{"summary":"pIv, epidemiology, De'QeD je ghojmoHmeH DATASUS De' teH.","details":"Interprofessional case studies (veterinary medicine, medicine, nursing, pharmacy, dentistry) and datasets ready for scikit-learn. Updated monthly via GitHub Actions and validated against TabNet.","platforms":["Website","AI-ready datasets"],"tags":["DATASUS","One Health","epidemiology","machine learning"]},"humaninFlow":{"summary":"Humanin SHLP1-6 je wInej, wa' mitogenome vo' ghot ghom naQ Daq.","details":"Brings HumaninFinder to Nextflow DSL2 and Snakemake: validates the input FASTA files, parallelizes on a workstation or HPC cluster and cross-references the peptides found with the samples' clinical and epidemiological metadata.","tags":["mitochondrial peptides","MT-RNR2","HPC","population genomics"]}}};</script>
   <script src="../assets/projects.js?v=95763254"></script>
-  <script src="../assets/app.js?v=29ac534f"></script>
+  <script src="../assets/app.js?v=5632a720"></script>
 </body>
 </html>

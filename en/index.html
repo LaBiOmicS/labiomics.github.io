@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=a2ef8235">
+  <link rel="stylesheet" href="../assets/style.css?v=4e6955f0">
   <script>
     document.documentElement.classList.add("js");
     try { var t = localStorage.getItem("labiomics-theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
@@ -602,6 +602,35 @@
       </div>
     </section>
 
+    <section id="evolucao" class="section evo" aria-labelledby="evo-title">
+      <div class="evo-rays" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="evo-head" data-reveal>
+          <p class="kicker">Theodosius Dobzhansky, 1973</p>
+          <blockquote class="evo-quote">
+            <p id="evo-title">Nothing in biology makes sense except in the light of <em>evolution</em>.</p>
+            <footer lang="en">“Nothing in biology makes sense except in the light of evolution.”</footer>
+          </blockquote>
+          <p class="evo-lead">Evolution is the theory that unifies biology, and it is what gives meaning to everything we do here. Comparing sequences means comparing histories: at heart, every analysis in the lab asks what natural selection, drift and time have written into genomes.</p>
+        </div>
+        <svg class="evo-clado" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path class="evo-root" d="M300 0V22"/>
+            <path d="M300 22H100V90M300 22V90M300 22H500V90"/>
+          </g>
+        </svg>
+        <ol class="evo-grid">
+          <li style="--k:0"><span class="evo-n" aria-hidden="true">01</span><b>Genomics and mitogenomics</b><span>Compared genomes tell the history of species, and mitogenomes rebuild the phylogeny of Neotropical fish.</span></li>
+          <li style="--k:1"><span class="evo-n" aria-hidden="true">02</span><b>Alignments and PAM matrices</b><span>Scoring an alignment means estimating how many mutations separate two sequences. Dayhoff built the PAM matrices from evolutionary trees.</span></li>
+          <li style="--k:2"><span class="evo-n" aria-hidden="true">03</span><b>Transcriptomics</b><span>Genes and networks conserved across species point to function; lncRNAs appear and vanish quickly over evolutionary time.</span></li>
+          <li style="--k:3"><span class="evo-n" aria-hidden="true">04</span><b>Microbiome and virome</b><span>Hosts and microbes coevolve, and dysbiosis is an imbalance in that ancient relationship.</span></li>
+          <li style="--k:4"><span class="evo-n" aria-hidden="true">05</span><b>Resistome</b><span>Antimicrobial resistance is natural selection happening right now, in real time, in the environment and in the clinic.</span></li>
+          <li style="--k:5"><span class="evo-n" aria-hidden="true">06</span><b>Mitochondrial peptides</b><span>Telling mitochondrial copies apart from NUMTs means reading the history of DNA transfer from the mitochondrion to the nucleus.</span></li>
+        </ol>
+        <div data-reveal><p class="ref">Dobzhansky T. Nothing in Biology Makes Sense except in the Light of Evolution. <span class="nw"><em>Am Biol Teach</em> 1973;35(3):125–129.</span> <a href="https://doi.org/10.2307/4444260" target="_blank" rel="noopener">doi:10.2307/4444260</a></p></div>
+      </div>
+    </section>
+
     <section id="oportunidades" class="section opp">
       <div class="wrap">
         <div class="section-head opp-head" data-reveal>
@@ -764,25 +793,6 @@
           <div><span class="cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><dt>Open source</dt><dd><a href="https://github.com/LaBiOmicS" target="_blank" rel="noopener">github.com/LaBiOmicS</a></dd></div>
         </dl>
       </div>
-      <section class="evo" id="evolucao" aria-labelledby="evo-title" data-reveal>
-        <div class="evo-head">
-          <p class="kicker">Theodosius Dobzhansky, 1973</p>
-          <blockquote class="evo-quote">
-            <p id="evo-title">Nothing in biology makes sense except in the light of <em>evolution</em>.</p>
-            <footer lang="en">“Nothing in biology makes sense except in the light of evolution.”</footer>
-          </blockquote>
-          <p class="evo-lead">Evolution is the theory that unifies biology, and it is what gives meaning to everything we do here. Comparing sequences means comparing histories: at heart, every analysis in the lab asks what natural selection, drift and time have written into genomes.</p>
-        </div>
-        <ol class="evo-tree">
-          <li style="--k:0"><b>Genomics and mitogenomics</b><span>Compared genomes tell the history of species, and mitogenomes rebuild the phylogeny of Neotropical fish.</span></li>
-          <li style="--k:1"><b>Alignments and PAM matrices</b><span>Scoring an alignment means estimating how many mutations separate two sequences. Dayhoff built the PAM matrices from evolutionary trees.</span></li>
-          <li style="--k:2"><b>Transcriptomics</b><span>Genes and networks conserved across species point to function; lncRNAs appear and vanish quickly over evolutionary time.</span></li>
-          <li style="--k:3"><b>Microbiome and virome</b><span>Hosts and microbes coevolve, and dysbiosis is an imbalance in that ancient relationship.</span></li>
-          <li style="--k:4"><b>Resistome</b><span>Antimicrobial resistance is natural selection happening right now, in real time, in the environment and in the clinic.</span></li>
-          <li style="--k:5"><b>Mitochondrial peptides</b><span>Telling mitochondrial copies apart from NUMTs means reading the history of DNA transfer from the mitochondrion to the nucleus.</span></li>
-        </ol>
-        <p class="ref">Dobzhansky T. Nothing in Biology Makes Sense except in the Light of Evolution. <span class="nw"><em>Am Biol Teach</em> 1973;35(3):125–129.</span> <a href="https://doi.org/10.2307/4444260" target="_blank" rel="noopener">doi:10.2307/4444260</a></p>
-      </section>
       <div class="footer-inner">
         <img class="footer-emblem" src="../images/emblema-labiomics.png" srcset="../images/emblema-labiomics@2x.png 2x, ../images/emblema-labiomics@3x.png 3x" width="200" height="143" loading="lazy" decoding="async" alt="LaBiOmicS · Laboratory of Bioinformatics and Omics Sciences">
         <div class="footer-text">
@@ -850,6 +860,6 @@
 
   <script>window.I18N = {"ui":{"decimal":".","rotator":["bioinformatics","AI-assisted scientific review","teaching with real data"],"statLines":"Research lines","statTools":"Open tools","statOpen":"Open source","platforms":"Platforms","topics":"Topics","language":"Language","license":"License","version":"Version","projectSite":"Project site","docs":"Documentation","engines":"Engines","howToRun":"How to run","copyCmd":"Copy command","workflow":"Workflow","prevPage":"Previous page","prev":"Previous","page":"Page","nextPage":"Next page","next":"Next","of":"of","projectsNoun":"projects","workflowsNoun":"workflows","all":"All","bothEngines":"On both engines","wfSoon":"The first workflows are on their way. Follow along on <a href=\"https://github.com/LaBiOmicS\" target=\"_blank\" rel=\"noopener\">LaBiOmicS on GitHub<\/a>.","aminoacids":{"A":["Ala","Alanine"],"R":["Arg","Arginine"],"N":["Asn","Asparagine"],"D":["Asp","Aspartate"],"C":["Cys","Cysteine"],"Q":["Gln","Glutamine"],"E":["Glu","Glutamate"],"G":["Gly","Glycine"],"H":["His","Histidine"],"I":["Ile","Isoleucine"],"L":["Leu","Leucine"],"K":["Lys","Lysine"],"M":["Met","Methionine"],"F":["Phe","Phenylalanine"],"P":["Pro","Proline"],"S":["Ser","Serine"],"T":["Thr","Threonine"],"W":["Trp","Tryptophan"],"Y":["Tyr","Tyrosine"],"V":["Val","Valine"],"*":["Stop","stop codon"],"X":["???","undetermined"]},"length":"Length","bp":"bp","gcContent":"GC content","codons":"Codons","protein":"Protein","codon":"codon","badSeq":"invalid sequence: use A, C, G, T (or U), at least 3 nt","cmd":{"help":"help","ls":"ls","open":"open","filter":"filter","about":"about","lines":"lines","areas":"areas","translate":"translate","dna":"dna","contact":"contact","theme":"theme","clear":"clear"},"catArg":{"all":"all","ensino":"teaching"},"help":{"ls":"list the projects (click to view)","open":"show the project card","filter":"filter the catalog","about":"the lab","lines":"research lines","areas":"focus areas","translate":"DNA → protein","dna":"generate a random sequence","contact":"how to reach the lab","theme":"toggle light/dark","clear":"clear the terminal"},"argProject":"project","aboutLine":"Laboratory of Bioinformatics and Omics Sciences","aboutSub":"Menegidio Lab · Open Science · reproducibility","usage":"usage:","min3":"at least 3 nt","seeDogma":"see the central dogma tab","themeIs":"theme:","dark":"dark","light":"light","notFoundProj":"project not found:","tryLs":"try ls","opening":"opening","badCat":"unknown category:","filterIs":"filter:","sudoDenied":"permission denied:","sudoMsg":"all science is open here, no sudo needed.","notFoundCmd":"command not found:","typeHelpShort":"type","termCmd":"Terminal command","typeHelpPre":"type","typeHelpPost":"to see the commands","axes":{"exatas":"Exact sciences and computing","biologicas":"Life and health sciences"},"mail":{"subject":"[LaBiOmicS] Interested in {level} ({axis})","hello":"Hello, LaBiOmicS!\n\nMy name is ","name":"your name","from":", I'm from ","course":"program and institution","interest":" and I'm interested in ","axis":" on the track ","topics":"Topics that interest me: ","cv":"CV: ","bye":"I'd be glad to talk.\n\nThank you!","to":"To","subj":"Subject","lowerLevel":true},"copied":"copied!","facts":["Hi! I'm Mr. DNA, the LaBiOmicS DNA strand.","The human genome has about 3.1 billion base pairs.","A pairs with T, C pairs with G. We're inseparable!","One full turn of the double helix is about 10.5 base pairs.","Stretched out, the DNA in one human cell is about 2 meters long.","64 codons for just 20 amino acids. Redundancy is charming.","A spoonful of soil can hold more than a thousand bacterial species.","Want to play? Click \"Play with Mr. DNA\" up here."],"isStop":"is a stop codon!","protReady":"Protein done:","nothingYet":"Nothing to translate yet.","hudCodon":"Codon","hudBases":"bases","hudProtein":"protein","quitGame":"Quit game","playGame":"Play with Mr. DNA","gameStart":"Catch the bases! Every 3, I translate the codon.","closeMenu":"Close menu","openMenu":"Open menu"},"categories":{"bio":"Bioinformatics","ia":"AI plugins for research","ensino":"Teaching and open data"},"projects":{"nextSSR":{"summary":"Fast, accurate microsatellite (SSR) search, MISA-compatible, on the command line or in the browser.","details":"A drop-in MISA replacement written in Rust, with byte-for-byte identical output in compatibility mode. Native mode finds imperfect SSRs, designs primers and checks by in silico PCR that each pair amplifies a single product. HTML report, GFF3, BED and TSV; in the browser, data is analyzed locally, with no upload.","platforms":["CLI","Browser"],"tags":["microsatellites","MISA","primers","in silico PCR","WebAssembly"],"extraLabel":"Run in the browser"},"q2-periobiome":{"summary":"QIIME 2 plugin that computes Socransky complexes and dysbiosis indices from subgingival 16S rRNA data.","details":"For each sample, it reports the relative abundance of the Socransky complexes, the SMDI (49-species and simplified versions), PC2014_moderate and quality-control measures, each reference traceable to the literature. Validated on 16 public 16S datasets, with an offline HTML report and group comparisons.","tags":["oral microbiome","periodontitis","16S rRNA","dysbiosis","QIIME 2"]},"academic-peer-review":{"summary":"AI-assisted peer review panel for scientific manuscripts, with a calibrated-severity editorial meta-review.","details":"Deterministic audit before the review (statcheck, citations and retractions via OpenAlex, FAIR, AI provenance, hidden content, journal scope). Reports in Markdown, CSV, JSON and PDF.","tags":["peer review","research integrity","OpenAlex","statcheck"]},"congress-abstract-review":{"summary":"Review of conference abstracts and extended abstracts, with call compliance, rubric scoring and a spreadsheet for the committee.","details":"Independent reviewers score each rubric criterion and the plugin suggests acceptance or rejection. Useful for the scientific committee and for authors who want to review their abstract before submitting.","tags":["scientific events","rubric","call for abstracts"]},"whoqol-toolkit":{"summary":"Scoring by WHO rules, psychometrics and publication-ready statistics for WHOQOL questionnaires.","details":"Supports WHOQOL-BREF, OLD, EUROHIS-QOL 8, HIV, SRPB, DIS and WHOQOL-100. Produces APA tables, figures and a methods and results draft from a tested, deterministic Python package.","tags":["quality of life","psychometrics","WHOQOL-BREF","MCP"]},"HumaninFinder":{"summary":"Homology-based location and annotation of Humanin and SHLP1-6 in mitogenomes, contigs and nuclear assemblies.","details":"Locates each peptide by its position in the MT-RNR2 gene with HMM profiles, telling mitochondrial copies apart from NUMTs. Available on PyPI, as a Docker container and as a browser app.","platforms":["CLI","PyPI","Container","Browser"],"tags":["mitochondrial peptides","MT-RNR2","HMM","genomics"],"extraLabel":"Run in the browser"},"EpiDados":{"summary":"Real DATASUS data for teaching health, epidemiology and data science.","details":"Interprofessional case studies (veterinary medicine, medicine, nursing, pharmacy, dentistry) and datasets ready for scikit-learn. Updated monthly via GitHub Actions and validated against TabNet.","platforms":["Website","AI-ready datasets"],"tags":["DATASUS","One Health","epidemiology","machine learning"]},"humaninFlow":{"summary":"Large-scale search for Humanin and SHLP1-6, from a single mitogenome to whole cohorts and nuclear assemblies.","details":"Brings HumaninFinder to Nextflow DSL2 and Snakemake: validates the input FASTA files, parallelizes on a workstation or HPC cluster and cross-references the peptides found with the samples' clinical and epidemiological metadata.","tags":["mitochondrial peptides","MT-RNR2","HPC","population genomics"]}}};</script>
   <script src="../assets/projects.js?v=95763254"></script>
-  <script src="../assets/app.js?v=29ac534f"></script>
+  <script src="../assets/app.js?v=5632a720"></script>
 </body>
 </html>
