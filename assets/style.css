@@ -1118,61 +1118,28 @@ a.kind-tool:hover { background: var(--g); color: var(--surface); }
 .cta-info a { color: var(--text); text-decoration: none; font-weight: 500; font-size: 15px; line-height: 1.5; }
 .cta-info a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 /* ---------- Dobzhansky: à luz da evolução ---------- */
-.evo { position: relative; overflow: hidden; isolation: isolate; }
-/* "À luz": feixes de luz que descem do alto sobre a frase. */
-.evo-rays {
-  position: absolute; z-index: -1; left: 50%; top: -260px; width: 1300px; height: 900px; margin-left: -650px; pointer-events: none;
-  background:
-    radial-gradient(closest-side, color-mix(in srgb, #ffb066 34%, transparent), transparent 72%),
-    repeating-conic-gradient(from 180deg at 50% 0, color-mix(in srgb, #ffb066 13%, transparent) 0 3deg, transparent 3deg 11deg);
-  -webkit-mask-image: radial-gradient(closest-side at 50% 0, #000 30%, transparent 100%);
-  mask-image: radial-gradient(closest-side at 50% 0, #000 30%, transparent 100%);
-  opacity: .85;
+.evo-cols { display: grid; gap: 36px; }
+@media (min-width: 960px) {
+  .evo-cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 72px; align-items: start; }
+  .evo-head { position: sticky; top: 140px; }
 }
-.evo-head { max-width: 860px; margin: 0 auto; text-align: center; }
-.evo-quote { margin: 0 0 22px; }
+.evo-quote { margin: 0 0 20px; padding-left: 20px; border-left: 3px solid var(--accent); }
 .evo-quote p {
-  margin: 0 0 14px; font: italic 700 clamp(30px, 5vw, 56px)/1.12 "Playfair Display", Georgia, serif; color: var(--text); text-wrap: balance;
+  margin: 0 0 12px; font: italic 700 clamp(28px, 3.6vw, 42px)/1.15 "Playfair Display", Georgia, serif; color: var(--text); text-wrap: balance;
 }
-.evo-quote em {
-  background: linear-gradient(90deg, var(--accent), var(--base-g), #e8892c); -webkit-background-clip: text; background-clip: text; color: transparent;
-  padding-right: .1em; margin-right: -.1em;   /* não corta a última letra em itálico */
+.evo-quote em { color: var(--accent); }
+.evo-quote footer { color: var(--muted); font-size: 14px; font-style: italic; }
+.evo-lead { margin: 0; max-width: 54ch; color: var(--muted); }
+.evo .ref { margin-top: 18px; }
+.evo-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.evo-list li { display: grid; grid-template-columns: 40px 1fr; gap: 16px; align-items: start; padding: 18px 0; border-top: 1px solid var(--border); }
+.evo-list li:last-child { border-bottom: 1px solid var(--border); }
+.evo-ico {
+  display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px;
+  color: var(--accent); background: var(--accent-soft);
 }
-.evo-quote footer { color: var(--muted); font-size: 15px; font-style: italic; }
-.evo-lead { margin: 0 auto; max-width: 62ch; color: var(--muted); font-size: 17px; }
-/* Cladograma: um ancestral comum que se ramifica nas três colunas de frentes do laboratório. */
-.evo-clado { display: none; width: 100%; height: 90px; margin: 44px 0 0; overflow: visible; }
-.evo-clado path { stroke: color-mix(in srgb, var(--accent) 55%, var(--border)); stroke-width: 2; vector-effect: non-scaling-stroke; }
-.evo-clado .evo-root { stroke: #e8892c; stroke-width: 3; }
-.evo-grid { list-style: none; margin: 40px 0 0; padding: 0; display: grid; gap: 16px; }
-@media (min-width: 700px) { .evo-grid { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1000px) {
-  .evo-clado { display: block; }
-  .evo-grid { grid-template-columns: repeat(3, 1fr); margin-top: 0; column-gap: 20px; row-gap: 20px; }
-}
-.evo-grid li {
-  position: relative; display: grid; gap: 6px; align-content: start; padding: 22px 22px 20px;
-  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
-  transition: transform .35s var(--ease), border-color .3s, box-shadow .35s var(--ease);
-}
-.evo-grid li::before {
-  content: ""; position: absolute; inset: -1px -1px auto; height: 3px; border-radius: var(--radius) var(--radius) 0 0;
-  background: linear-gradient(90deg, var(--accent), var(--base-g), #e8892c);
-}
-.evo-grid li:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); box-shadow: var(--shadow-lg); }
-.evo-n { font: 600 12px "IBM Plex Mono", monospace; color: var(--accent); letter-spacing: .06em; }
-.evo-grid b { font-size: 17px; line-height: 1.35; }
-.evo-grid li > span:last-child { color: var(--muted); font-size: 15px; line-height: 1.55; }
-.evo .ref { text-align: center; margin-top: 28px; }
-.js .evo-grid li { opacity: 0; transform: translateY(14px); }
-.evo.in-view .evo-grid li { animation: evo-grow .6s var(--ease) both; animation-delay: calc(var(--k, 0) * 80ms); }
-@keyframes evo-grow { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-.evo.in-view .evo-clado path { stroke-dasharray: 1000; animation: evo-draw 1.2s var(--ease) both; }
-@keyframes evo-draw { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
-@media (prefers-reduced-motion: reduce) {
-  .js .evo-grid li { opacity: 1; transform: none; }
-  .evo.in-view .evo-grid li, .evo.in-view .evo-clado path { animation: none; }
-}
+.evo-list b { display: block; font-size: 16px; line-height: 1.4; margin: 1px 0 3px; }
+.evo-list div > span { display: block; color: var(--muted); font-size: 15px; line-height: 1.55; }
 
 .footer-inner { position: relative; display: flex; align-items: center; gap: 20px 32px; padding-top: 28px; border-top: 1px solid var(--border); }
 .quote { margin: 6px 0 0; font-style: italic; }

@@ -1656,19 +1656,6 @@
     });
   })();
 
-  /* ---------------- Dobzhansky: cladograma e ramos entram ao rolar ---------------- */
-  (function evolution() {
-    var sec = $("evolucao"), grid = sec && sec.querySelector(".evo-grid");
-    if (!grid) return;
-    if (!("IntersectionObserver" in window)) { sec.classList.add("in-view"); return; }
-    var io = new IntersectionObserver(function (es) {
-      if (!es[0].isIntersecting) return;
-      sec.classList.add("in-view");
-      io.disconnect();
-    }, { threshold: 0.15 });
-    io.observe(grid);
-  })();
-
   /* ---------------- Seletor de idioma ---------------- */
   (function langMenu() {
     var box = $("lang");
