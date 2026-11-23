@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="tlh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LaBiOmicS · yIn De'QeD</title>
+  <meta name="description" content="LaBiOmicS: yIn De'QeD 'ej 'omIgh QeD QeDpa'. Qul tlheghmey, mIwmey, luch poS je.">
+  <meta property="og:title" content="LaBiOmicS · yIn De'QeD 'ej 'omIgh QeD">
+  <meta property="og:description" content="yIn De'QeD lo'taHvIS, yIn pegh wItu'.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://labiomics.github.io/tlh/">
+  <meta property="og:image" content="https://labiomics.github.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="LaBiOmicS Degh">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="pt-BR" href="https://labiomics.github.io/">
+  <link rel="alternate" hreflang="en" href="https://labiomics.github.io/en/">
+  <link rel="alternate" hreflang="es" href="https://labiomics.github.io/es/">
+  <link rel="alternate" hreflang="tlh" href="https://labiomics.github.io/tlh/">
+  <link rel="canonical" href="https://labiomics.github.io/tlh/">
+  <link rel="alternate" hreflang="x-default" href="https://labiomics.github.io/">
+  <link rel="icon" href="../images/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../images/favicon-192.png">
+  <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=a2ef8235">
+  <script>
+    document.documentElement.classList.add("js");
+    try { var t = localStorage.getItem("labiomics-theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#inicio">
+        <img class="logo" src="../images/logo-labiomics.png" srcset="../images/logo-labiomics@2x.png 2x, ../images/logo-labiomics@3x.png 3x" width="338" height="100" alt="LaBiOmicS">
+      </a>
+      <nav id="nav" aria-label="'ay'mey">
+        <div class="nav-inner">
+          <a href="#pesquisa">Qul</a>
+          <a href="#atuacao">Qu'mey</a>
+          <a href="#metodologia">mIw</a>
+          <a href="#ciencia-aberta">QeD poS</a>
+          <a href="#projetos">jInmolmey</a>
+          <a href="#sobre">'Iv maH?</a>
+          <a href="#oportunidades">DuHmey</a>
+          <a href="#contato">maQumjaj</a>
+        </div>
+      </nav>
+      <details class="lang" id="lang">
+        <summary aria-label="Hol: tlhIngan Hol"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><span class="lang-code">TLH</span></summary>
+        <ul class="lang-list">
+          <li><a href="../" hreflang="pt-BR" lang="pt-BR">Português</a></li>
+          <li><a href="../en/" hreflang="en" lang="en">English</a></li>
+          <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../tlh/" hreflang="tlh" lang="tlh" aria-current="page">tlhIngan Hol <small>Klingon</small></a></li>
+        </ul>
+      </details>
+      <button class="theme-toggle" id="theme" type="button" aria-label="wov Hurgh je yIchoH">
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="HIDjolev yIpoSmoH">
+        <span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="menu-label" aria-hidden="true">HIDjolev</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero comemorativo: substitui o hero comum só em 11 de março (data local do visitante). Prévia: ?dia-da-bioinformatica -->
+    <section class="bday" id="dia-da-bioinformatica" aria-labelledby="bday-title" hidden>
+      <div class="bday-rain" id="bday-rain" aria-hidden="true"></div>
+      <div class="wrap bday-grid">
+        <div class="bday-copy">
+          <p class="bday-kicker"><span class="prompt">$&gt;</span> date +%d/%m <span class="bday-out">11/03</span></p>
+          <h1 id="bday-title">Qapla'! yIn De'QeD jaj!</h1>
+          <p class="bday-lead">
+            DaHjaj <b>Margaret Oakley Dayhoff</b> qoS 'oH. jar wej jaj 11, 1925 DIS boghpu'. ghaH quvmoHmeH, yIn De'QeD 'ej yIn De'QeD chenmoHwI'pu' lopmeH jajvam wIv AB3C.
+          </p>
+          <dl class="bday-stats">
+            <div><dt><span data-bday-since="1925">100</span> DIS</dt><dd>Dayhoff boghpu'DI'</dd></div>
+            <div><dt><span data-bday-since="1965">60</span> DIS</dt><dd><em>Atlas of Protein Sequence and Structure</em> ghItlh</dd></div>
+          </dl>
+          <div class="bday-actions">
+            <a class="btn bday-btn-main" href="#dayhoff">Margaret Dayhoff yIghov</a>
+            <a class="btn bday-btn" href="https://site.ab3c.org.br/ab3c/anuncios/173-dia-da-bioinformatica" target="_blank" rel="noopener">#DiadaBioinformática</a>
+          </div>
+        </div>
+        <figure class="bday-art">
+          <div class="bday-photo">
+            <img src="../images/margaret-dayhoff.jpg" width="350" height="350" alt="Margaret Oakley Dayhoff mIllogh: Hagh, wep Hurgh tuQ">
+          </div>
+          <div class="bday-cal" aria-hidden="true">
+            <small>jar wej</small>
+            <b>11</b>
+            <span>yIn De'QeD jaj</span>
+          </div>
+          <figcaption class="bday-credit">Margaret Oakley Dayhoff · mIllogh: Ruth Dayhoff</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-t"></span><span class="blob blob-a"></span><span class="blob blob-g"></span><span class="blob blob-c"></span>
+        <span class="dots-grid"></span>
+      </div>
+      <canvas class="helix" id="helix" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal><span class="prompt">$&gt;</span> LaBiOmicS · NIB | NPT · UMC</p>
+          <h1 data-reveal><em class="accent">yIn De'QeD</em> lo'taHvIS, yIn pegh wItu'.</h1>
+          <p class="lead" data-reveal>
+            yIn De'QeD 'ej 'omIgh QeD QeDpa' (LaBiOmicS) genomics, transcriptomics, metagenomics je Qul. De'QeD molecular yInQeD je wImuvmoH; yIn pat mIllogh, Qu', choH je wIyaj. luch poS wIchenmoH:
+            <span class="rotator" id="rotator" aria-live="off">yIn De'QeD</span><span class="sr-only">, De'wI' Qub Qul, ghojmoHmeH De' teH</span>.
+          </p>
+          <div class="hero-actions" data-reveal>
+            <a class="btn btn-primary btn-glow" href="#pesquisa">Qul tlheghmey</a>
+            <a class="btn" href="#projetos">luch poS</a>
+            <a class="btn btn-icon" href="https://github.com/LaBiOmicS" target="_blank" rel="noopener" aria-label="LaBiOmicS GitHub Daq">
+              <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            </a>
+          </div>
+          <dl class="stats" id="stats" data-reveal></dl>
+        </div>
+
+        <div class="lab-stage" id="lab-stage">
+        <span class="lab-glow" aria-hidden="true"></span>
+        <div class="term lab" id="lab" data-reveal>
+          <div class="term-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="tabs" role="tablist" aria-label="SeHlaw">
+              <button type="button" role="tab" id="tab-dogma" aria-controls="pane-dogma" aria-selected="true">yIn mIw</button>
+              <button type="button" role="tab" id="tab-term" aria-controls="pane-term" aria-selected="false">terminal</button>
+            </div>
+          </div>
+
+          <div class="pane" id="pane-dogma" role="tabpanel" aria-labelledby="tab-dogma">
+            <div class="dogma" id="dogma" aria-label="gene wIlaD, codon wa' wa': DNA, mRNA, protein">
+              <div class="dogma-labels" aria-hidden="true">
+                <span>DNA</span><span>mRNA</span><span>protein</span>
+              </div>
+              <div class="dogma-view" id="dogma-view" tabindex="0" aria-label="codon DachoHmeH naQjejmey yIlo'">
+                <div class="dogma-head" aria-hidden="true"></div>
+                <div class="dogma-track" id="dogma-track"></div>
+              </div>
+            </div>
+            <p class="dogma-now" id="dogma-now"></p>
+            <dl class="dogma-metrics" id="dogma-metrics"></dl>
+            <form class="dogma-form" id="dogma-form" autocomplete="off">
+              <label class="sr-only" for="dogma-in">DNA pagh RNA tlhegh</label>
+              <input id="dogma-in" spellcheck="false" placeholder="tlhegh yIlan (ATGC…)" maxlength="3000">
+              <button type="submit" class="mini">mugh</button>
+              <button type="button" class="mini" id="dogma-rc" title="tlhegh lotlh">lotlh</button>
+              <button type="button" class="mini" id="dogma-rand" title="gene chu' yIchenmoH"><svg aria-hidden="true" viewBox="0 0 16 16" width="12" height="12"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3"/></svg> gene</button>
+            </form>
+          </div>
+
+          <div class="pane" id="pane-term" role="tabpanel" aria-labelledby="tab-term" hidden>
+            <div class="term-body" id="term" role="log" aria-label="LaBiOmicS terminal"></div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <section id="pesquisa" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">01 · Qul</p>
+          <h2>Qul tlheghmey</h2>
+          <p class="muted">QeDpa' Qu' potlh 'ej QeD Sov.</p>
+        </div>
+        <div class="rlines" id="rlines">
+          <article class="rline" data-reveal style="--i:0">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 3c0 5 10 4 10 9s-10 4-10 9M17 3c0 5-10 4-10 9s10 4 10 9M8.5 6.5h7M8.5 17.5h7"/></svg></span>
+            <h3>genomics: pat 'ej Qu'</h3>
+            <p>nucleus genome mitochondria genome (mitogenome) je pat wIQul. gene wIper, mIllogh wIbej, genome wIchel; yIn choH mIw wIyaj.</p>
+            <ul class="rline-tags"><li>Assembly</li><li>mitogenomics</li><li>genome choH</li></ul>
+          </article>
+          <article class="rline" data-reveal style="--i:1">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+            <h3>transcriptomics 'ej gene 'angghach</h3>
+            <p>RNA-Seq lo'taHvIS Hoch gene 'angghach wIQul: co-expression ghomHom, splicing pIm, biomarker je wISam; ghIj yIn jangDI'.</p>
+            <ul class="rline-tags"><li>RNA-Seq</li><li>gene ghomHom</li><li>transcriptome</li></ul>
+          </article>
+          <article class="rline" data-reveal style="--i:2">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11 8.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 15a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM9 18.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM16 5.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg></span>
+            <h3>microbiome 'ej virome</h3>
+            <p>mach yIn pIm (bacteriome, mycobiome, virome) rewbe' Qu'chaj je wIQul. molecular marker Sep QeD je wIlo'.</p>
+            <ul class="rline-tags"><li>virus pIm</li><li>rewbe' Qu'</li><li>mach Sep QeD</li></ul>
+          </article>
+          <article class="rline" data-reveal style="--i:0">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 11h9M4 16h5M17 17.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2.2-.8L21 19"/></svg></span>
+            <h3>metagenomics 'ej resistome</h3>
+            <p>shotgun lo'taHvIS mach ghommey Qu' wInej. De' wIbuS, 'ej qo'Daq antimicrobial resistance gene wISam.</p>
+            <ul class="rline-tags"><li>Shotgun</li><li>resistance (ARG)</li><li>Gene mining</li></ul>
+          </article>
+          <article class="rline" data-reveal style="--i:1">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></span>
+            <h3>De'wI' yInQeD 'ej De'wI' Qub</h3>
+            <p>algorithm wIchenmoH; machine learning deep learning je wIlo'. yIn De' tInDaq mIllogh wISam, 'ej ghIq wISIm.</p>
+            <ul class="rline-tags"><li>Machine learning</li><li>Data science</li><li>Tool dev</li></ul>
+          </article>
+          <article class="rline" data-reveal style="--i:2">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 1 1-2.6-6.4L21 8M21 3v5h-5"/></svg></span>
+            <h3>chenqa'laHghach 'ej Qapqa'laHghach</h3>
+            <p>yIn De'QeD workflow wIpabmoH, luch wInuD (benchmark), container Daq wIQap: QeD HoS, QeD poS je.</p>
+            <ul class="rline-tags"><li>Benchmarking</li><li>Containers</li><li>Workflows</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="atuacao" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">02 · Qu'mey</p>
+          <h2>Qu' yoSmey</h2>
+          <p class="muted">loS He rarlu'. 'omIgh De' Sop De'wI' mIllogh; mIllogh pIv ghel jang, 'ej chu'ghach moj.</p>
+        </div>
+        <div class="axes" id="areas" data-reveal>
+          <div class="ax-tabs" role="tablist" aria-label="Qu' Hemey">
+            <button type="button" role="tab" id="ax-tab-0" aria-controls="ax-0" aria-selected="true" class="g1">
+              <span class="ax-n">01</span><span class="ax-t"><b>'omIgh QeD</b><small>genome vo' mach ghomDaq</small></span><i class="ax-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" id="ax-tab-1" aria-controls="ax-1" aria-selected="false" class="g2">
+              <span class="ax-n">02</span><span class="ax-t"><b>De'wI' yInQeD 'ej yIn choH</b><small>De' vo' mIlloghDaq</small></span><i class="ax-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" id="ax-tab-2" aria-controls="ax-2" aria-selected="false" class="g3">
+              <span class="ax-n">03</span><span class="ax-t"><b>ghot pIv, Ha'DIbaH pIv, Qel QeD</b><small>wa' pIv</small></span><i class="ax-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" id="ax-tab-3" aria-controls="ax-3" aria-selected="false" class="g4">
+              <span class="ax-n">04</span><span class="ax-t"><b>yIn mIw, chu'ghach, Suy' Qu'</b><small>QeDpa' mejbogh QeD</small></span><i class="ax-bar" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="ax-panels">
+          <article class="axis g1" id="ax-0" role="tabpanel" aria-labelledby="ax-tab-0">
+            <header>
+              <span class="ax-n">01</span>
+              <div><p class="ax-sub">genome vo' mach ghomDaq</p><h3>'omIgh QeD</h3></div>
+            </header>
+            <p class="ax-lead">genome, transcriptome, mach ghom je tInmo' wIQul. naDevvo' QeDpa' Qu'mey Hoch De' lutlhap.</p>
+            <div class="ax-cols">
+              <div>
+                <h4>yoSmey</h4>
+                <ul class="ax-chips"><li>genomics</li><li>transcriptomics</li><li>proteomics</li><li>metabolomics</li><li>microbiome</li><li>metagenomics</li></ul>
+              </div>
+              <div>
+                <h4>wIta'</h4>
+                <ul class="ax-practice">
+                  <li><span class="kind">Qul</span><span>tangqa' nIm microbiome, ghotpu' pIm Daq</span></li>
+                  <li><span class="kind">Qul</span><span>tera' targh transcriptome lncRNAs, Qel QeDvaD</span></li>
+                  <li><a class="kind kind-tool" href="#p-humaninfinder" data-goto="humaninfinder">luch</a><span>HumaninFinder: genome Daq mitochondria peptide</span></li>
+                  <li><a class="kind kind-tool" href="#p-nextssr" data-goto="nextssr">luch</a><span>nextSSR: genome naQ Daq microsatellite (SSR) primer je</span></li>
+                  <li><a class="kind kind-tool" href="#p-q2-periobiome" data-goto="q2-periobiome">luch</a><span>q2-periobiome: Socransky ghom Ho' rop je, QIIME 2 Daq</span></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="axis g2" id="ax-1" role="tabpanel" aria-labelledby="ax-tab-1">
+            <header>
+              <span class="ax-n">02</span>
+              <div><p class="ax-sub">De' vo' mIlloghDaq</p><h3>De'wI' yInQeD 'ej yIn choH</h3></div>
+            </header>
+            <p class="ax-lead">algorithm, mI' boS QeD, De'wI' Qub je lo'taHvIS, De' mIllogh moj: gene ghomHom, phylogeny, Sep mIllogh, workflow chenqa'laHbogh.</p>
+            <div class="ax-cols">
+              <div>
+                <h4>yoSmey</h4>
+                <ul class="ax-chips"><li>pat yInQeD</li><li>machine learning</li><li>yIn choH</li><li>phylogenomics</li><li>molecular Sep QeD</li></ul>
+              </div>
+              <div>
+                <h4>wIta'</h4>
+                <ul class="ax-practice">
+                  <li><span class="kind">Qul</span><span>neotropical ghotI' mitochondria phylogenomics</span></li>
+                  <li><span class="kind">Qul</span><span>RNA-Seq gene ghomHom</span></li>
+                  <li><span class="kind">Qul</span><span>luch container workflow je wInuD</span></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="axis g3" id="ax-2" role="tabpanel" aria-labelledby="ax-tab-2">
+            <header>
+              <span class="ax-n">03</span>
+              <div><p class="ax-sub">wa' pIv</p><h3>ghot pIv, Ha'DIbaH pIv, Qel QeD</h3></div>
+            </header>
+            <p class="ax-lead">wa' pIv: ghot pIv, Ha'DIbaH pIv, Qel jonta' QeD je toy' luch rap.</p>
+            <div class="ax-cols">
+              <div>
+                <h4>yoSmey</h4>
+                <ul class="ax-chips"><li>rop ghoD</li><li>ghot microbiome</li><li>Ha'DIbaH pIv</li><li>epidemiology</li><li>Qel jonta' QeD</li></ul>
+              </div>
+              <div>
+                <h4>wIta'</h4>
+                <ul class="ax-practice">
+                  <li><span class="kind">Qul</span><span>Autism ghot chor microbiome mIllogh</span></li>
+                  <li><span class="kind">Qul</span><span>tlhIch vape je: nuj microbiome QIH</span></li>
+                  <li><a class="kind kind-tool" href="#p-whoqol-toolkit" data-goto="whoqol-toolkit">luch</a><span>whoqol-toolkit: WHO chut lo'taHvIS yIn QaQ'a'?</span></li>
+                  <li><a class="kind kind-tool" href="#p-epidados" data-goto="epidados">luch</a><span>EpiDados: pIv ghojmoHmeH DATASUS De'</span></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="axis g4" id="ax-3" role="tabpanel" aria-labelledby="ax-tab-3">
+            <header>
+              <span class="ax-n">04</span>
+              <div><p class="ax-sub">QeDpa' mejbogh QeD</p><h3>yIn mIw, chu'ghach, Suy' Qu'</h3></div>
+            </header>
+            <p class="ax-lead">yIn mIw, QeD ngoq poS, Suy' jInmol je Qul Qapmey lungeH ghotpu'Daq Suy'Daq je.</p>
+            <div class="ax-cols">
+              <div>
+                <h4>yoSmey</h4>
+                <ul class="ax-chips"><li>Sep yIn mIw</li><li>yIn HoS</li><li>resistome</li><li>QeD ngoq</li><li>Suy' Qu'</li></ul>
+              </div>
+              <div>
+                <h4>wIta'</h4>
+                <ul class="ax-practice">
+                  <li><span class="kind">Qul</span><span>biogas ghurmoHmeH biodigester mach choH</span></li>
+                  <li><span class="kind">Qul</span><span>qo'Daq antimicrobial resistance gene</span></li>
+                  <li><span class="kind">startups</span><span>EasyOmics, Brycon Soluções Biotecnológicas, Dayhoff Solutions je</span></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="metodologia" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">03 · mIw</p>
+          <h2>tlhegh laD vo' luch poSDaq</h2>
+        </div>
+        <ol class="flow">
+          <li data-reveal style="--i:0">
+            <span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zm0 0v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
+            <h3>tlhegh laD 'ej De' boS</h3>
+            <p>NGS De' Ql' De' pol poS je (NCBI, SRA, ENA) wIQulqa'; qech chu' wInuD.</p>
+          </li>
+          <li data-reveal style="--i:1">
+            <span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8 9-4 3 4 3m8-6 4 3-4 3M14 5l-4 14"/></svg></span>
+            <h3>in silico mIw</h3>
+            <p>pipeline workflow je chenqa'laHbogh (Nextflow, Snakemake, Docker/Singularity container, Galaxy).</p>
+          </li>
+          <li data-reveal style="--i:2">
+            <span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v6M12 15v6M5.6 5.6l4.2 4.2M14.2 14.2l4.2 4.2M3 12h6M15 12h6M5.6 18.4l4.2-4.2M14.2 9.8l4.2-4.2"/></svg></span>
+            <h3>yIn muvghach</h3>
+            <p>mI' boS QeD pat yInQeD je lo'taHvIS, De' Hop yIn wIyaj.</p>
+          </li>
+          <li data-reveal style="--i:3">
+            <span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v6c0 4.4-3 7.7-7 9-4-1.3-7-4.6-7-9V6zm-3 9 2 2 4-4"/></svg></span>
+            <h3>luch poS</h3>
+            <p>mIw moj De'wI' ngoq poS: GitHub Daq ngoq, MIT chaw'.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="ciencia-aberta" class="section section-alt osci">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">04 · QeD poS</p>
+          <h2>QeDmaj lunuDlaH</h2>
+          <p class="muted">De' poS wIlo'qa', wIchenmoHbogh wIghItlh, Hoch Qul wInab: latlh ghotpu' luta'qa'laH.</p>
+        </div>
+
+        <div class="parasite" data-reveal>
+          <div class="seal-wrap">
+            <svg class="seal" viewBox="0 0 240 240" role="img" aria-labelledby="seal-title">
+              <title id="seal-title">Proud Research Parasite Degh, bacteriophage botlhDaq: De' poS, QeD chu'</title>
+              <defs><path id="seal-arc" d="M120 120m-93 0a93 93 0 1 1 186 0a93 93 0 1 1-186 0"/></defs>
+              <circle class="seal-bg" cx="120" cy="120" r="118"/>
+              <circle class="seal-line" cx="120" cy="120" r="111"/>
+              <g class="seal-ring">
+                <text class="seal-txt"><textPath href="#seal-arc" textLength="580" lengthAdjust="spacing">PROUD RESEARCH PARASITE ✦ PUBLIC DATA ✦ NEW SCIENCE ✦</textPath></text>
+              </g>
+              <circle class="seal-line" cx="120" cy="120" r="76"/>
+              <g class="seal-phage" transform="translate(120 120) scale(1.22) translate(-120 -107)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path class="ph-head" d="M120 58l19 11v22l-19 11-19-11V69z"/>
+                <path class="ph-dna" d="M113 68c0 6 14 6 14 12s-14 6-14 12M127 68c0 6-14 6-14 12s14 6 14 12"/>
+                <path d="M112 102h16M115 106v26M125 106v26M115 112h10M115 119h10M115 126h10M106 132h28"/>
+                <path d="M108 132l-12 10 4 12M132 132l12 10-4 12M113 132l-6 13 6 11M127 132l6 13-6 11"/>
+              </g>
+            </svg>
+          </div>
+          <div class="parasite-copy">
+            <p class="parasite-eyebrow">Proud research parasites</p>
+            <h3>Qul parasite maH, 'ej maHemqu'!</h3>
+            <p>
+              2016 DIS, <em>New England Journal of Medicine</em> ghItlh: latlh ghom De' luQulbogh QeDpInpu' ponglu' <em>research parasites</em>. mu'vam quvmoH QeD ghom, 'ej DaH pop pong: <em>Research Parasite Award</em>.
+            </p>
+            <p>
+              ghomvam muv LaBiOmicS. De' pol poS Daq De' tu'lu'; ghelmeymaj law' jang. Huch Hatlh lo'taHvIS laDlu'pu'bogh tlhegh wIQulqa'DI', Qapmey ngo' wInuD, qech chu' wIchenmoH, Huch chegh ghur. Hoch De' chenmoHwI'pu' reH wIpong.
+            </p>
+            <ul class="parasite-src" aria-label="De' poS Halmey wIlo'bogh">
+              <li>NCBI SRA</li><li>ENA</li><li>GenBank</li><li>DATASUS</li>
+            </ul>
+            <p class="ref">Longo DL, Drazen JM. Data Sharing. <span class="nw"><em>N Engl J Med</em> 2016;374:276–277.</span> <a href="https://doi.org/10.1056/NEJMe1516564" target="_blank" rel="noopener">doi:10.1056/NEJMe1516564</a></p>
+          </div>
+        </div>
+
+        <div class="subsection" id="fair">
+          <div class="section-head" data-reveal>
+            <p class="kicker">FAIR chutmey</p>
+            <h3 class="sub-title">latlh ghotpu' lulo'laHbogh De' ngoq je</h3>
+            <p class="muted">loS chut: wIghItlhbogh Datu'laH, Dalo'laH je; ghotpu' De'wI'mey je.</p>
+          </div>
+          <ol class="fair">
+            <li data-reveal style="--i:0"><span class="fair-l" aria-hidden="true">F</span><h4>Findable <small>tu'laH</small></h4><p>accession mI' lo'taHvIS De' wIpong (SRA, ENA, GenBank); luch pol 'ej mI'mey poS.</p></li>
+            <li data-reveal style="--i:1"><span class="fair-l" aria-hidden="true">A</span><h4>Accessible <small>'elaH</small></h4><p>Hoch ghotvaD ngoq poS, pong poQbe'lu'; qo' pol poS Daq De' Ql'.</p></li>
+            <li data-reveal style="--i:2"><span class="fair-l" aria-hidden="true">I</span><h4>Interoperable <small>muvlaH</small></h4><p>ghItlh mIw (FASTA, FASTQ, GFF3, BED, TSV) metadata Qal je: latlh luch muvlaH.</p></li>
+            <li data-reveal style="--i:3"><span class="fair-l" aria-hidden="true">R</span><h4>Reusable <small>lo'qa'laH</small></h4><p>chaw' poS, lo' ghojmoHghach, Hoch De' Hal je ghItlhlu'.</p></li>
+          </ol>
+          <p class="ref" data-reveal>Wilkinson MD <em>et al.</em> The FAIR Guiding Principles for scientific data management and stewardship. <span class="nw"><em>Sci Data</em> 2016;3:160018.</span> <a href="https://doi.org/10.1038/sdata.2016.18" target="_blank" rel="noopener">doi:10.1038/sdata.2016.18</a></p>
+        </div>
+
+        <div class="subsection" id="3r">
+          <div class="section-head" data-reveal>
+            <p class="kicker">wej R</p>
+            <h3 class="sub-title">nIDqa', chenqa', Qapqa'</h3>
+            <p class="muted">rap mu'meyvam, 'ach pIm Hoch nuD. 'Iv Qulqa'? De' nuq lo'? vaj pIm.</p>
+          </div>
+          <div class="rrr">
+            <article class="r3" data-reveal style="--i:0">
+              <p class="r3-q"><span class="prompt">$&gt;</span> wInIDqa'DI', Qap rap'a'?</p>
+              <h4>nIDqa'laHghach</h4>
+              <dl class="r3-grid">
+                <div><dt>ghom</dt><dd>rap</dd></div>
+                <div><dt>De'</dt><dd>rap</dd></div>
+                <div><dt>ngoq</dt><dd>rap</dd></div>
+              </dl>
+              <p>ngoq mI'mey ratlh, random seed ghItlhlu', container Daq Qap.</p>
+            </article>
+            <article class="r3" data-reveal style="--i:1">
+              <p class="r3-q"><span class="prompt">$&gt;</span> latlh ghom Qap rap tu''a'?</p>
+              <h4>chenqa'laHghach</h4>
+              <dl class="r3-grid">
+                <div class="chg"><dt>ghom</dt><dd>latlh</dd></div>
+                <div><dt>De'</dt><dd>rap</dd></div>
+                <div><dt>ngoq</dt><dd>rap</dd></div>
+              </dl>
+              <p>workflow poS: De' Ql' vo' mIllogh QavDaq; Hoch DaqDaq Qap.</p>
+            </article>
+            <article class="r3" data-reveal style="--i:2">
+              <p class="r3-q"><span class="prompt">$&gt;</span> De' chu' lo'DI', qech teH'a'?</p>
+              <h4>Qapqa'laHghach</h4>
+              <dl class="r3-grid">
+                <div class="chg"><dt>ghom</dt><dd>latlh</dd></div>
+                <div class="chg"><dt>De'</dt><dd>chu'</dd></div>
+                <div class="chg"><dt>ngoq</dt><dd>latlh</dd></div>
+              </dl>
+              <p>naDev De' poS chegh: latlh Qul De' lo'taHvIS qech wInuD.</p>
+            </article>
+          </div>
+          <p class="ref" data-reveal>QeD yoSmey Daq pIm mu'mey. ACM (2020) <span class="nw">National Academies of Sciences (2019)</span> je mu'ghom wIpab.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dayhoff" class="section dayhoff" aria-labelledby="dayhoff-title">
+      <div class="wrap dh-grid">
+        <figure class="dh-portrait" data-reveal>
+          <div class="dh-seq" id="dh-seq" aria-hidden="true"></div>
+          <figcaption>
+            ghaH pong, ghaH chenmoHbogh wa' ngutlh ngoq lo'taHvIS ghItlhlu'. <b>O</b> 'oH pyrrolysine'e', 22DIch amino acid; 2002 DIS tu'lu'pu'.
+          </figcaption>
+        </figure>
+        <div class="dh-copy" data-reveal style="--i:1">
+          <p class="kicker">quvmoH</p>
+          <h2 id="dayhoff-title">Margaret Oakley Dayhoff</h2>
+          <p class="dh-sub">1925–1983 · yIn De'QeD SoS</p>
+          <p class="dh-day">
+            <span class="dh-cal" aria-hidden="true"><small>jar wej</small><b>11</b></span>
+            <span><b>jar wej jaj 11</b> boghpu'. jajvam wIv <a href="https://site.ab3c.org.br/ab3c/anuncios/173-dia-da-bioinformatica" target="_blank" rel="noopener">AB3C</a> (Brazil yIn De'QeD ghom); ghaH quvmoHmeH, Brazil Daq <b>yIn De'QeD jaj</b> lop.</span>
+          </p>
+          <p>
+            QeDpIn ghaH, yInQeDDaq De'wI' lo'wI' wa'DIch je. Sovlu'bogh Hoch protein tlhegh boS, wa' paq ghItlh, 'ej Hoch ghotvaD nob. internet De' pol poS je taH pa'. naDev wIta'bogh law', tlhegh DIrarDI' phylogeny wIchenqa'DI' je, Qu'Daj Daq tagh.
+          </p>
+          <ul class="dh-legacy">
+            <li><span class="dh-year">1965</span><div><b>Atlas of Protein Sequence and Structure</b><small>protein tlhegh boSghach wa'DIch; Protein Information Resource (PIR) mung.</small></div></li>
+            <li><span class="dh-year">A·R·N</span><div><b>wa' ngutlh ngoq</b><small>amino acid wa' ngutlh (A, R, N, D…): DaH FASTA Daq wIlo'bogh ngutlhmey.</small></div></li>
+            <li><span class="dh-year">1978</span><div><b>PAM mIllogh</b><small>amino acid choH mIllogh: DIrar wImI'meH, choH chuq wIjuvmeH.</small></div></li>
+          </ul>
+          <blockquote class="dh-quote">
+            <p>“yIn De'QeD SoS 'ej vav.”</p> <footer>David Lipman, NCBI DevwI' ngo'</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">05 · luch poS</p>
+          <h2>jInmolmey</h2>
+          <p class="muted">Segh yIwIv, pagh pong, Qu', jan je yInej.</p>
+        </div>
+
+        <div class="toolbar" data-reveal>
+          <label class="search">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm10 2-4.35-4.35"/></svg>
+            <input id="q" type="search" placeholder="jInmol yInej" autocomplete="off" aria-label="jInmol yInej">
+            <kbd>/</kbd>
+          </label>
+          <div class="filters" id="filters" role="tablist" aria-label="Seghmey"><span class="pill" aria-hidden="true"></span></div>
+        </div>
+
+        <div class="grid" id="grid" aria-live="polite"></div>
+        <nav class="pager" id="pager" aria-label="jInmol navmey" hidden></nav>
+        <p class="empty" id="empty" hidden>jInmol tu'lu'be'.</p>
+
+        <div class="subsection" id="workflows">
+          <div class="section-head" data-reveal>
+            <p class="kicker">pipeline chenqa'laHbogh</p>
+            <h3 class="sub-title">Workflows</h3>
+            <p class="muted">Snakemake Nextflow je lo'taHvIS Qul naQ; container 'ej Daq mI' ghaj. 'op cha' QuQ lo'.</p>
+          </div>
+          <div class="toolbar" id="wf-toolbar" data-reveal>
+            <div class="filters" id="wf-filters" role="tablist" aria-label="workflow QuQmey"><span class="pill" aria-hidden="true"></span></div>
+          </div>
+          <div class="grid" id="wf-grid" aria-live="polite"></div>
+          <nav class="pager" id="wf-pager" aria-label="workflow navmey" hidden></nav>
+          <p class="empty" id="wf-empty" hidden>workflow tu'lu'be'.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="wrap about">
+        <div data-reveal>
+          <p class="kicker">06 · QeDpa'</p>
+          <h2>'Iv maH?</h2>
+          <p>
+            LaBiOmicS (yIn De'QeD 'ej 'omIgh QeD QeDpa') Mogi das Cruzes DuSaQ (UMC) Daq tu'lu'. yIn mIw ghom (NIB) jan Qul ghom (NPT) je muv, 'ej UMC Biotechnology Biomedical Engineering ghojmoH ghommey muv. genomics, transcriptomics, microbiome, metagenomics je Qul QeDpa'; De'QeD molecular yInQeD je muvmoH, yIn pat mIllogh, Qu', choH je ghel jang.
+          </p>
+          <p>
+            DaH jInmolmey: ghot pIv, Ha'DIbaH pIv, Sep yIn mIw je. tangqa' nIm microbiome, Autism chor microbiome, tlhIch vape je nuj QIH, biogas ghurmoHmeH biodigester mach, neotropical ghotI' mitochondria phylogenomics, tera' targh transcriptome lncRNAs je.
+          </p>
+          <p>
+            QeD poS chutmey wIpab: De', ngoq, mIw je Hoch ghotvaD poS. <a href="#ciencia-aberta">chay' wIta' yIlegh</a>.
+          </p>
+          <h3 class="infra-title">jan</h3>
+          <dl class="infra">
+            <div><dt>naDev jan</dt><dd>2 De'wI' tIn + 12 De'wI'</dd></div>
+            <div><dt>Hop jan</dt><dd>Galaxy Project (US, EU, AU)</dd></div>
+            <div><dt>Workflows</dt><dd>Nextflow / Snakemake</dd></div>
+          </dl>
+        </div>
+        <div data-reveal style="--i:1">
+          <article class="person">
+            <p class="kicker">DevwI'</p>
+            <div class="person-top">
+              <img class="person-avatar" src="../images/fabiano-menegidio.jpg" alt="Prof. Dr. Fabiano Bezerra Menegidio mIllogh" width="64" height="64" loading="lazy">
+              <h3><small class="person-title">Prof. Dr.</small> <span class="person-name">Fabiano Bezerra Menegidio</span></h3>
+            </div>
+            <p>
+              yInQeD QeDpIn De'wI' QeDpIn je ghaH; Biotechnology Daq cha' patlh Hev. Qu'Daj Hoch, QeD raS terminal je ghomDaq: LaBiOmicS DevmoH, UMC ghojmoH ghommey Daq ghojmoH.
+            </p>
+            <p>
+              Qul parasite ghaH, 'ej Hem. QaQ Qulqa'lu'bogh De' poS lo'laHqu'; lIjlu'bogh mI' tetlh lo'laHbe'. genomics, transcriptomics, microbiome, metagenomics je Qul; reH ngoq poS Hoch ghot Qapqa'laHbogh workflow je lo'.
+            </p>
+            <p>
+              DuSaQ Hop, Suy'Daq yIn De'QeD qem: EasyOmics, Brycon Soluções Biotecnológicas, Dayhoff Solutions je chenmoHwI' CTO je ghaH (HIja', <a href="#dayhoff">Margaret Dayhoff</a> quvmoH pong, yIn De'QeD SoS).
+            </p>
+            <p class="person-fun">
+              <span class="person-fun-ico" aria-hidden="true">11/03</span>
+              <span>jar wej jaj 11 boghpu', yIn De'QeD jaj. Qu'Daj ghItlhlu'pu' genome Daq!</span>
+            </p>
+            <div class="person-links">
+              <a class="btn" href="http://lattes.cnpq.br/2745899638505571" target="_blank" rel="noopener">Lattes ghItlh</a>
+              <a class="btn" href="https://www.linkedin.com/in/fabianomenegidio/" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="btn" href="mailto:fabianomenegidio@umc.br" title="fabianomenegidio@umc.br" aria-label="fabianomenegidio@umc.br QIn yIngeH">E-mail</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bits" class="section section-alt bits" aria-labelledby="bits-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">bio → bits</p>
+          <h2 id="bits-title">Hoch base, cha' bit</h2>
+          <p class="muted">De'wI'vaD, genome 'oH cha' mI' tlhegh'e'. 2bit mIw Daq, Hoch nucleotide cha' bit neH lo':
+            <span class="bit-key"><b class="b-a">A</b> 00 <b class="b-c">C</b> 01 <b class="b-g">G</b> 10 <b class="b-t">T</b> 11</span>.
+            ngoq DalaDmeH, tlhegh Dung ghop yIHej (pagh nItlh yIlo').</p>
+        </div>
+      </div>
+      <div class="bits-stage">
+        <canvas id="bits-canvas" aria-hidden="true"></canvas>
+        <p class="bits-readout" id="bits-readout" aria-hidden="true"></p>
+      </div>
+    </section>
+
+    <section id="oportunidades" class="section opp">
+      <div class="wrap">
+        <div class="section-head opp-head" data-reveal>
+          <p class="kicker">07 · DuHmey</p>
+          <h2>maH tlhej QeD yIta'!</h2>
+          <p class="muted">yIn De'QeD Daq cha' He ghom. ghojwI'pu' wInej: jInmol teH Daq ngoq poS Daq je ghoj lumaS.</p>
+        </div>
+
+        <div class="paths" role="radiogroup" aria-label="He yIwIv" data-reveal>
+          <article class="path" data-axis="exatas" tabindex="0" role="radio" aria-checked="false" aria-label="He: mI' QeD 'ej De'wI'">
+            <span class="path-badge" aria-hidden="true">wIvlu'</span>
+            <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8 9-4 3 4 3m8-6 4 3-4 3M14 5l-4 14"/></svg></span>
+            <p class="path-sub">ngoq vo' yInQeDDaq</p>
+            <h3>mI' QeD 'ej De'wI'</h3>
+            <p class="path-lead">De'wI' QeD, jonta' QeD, mI' QeD, Hap QeD je ghojwI'vaD: yIn De' DaQulmeH ngoq mIllogh je Dalo'.</p>
+            <ul class="path-courses"><li>De'wI' QeD</li><li>De' pat</li><li>jonta' QeD</li><li>mI' boS QeD</li><li>mI' QeD</li><li>Hap QeD</li></ul>
+            <h4>QeDpa' Daq</h4>
+            <ul class="path-todo"><li>pipeline workflow je chenqa'laHbogh</li><li>'omIgh De' Daq machine learning</li><li>Python luch poS</li><li>De'wI' tIn Galaxy je Daq Qap</li></ul>
+            <p class="path-nice"><b>QaQ:</b> Python pagh R, Linux, Git je. yInQeD naDev Daghoj.</p>
+          </article>
+          <div class="hub" aria-hidden="true">
+            <span class="hub-line hub-l"></span>
+            <span class="hub-core">
+              <svg viewBox="0 0 32 32" width="40" height="40"><g fill="none" stroke-linecap="round"><path d="M12.6 16h6.8" stroke="#ffb066" stroke-width="3.4"/><path d="M22.5 5C22.5 11 9.5 10.5 9.5 16S22.5 21 22.5 27" stroke="currentColor" stroke-width="3.6" opacity=".55"/><path d="M9.5 5C9.5 11 22.5 10.5 22.5 16S9.5 21 9.5 27" stroke="currentColor" stroke-width="3.6"/></g></svg>
+              <b>yIn De'QeD</b>
+            </span>
+            <span class="hub-line hub-r"></span>
+          </div>
+          <article class="path" data-axis="biologicas" tabindex="0" role="radio" aria-checked="false" aria-label="He: yInQeD 'ej pIv">
+            <span class="path-badge" aria-hidden="true">wIvlu'</span>
+            <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 3c0 5 10 4 10 9s-10 4-10 9M17 3c0 5-10 4-10 9s10 4 10 9M8.5 6.5h7M8.5 17.5h7"/></svg></span>
+            <p class="path-sub">raS vo' De'Daq</p>
+            <h3>yInQeD 'ej pIv</h3>
+            <p class="path-lead">yInQeD pIv QeD je ghojwI'vaD: tlhegh laD De' DaQulmeH, chenqa'laHbogh mIw Dalo'.</p>
+            <ul class="path-courses"><li>yInQeD</li><li>Qel yInQeD</li><li>yIn mIw QeD</li><li>Ha'DIbaH Qel QeD</li><li>Hergh QeD</li><li>Qel QeD</li></ul>
+            <h4>QeDpa' Daq</h4>
+            <ul class="path-todo"><li>microbiome 'ej metagenomics</li><li>RNA-Seq 'ej gene ghomHom</li><li>mitochondria genomics 'ej phylogeny</li><li>yIn yajghach 'ej QeD ghItlh</li></ul>
+            <p class="path-nice"><b>QaQ:</b> molecular yInQeD Sov. ngoq naDev Daghoj.</p>
+          </article>
+        </div>
+
+        <div class="ppgs" data-reveal>
+          <div class="ppgs-head">
+            <p class="ppgs-label">UMC Daq patlh Dun</p>
+            <h3>cha' ghojmoH ghom, cha' He</h3>
+            <p class="ppgs-note"><span class="ppgs-dot dx"></span><span class="ppgs-dot db"></span>cha' ghom Hev mI' QeD ghojwI' yInQeD ghojwI' je.</p>
+          </div>
+          <article class="ppg">
+            <span class="ppg-icon"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3M7.5 14h9"/></svg></span>
+            <div><small>ghojmoH ghom:</small><h4>yIn mIw QeD</h4><p>microbiome, metagenomics, transcriptomics, genomics je.</p></div>
+            <span class="ppg-tag">Master, PhD je</span>
+          </article>
+          <article class="ppg">
+            <span class="ppg-icon"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+            <div><small>ghojmoH ghom:</small><h4>Qel jonta' QeD</h4><p>De'wI' yInQeD, De'wI' Qub, pIv luch je.</p></div>
+            <span class="ppg-tag">Master</span>
+          </article>
+        </div>
+
+        <fieldset class="journey" data-reveal>
+          <legend>nuqDaq SoH?</legend>
+          <div class="journey-track">
+            <span class="journey-fill" aria-hidden="true"></span>
+            <label class="step" data-level="ic">
+              <input type="radio" name="opp-level" value="ic" checked>
+              <span class="step-dot" aria-hidden="true">1</span>
+              <span class="step-txt"><small>ghojwI'</small><b>Qul wa'DIch</b><em>Qul jInmol wa'DIch; ghojmoHwI' Sum.</em></span>
+            </label>
+            <label class="step" data-level="estagio">
+              <input type="radio" name="opp-level" value="estagio">
+              <span class="step-dot" aria-hidden="true">2</span>
+              <span class="step-txt"><small>ghojwI'</small><b>QeDpa' Qu'</b><em>Hoch jaj QeDpa' Qu': Qul, pipeline, luch.</em></span>
+            </label>
+            <label class="step" data-level="tutoria">
+              <input type="radio" name="opp-level" value="tutoria">
+              <span class="step-dot" aria-hidden="true">3</span>
+              <span class="step-txt"><small>ghojwI'</small><b>ghojmoH QaH</b><em>ghojmoH ghom DaQaH, yIn De'QeD ghojmoH Daghoj.</em></span>
+            </label>
+            <label class="step" data-level="mestrado">
+              <input type="radio" name="opp-level" value="mestrado">
+              <span class="step-dot" aria-hidden="true">4</span>
+              <span class="step-txt"><small>ghojwI' Dun</small><b>Master</b><em>UMC ghojmoH ghom wa' Daq ghItlh.</em></span>
+            </label>
+            <label class="step" data-level="doutorado">
+              <input type="radio" name="opp-level" value="doutorado">
+              <span class="step-dot" aria-hidden="true">5</span>
+              <span class="step-txt"><small>ghojwI' Dun</small><b>PhD</b><em>Qul chu', ghItlhmey, luch poS je.</em></span>
+            </label>
+            <label class="step" data-level="posdoc">
+              <input type="radio" name="opp-level" value="posdoc">
+              <span class="step-dot" aria-hidden="true">6</span>
+              <span class="step-txt"><small>PhD pIq</small><b>PhD pIq Qul</b><em>jInmollIj, ghojmoH QaH, Qul tlhegh DevmoH.</em></span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="apply" data-reveal>
+          <form class="apply-form" id="apply-form" novalidate>
+            <p class="apply-kicker">jImuvqang</p>
+            <h3>QInlIj yIghItlh</h3>
+            <p class="apply-sub">potlh De' yIghItlh; QIn ghItlhlu'. naDevvo' ngeHlu'be': QInlIj De'wI' Daq poSmoHlu'.</p>
+            <div class="opp-choice" aria-live="polite">
+              <span class="choice-chip choice-axis"><i aria-hidden="true"></i><span id="opp-axis-txt">mI' QeD 'ej De'wI'</span></span>
+              <span class="choice-chip" id="opp-level-txt">Qul wa'DIch</span>
+            </div>
+            <div class="fields">
+              <label class="field"><span>pong</span><input id="ap-name" name="nome" autocomplete="name" placeholder="ponglIj"></label>
+              <label class="field"><span>ghojmoH ghom 'ej DuSaQ</span><input id="ap-course" name="curso" placeholder="chovnatlh: Qel yInQeD, UMC, 5DIch poH"></label>
+              <label class="field field-wide"><span>Lattes pagh GitHub <em>DaneHchugh</em></span><input id="ap-link" name="link" inputmode="url" placeholder="https://"></label>
+              <label class="field field-wide"><span>nuq DaSaH? <em>DaneHchugh</em></span><textarea id="ap-msg" name="interesses" rows="2" placeholder="chovnatlh: microbiome, machine learning, RNA-Seq…"></textarea></label>
+            </div>
+            <div class="apply-actions">
+              <a class="btn btn-primary btn-glow" id="opp-mail" href="mailto:labiomics@bioinformatica.com.br">QIn yIpoSmoH
+                <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10m-4-4 4 4-4 4"/></svg>
+              </a>
+              <button type="button" class="btn apply-copy" id="ap-copy" data-copy=""><span>QIn velqa'</span></button>
+            </div>
+          </form>
+          <div class="mail-preview" aria-label="QIn yIlegh">
+            <div class="mp-bar" aria-hidden="true"><i></i><i></i><i></i><span>QIn chu'</span></div>
+            <dl class="mp-head">
+              <div><dt>HevwI'</dt><dd>labiomics@bioinformatica.com.br</dd></div>
+              <div><dt>meq</dt><dd id="mp-subject"></dd></div>
+            </dl>
+            <div class="mp-body" id="mp-body"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="footer">
+    <div class="wrap">
+      <div class="cta-panel" data-reveal>
+        <svg class="cta-art" viewBox="0 0 400 400" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-linecap="round">
+            <path d="M120 -20C120 80 280 70 280 170S120 270 120 370S280 470 280 520" stroke-width="10"/>
+            <path d="M280 -20C280 80 120 70 120 170S280 270 280 370S120 470 120 520" stroke-width="10" opacity=".55"/>
+            <path d="M150 40h100M140 120h120M150 220h100M140 300h120" stroke-width="6" opacity=".35"/>
+          </g>
+        </svg>
+        <div class="cta-main">
+          <p class="kicker">08 · maQumjaj</p>
+          <h2>maQumjaj!</h2>
+          <p>DuSaQ, Qul ghom, Suy' ghom je: Qul wIta'meH, P&amp;D jInmol, luch poSmaj je. QeDpa'vaD yIghItlh!</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-glow cta-mail" href="mailto:labiomics@bioinformatica.com.br">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4zm0 0 8 7 8-7"/></svg>
+              labiomics@bioinformatica.com.br
+            </a>
+            <button type="button" class="btn cta-copy" id="copy-mail" data-copy="labiomics@bioinformatica.com.br" aria-label="QIn Daq velqa'">
+              <svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5.5 5.5V3.2c0-.4.3-.7.7-.7h6.6c.4 0 .7.3.7.7v6.6c0 .4-.3.7-.7.7h-2.3M3.2 5.5h6.6c.4 0 .7.3.7.7v6.6c0 .4-.3.7-.7.7H3.2c-.4 0-.7-.3-.7-.7V6.2c0-.4.3-.7.7-.7z"/></svg>
+              <span>velqa'</span>
+            </button>
+          </div>
+        </div>
+        <dl class="cta-info">
+          <div><span class="cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></span><dt>nuqDaq maH?</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Universidade%20de%20Mogi%20das%20Cruzes%2C%20Av.%20Dr.%20C%C3%A2ndido%20Xavier%20de%20Almeida%20Souza%2C%20200%2C%20Mogi%20das%20Cruzes%20-%20SP" target="_blank" rel="noopener">NIB | NPT · Universidade de Mogi das Cruzes<br>Av. Dr. Cândido Xavier de Almeida Souza,&nbsp;200<br>Mogi das Cruzes, SP</a></dd></div>
+          <div><span class="cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg></span><dt>ghojwI'pu'</dt><dd><a href="#oportunidades">Qul wa'DIch, QeDpa' Qu', ghojmoH QaH, Master, PhD, PhD pIq Qul</a></dd></div>
+          <div><span class="cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><dt>ngoq poS</dt><dd><a href="https://github.com/LaBiOmicS" target="_blank" rel="noopener">github.com/LaBiOmicS</a></dd></div>
+        </dl>
+      </div>
+      <section class="evo" id="evolucao" aria-labelledby="evo-title" data-reveal>
+        <div class="evo-head">
+          <p class="kicker">Theodosius Dobzhansky, 1973</p>
+          <blockquote class="evo-quote">
+            <p id="evo-title"><em>yIn choH</em> wovmoHbe'chugh, yInQeD Daq pagh yajlu'.</p>
+            <footer lang="en">“Nothing in biology makes sense except in the light of evolution.”</footer>
+          </blockquote>
+          <p class="evo-lead">yInQeD Hoch muvmoHbogh qech 'oH yIn choH'e', 'ej naDev wIta'bogh Hoch yajmoH. tlhegh wIchelDI', qun wIchel. Hoch QeDpa' Qul ghel: genome Daq nuq ghItlhpu' natural selection, drift, poH je?</p>
+        </div>
+        <ol class="evo-tree">
+          <li style="--k:0"><b>genomics 'ej mitogenomics</b><span>genome wIchelDI', Segh qun ja'; neotropical ghotI' phylogeny chenqa'moH mitogenome.</span></li>
+          <li style="--k:1"><b>DIrar 'ej PAM mIllogh</b><span>DIrar DamI'DI', cha' tlhegh chevbogh choH 'ar DaSIm. yIn choH Sor lo'taHvIS PAM chenmoH Dayhoff.</span></li>
+          <li style="--k:2"><b>transcriptomics</b><span>Seghmey rap gene ghomHom je Qu' 'agh; yIn choHtaHvIS, lncRNAs nom moj 'ej nom ngab.</span></li>
+          <li style="--k:3"><b>microbiome 'ej virome</b><span>tay' choH rewbe' mach je; disbiosis 'oH ngo' rarghach QIH'e'.</span></li>
+          <li style="--k:4"><b>resistome</b><span>antimicrobial resistance 'oH DaH natural selection'e': qo'Daq, Qel pa'Daq je.</span></li>
+          <li style="--k:5"><b>mitochondria peptide</b><span>mitochondria velqa' NUMTs je DamuvHa'DI', mitochondria vo' nucleus Daq DNA vIHghach qun DalaD.</span></li>
+        </ol>
+        <p class="ref">Dobzhansky T. Nothing in Biology Makes Sense except in the Light of Evolution. <span class="nw"><em>Am Biol Teach</em> 1973;35(3):125–129.</span> <a href="https://doi.org/10.2307/4444260" target="_blank" rel="noopener">doi:10.2307/4444260</a></p>
+      </section>
+      <div class="footer-inner">
+        <img class="footer-emblem" src="../images/emblema-labiomics.png" srcset="../images/emblema-labiomics@2x.png 2x, ../images/emblema-labiomics@3x.png 3x" width="200" height="143" loading="lazy" decoding="async" alt="LaBiOmicS · yIn De'QeD 'ej 'omIgh QeD QeDpa'">
+        <div class="footer-text">
+          <strong>LaBiOmicS</strong> · yIn De'QeD 'ej 'omIgh QeD QeDpa'
+          <p class="muted small">NIB | NPT · Universidade de Mogi das Cruzes, Mogi das Cruzes, SP</p>
+          <p class="muted quote">“yIn wIyaj, De' wa' wa'.”</p>
+          <ul class="footer-links">
+            <li><a href="https://labiomics.bioinformatica.com.br/" target="_blank" rel="noopener">DuSaQ Daq</a></li>
+            <li><a href="https://github.com/LaBiOmicS" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </div>
+        <ul class="open-badges" aria-label="QeDpa' chutmey">
+          <li class="ob ob-science"><span class="ob-l"><svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4.5 7V4.8a3.5 3.5 0 0 1 6.8-1.2"/><rect x="2.5" y="7" width="11" height="7.5" rx="1.6" fill="currentColor"/></svg>open</span><span class="ob-r">science</span></li>
+          <li class="ob ob-data"><span class="ob-l"><svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4.5 7V4.8a3.5 3.5 0 0 1 6.8-1.2"/><rect x="2.5" y="7" width="11" height="7.5" rx="1.6" fill="currentColor"/></svg>open</span><span class="ob-r">data</span></li>
+          <li class="ob ob-source"><span class="ob-l"><svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4.5 7V4.8a3.5 3.5 0 0 1 6.8-1.2"/><rect x="2.5" y="7" width="11" height="7.5" rx="1.6" fill="currentColor"/></svg>open</span><span class="ob-r">source</span></li>
+          <li class="ob ob-knowledge"><span class="ob-l"><svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4.5 7V4.8a3.5 3.5 0 0 1 6.8-1.2"/><rect x="2.5" y="7" width="11" height="7.5" rx="1.6" fill="currentColor"/></svg>open</span><span class="ob-r">knowledge</span></li>
+          <li><a class="ob ob-parasite" href="#ciencia-aberta"><span class="ob-l"><svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11"><path fill="currentColor" d="M8 1l4 2.3v4.4L8 10 4 7.7V3.3z"/><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M8 10v3M5 15l3-2 3 2"/></svg>research</span><span class="ob-r">parasite</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="dx-lane" id="dx-lane">
+      <div class="dx-top">
+        <div class="dx-hud" id="dx-hud">
+          <span class="dx-stats" id="dx-stats"></span>
+          <span class="dx-msg" id="dx-msg" aria-live="polite"></span>
+          <span class="keys">← → yIyIt · chIm yISup · Esc yImej</span>
+        </div>
+        <button type="button" class="dx-top-btn" id="dx-up" aria-label="Dung yIghoS"><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6"/></svg><span>Dung</span></button>
+        <button type="button" class="dx-play" id="dx-play" aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 11h4M8 9v4M15 12h.01M18 10h.01M17.3 5H6.7a4 4 0 0 0-4 3.6l-.6 5.2A3 3 0 0 0 5 17c1 0 1.5-.5 2-1l1.4-1.4A2 2 0 0 1 9.8 14h4.4a2 2 0 0 1 1.4.6L17 16c.5.5 1 1 2 1a3 3 0 0 0 2.9-3.2l-.6-5.2A4 4 0 0 0 17.3 5z"/></svg>
+          <span>Mr. DNA tlhej yIQuj</span>
+        </button>
+      </div>
+      <div class="dx-field" id="dx-field">
+      <div class="dx-bases" id="dx-bases" aria-hidden="true"></div>
+      <div class="dx-bot" id="dx" aria-hidden="true">
+        <p class="dx-say" id="dx-say"></p>
+        <svg class="dx-svg" viewBox="-30 -4 60 96" width="78" height="125">
+          <g class="dx-bob">
+            <g class="dx-leg dx-leg-l"><path d="M-5 70v12"/><path class="dx-shoe" d="M-10 84h8a3 3 0 0 0-3-4h-3a2 2 0 0 0-2 2z"/></g>
+            <g class="dx-leg dx-leg-r"><path d="M5 70v12"/><path class="dx-shoe" d="M10 84h-8a3 3 0 0 1 3-4h3a2 2 0 0 1 2 2z"/></g>
+            <path class="dx-arm dx-arm-l" d="M-12 44q-9 4-12 12"/>
+            <path class="dx-arm dx-arm-r" d="M12 44q9 4 12 12"/>
+            <g class="dx-body" transform="translate(0 30)"><g transform="translate(0 0)"><g class="dx-rung" style="--k:0"><line x1="-11" x2="11"/><circle class="dx-n0" cx="-11" r="3.3"/><circle class="dx-n2" cx="11" r="3.3"/></g></g><g transform="translate(0 7)"><g class="dx-rung" style="--k:1"><line x1="-11" x2="11"/><circle class="dx-n1" cx="-11" r="3.3"/><circle class="dx-n3" cx="11" r="3.3"/></g></g><g transform="translate(0 14)"><g class="dx-rung" style="--k:2"><line x1="-11" x2="11"/><circle class="dx-n2" cx="-11" r="3.3"/><circle class="dx-n0" cx="11" r="3.3"/></g></g><g transform="translate(0 21)"><g class="dx-rung" style="--k:3"><line x1="-11" x2="11"/><circle class="dx-n3" cx="-11" r="3.3"/><circle class="dx-n1" cx="11" r="3.3"/></g></g><g transform="translate(0 28)"><g class="dx-rung" style="--k:4"><line x1="-11" x2="11"/><circle class="dx-n0" cx="-11" r="3.3"/><circle class="dx-n2" cx="11" r="3.3"/></g></g><g transform="translate(0 35)"><g class="dx-rung" style="--k:5"><line x1="-11" x2="11"/><circle class="dx-n1" cx="-11" r="3.3"/><circle class="dx-n3" cx="11" r="3.3"/></g></g></g>
+            <g class="dx-head">
+              <circle cx="0" cy="16" r="15"/>
+              <g class="dx-eyes"><ellipse cx="-5.5" cy="14" rx="2.4" ry="3"/><ellipse cx="5.5" cy="14" rx="2.4" ry="3"/></g>
+              <path class="dx-smile" d="M-5 21q5 4.5 10 0"/>
+              <circle class="dx-cheek" cx="-10" cy="20" r="2.2"/><circle class="dx-cheek" cx="10" cy="20" r="2.2"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+      </div>
+      <div class="dx-pad" id="dx-pad" aria-hidden="true">
+        <button type="button" data-key="left" tabindex="-1">◀</button><button type="button" data-key="jump" tabindex="-1">▲</button><button type="button" data-key="right" tabindex="-1">▶</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="jump" id="jump">
+    <button type="button" class="jump-btn" id="jump-up" aria-label="Dung yIghoS" title="Dung yIghoS"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+    <button type="button" class="jump-btn" id="jump-down" aria-label="bIng yIghoS" title="bIng yIghoS"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m-6-6 6 6 6-6"/></svg></button>
+  </div>
+
+  <script>window.I18N = {"ui":{"decimal":".","rotator":["yIn De'QeD","De'wI' Qub Qul","ghojmoHmeH De' teH"],"statLines":"Qul tlheghmey","statTools":"luch poS","statOpen":"ngoq poS","platforms":"jan","topics":"Qu'mey","language":"Hol","license":"chaw'","version":"mI'","projectSite":"jInmol Daq","docs":"ghItlh","engines":"QuQmey","howToRun":"chay' Qap","copyCmd":"ra' velqa'","workflow":"workflow","prevPage":"nav ret","prev":"ret","page":"nav","nextPage":"nav veb","next":"veb","of":"/","projectsNoun":"jInmolmey","workflowsNoun":"workflowmey","all":"Hoch","bothEngines":"cha' QuQ","wfSoon":"workflow wa'DIch ghoS. <a href=\"https://github.com/LaBiOmicS\" target=\"_blank\" rel=\"noopener\">LaBiOmicS GitHub<\/a> yIlegh.","aminoacids":{"A":["Ala","Alanine"],"R":["Arg","Arginine"],"N":["Asn","Asparagine"],"D":["Asp","Aspartate"],"C":["Cys","Cysteine"],"Q":["Gln","Glutamine"],"E":["Glu","Glutamate"],"G":["Gly","Glycine"],"H":["His","Histidine"],"I":["Ile","Isoleucine"],"L":["Leu","Leucine"],"K":["Lys","Lysine"],"M":["Met","Methionine"],"F":["Phe","Phenylalanine"],"P":["Pro","Proline"],"S":["Ser","Serine"],"T":["Thr","Threonine"],"W":["Trp","Tryptophan"],"Y":["Tyr","Tyrosine"],"V":["Val","Valine"],"*":["Stop","stop codon"],"X":["???","undetermined"]},"length":"tIq","bp":"bp","gcContent":"GC","codons":"codonmey","protein":"protein","codon":"codon","badSeq":"tlhegh mIgh: A, C, G, T (U ghap) yIlo', 3 nt puS","cmd":{"help":"QaH","ls":"ls","open":"legh","filter":"wIv","about":"maH","lines":"tlhegh","areas":"yoS","translate":"mugh","dna":"dna","contact":"Qum","theme":"rItlh","clear":"teq"},"catArg":{"all":"Hoch","ensino":"ghojmoH"},"help":{"ls":"jInmolmey 'ang (yIchu')","open":"jInmol 'ang","filter":"jInmolmey wIv","about":"QeDpa'","lines":"Qul tlheghmey","areas":"Qu' yoSmey","translate":"DNA → protein","dna":"tlhegh chu' chenmoH","contact":"QeDpa' Qum","theme":"wov/Hurgh choH","clear":"Qorwagh teq"},"argProject":"jInmol","aboutLine":"yIn De'QeD 'ej 'omIgh QeD QeDpa'","aboutSub":"Menegidio QeDpa' · QeD poS · chenqa'laHghach","usage":"lo':","min3":"3 nt puS","seeDogma":"yIn mIw Qorwagh yIlegh","themeIs":"rItlh:","dark":"Hurgh","light":"wov","notFoundProj":"jInmol tu'lu'be':","tryLs":"ls yInID","opening":"poSmoHlu'taH","badCat":"Segh Sovbe'lu':","filterIs":"wIvlu':","sudoDenied":"Qo'!","sudoMsg":"naDev Hoch QeD poS. sudo poQbe'lu'.","notFoundCmd":"jIyajbe':","typeHelpShort":"yIghItlh","termCmd":"ra'","typeHelpPre":"yIghItlh","typeHelpPost":"ra'mey DaleghmeH","axes":{"exatas":"mI' QeD 'ej De'wI'","biologicas":"yInQeD 'ej pIv"},"mail":{"subject":"[LaBiOmicS] {level} vIneH ({axis})","hello":"nuqneH, LaBiOmicS!\n\npongwIj ","name":"ponglIj","from":" 'oH. ","course":"ghojmoH ghom 'ej DuSaQ","interest":" vIghoj. ","axis":" vIneH; He: ","topics":"Qu' vISaHbogh: ","cv":"ghItlhwIj: ","bye":"maja'chuqjaj.\n\nQapla'!","to":"HevwI'","subj":"meq","lowerLevel":false},"copied":"velqa'lu'!","facts":["nuqneH! Mr. DNA jIH, LaBiOmicS DNA tlhegh.","3100 'uy' base cha' ghaj ghot genome.","A T je, C G je: wIchevlaHbe'!","DNA cha'puj wa'logh jIrDI', 10.5 base cha' tu'lu'.","wa' ghot cell DNA DatIqmoHchugh, 2 meter tIq.","64 codon, 20 amino acid neH. law'qu'. Dun!","wa' lam ghop 1000 bacteria Segh law' ghaj.","bIQuj DaneH'a'? Dung \"Mr. DNA tlhej yIQuj\" yIchu'!"],"isStop":"codon mev 'oH!","protReady":"protein rIn:","nothingYet":"mugh pagh.","hudCodon":"codon","hudBases":"base","hudProtein":"protein","quitGame":"Quj yImej","playGame":"Mr. DNA tlhej yIQuj","gameStart":"base yIboS! wej DaboSDI', codon vImugh.","closeMenu":"HIDjolev yISoQmoH","openMenu":"HIDjolev yIpoSmoH"},"categories":{"bio":"yIn De'QeD","ia":"Qul De'wI' Qub luch","ensino":"ghojmoH 'ej De' poS"},"projects":{"nextSSR":{"summary":"microsatellite (SSR) nom 'ej lugh wInej, MISA rap; ra' tlhegh pagh De'wI' Qorwagh Daq.","details":"A drop-in MISA replacement written in Rust, with byte-for-byte identical output in compatibility mode. Native mode finds imperfect SSRs, designs primers and checks by in silico PCR that each pair amplifies a single product. HTML report, GFF3, BED and TSV; in the browser, data is analyzed locally, with no upload.","platforms":["CLI","Browser"],"tags":["microsatellites","MISA","primers","in silico PCR","WebAssembly"],"extraLabel":"Qorwagh Daq yIQap"},"q2-periobiome":{"summary":"QIIME 2 luch: Ho' bIng 16S rRNA De' lo'taHvIS Socransky ghom disbiosis mI' je SIm.","details":"For each sample, it reports the relative abundance of the Socransky complexes, the SMDI (49-species and simplified versions), PC2014_moderate and quality-control measures, each reference traceable to the literature. Validated on 16 public 16S datasets, with an offline HTML report and group comparisons.","tags":["oral microbiome","periodontitis","16S rRNA","dysbiosis","QIIME 2"]},"academic-peer-review":{"summary":"De'wI' Qub QaHbogh QeD ghItlh nuD ghom; DevwI' nuD ghItlh je.","details":"Deterministic audit before the review (statcheck, citations and retractions via OpenAlex, FAIR, AI provenance, hidden content, journal scope). Reports in Markdown, CSV, JSON and PDF.","tags":["peer review","research integrity","OpenAlex","statcheck"]},"congress-abstract-review":{"summary":"ghom ghItlh nuD: chut wIpab, Hoch chut mI' nob, ghom vaD mI' tetlh.","details":"Independent reviewers score each rubric criterion and the plugin suggests acceptance or rejection. Useful for the scientific committee and for authors who want to review their abstract before submitting.","tags":["scientific events","rubric","call for abstracts"]},"whoqol-toolkit":{"summary":"WHO chut lo'taHvIS WHOQOL ghelmey mI', mI' boS QeD je.","details":"Supports WHOQOL-BREF, OLD, EUROHIS-QOL 8, HIV, SRPB, DIS and WHOQOL-100. Produces APA tables, figures and a methods and results draft from a tested, deterministic Python package.","tags":["quality of life","psychometrics","WHOQOL-BREF","MCP"]},"HumaninFinder":{"summary":"mitogenome, contig, nucleus genome je Daq Humanin SHLP1-6 je wISam 'ej wIper.","details":"Locates each peptide by its position in the MT-RNR2 gene with HMM profiles, telling mitochondrial copies apart from NUMTs. Available on PyPI, as a Docker container and as a browser app.","platforms":["CLI","PyPI","Container","Browser"],"tags":["mitochondrial peptides","MT-RNR2","HMM","genomics"],"extraLabel":"Qorwagh Daq yIQap"},"EpiDados":{"summary":"pIv, epidemiology, De'QeD je ghojmoHmeH DATASUS De' teH.","details":"Interprofessional case studies (veterinary medicine, medicine, nursing, pharmacy, dentistry) and datasets ready for scikit-learn. Updated monthly via GitHub Actions and validated against TabNet.","platforms":["Website","AI-ready datasets"],"tags":["DATASUS","One Health","epidemiology","machine learning"]},"humaninFlow":{"summary":"Humanin SHLP1-6 je wInej, wa' mitogenome vo' ghot ghom naQ Daq.","details":"Brings HumaninFinder to Nextflow DSL2 and Snakemake: validates the input FASTA files, parallelizes on a workstation or HPC cluster and cross-references the peptides found with the samples' clinical and epidemiological metadata.","tags":["mitochondrial peptides","MT-RNR2","HPC","population genomics"]}}};</script>
+  <script src="../assets/projects.js?v=95763254"></script>
+  <script src="../assets/app.js?v=29ac534f"></script>
+</body>
+</html>

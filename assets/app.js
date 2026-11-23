@@ -1,6 +1,26 @@
 (function () {
   "use strict";
 
+  // Traduções: as páginas em outros idiomas definem window.I18N antes deste arquivo (gerado por scripts/build-i18n.py).
+  // Sem I18N, vale o português escrito aqui no código.
+  var I18N = window.I18N || {};
+  var UI = I18N.ui || {};
+  function t(key, pt) { return UI[key] != null ? UI[key] : pt; }
+  var DEC = t("decimal", ",");
+  function num(n, d) { return n.toFixed(d).replace(".", DEC); }
+  (function localize() {
+    var cats = I18N.categories || {}, over = I18N.projects || {};
+    Object.keys(cats).forEach(function (k) { if (window.CATEGORIES && k in window.CATEGORIES) window.CATEGORIES[k] = cats[k]; });
+    (window.PROJECTS || []).concat(window.WORKFLOWS || []).forEach(function (p) {
+      var o = over[p.name];
+      if (!o) return;
+      Object.keys(o).forEach(function (k) {
+        if (k === "extraLabel") { if (p.extra) p.extra.label = o[k]; }
+        else p[k] = o[k];
+      });
+    });
+  })();
+
   var categories = window.CATEGORIES || {};
   // Ordena pela ordem das categorias (bioinformática primeiro), mantendo a ordem original dentro de cada uma.
   var catOrder = Object.keys(categories);
@@ -299,7 +319,7 @@
   /* ---------------- Palavra rotativa ---------------- */
   (function rotator() {
     var el = $("rotator");
-    var words = ["bioinformática", "avaliação científica com IA", "ensino com dados reais"];
+    var words = t("rotator", ["bioinformática", "avaliação científica com IA", "ensino com dados reais"]);
     if (!el) return;
     var i = 0;
     setInterval(function () {
@@ -315,9 +335,9 @@
   /* ---------------- Contadores ---------------- */
   function renderStats() {
     var stats = [
-      ["Linhas de pesquisa", document.querySelectorAll(".rline").length, ""],
-      ["Ferramentas abertas", projects.length + workflows.length, ""],
-      ["Código aberto", 100, "%"],
+      [t("statLines", "Linhas de pesquisa"), document.querySelectorAll(".rline").length, ""],
+      [t("statTools", "Ferramentas abertas"), projects.length + workflows.length, ""],
+      [t("statOpen", "Código aberto"), 100, "%"],
     ];
     $("stats").innerHTML = stats.map(function (s) {
       return '<div><dt>' + s[0] + '</dt><dd data-count="' + s[1] + '" data-suffix="' + s[2] + '">' +
@@ -374,15 +394,15 @@
         "</div>" +
         '<p class="summary">' + esc(p.summary) + "</p>" +
         '<p class="details">' + esc(p.details) + "</p>" +
-        '<ul class="platforms" aria-label="Plataformas">' + plats + "</ul>" +
-        '<ul class="tags" aria-label="Temas">' + tags + "</ul>" +
+        '<ul class="platforms" aria-label="' + t("platforms", "Plataformas") + '">' + plats + "</ul>" +
+        '<ul class="tags" aria-label="' + t("topics", "Temas") + '">' + tags + "</ul>" +
         '<dl class="meta">' +
-          "<div><dt>Linguagem</dt><dd>" + esc(p.language) + "</dd></div>" +
-          "<div><dt>Licença</dt><dd>" + esc(p.license) + "</dd></div>" +
-          '<div><dt>Versão</dt><dd class="loading" data-version="' + esc(p.repo) + '">…</dd></div>' +
+          "<div><dt>" + t("language", "Linguagem") + "</dt><dd>" + esc(p.language) + "</dd></div>" +
+          "<div><dt>" + t("license", "Licença") + "</dt><dd>" + esc(p.license) + "</dd></div>" +
+          '<div><dt>' + t("version", "Versão") + '</dt><dd class="loading" data-version="' + esc(p.repo) + '">…</dd></div>' +
         "</dl>" +
         '<div class="actions">' +
-          '<a class="btn btn-primary" href="' + esc(p.site) + '" target="_blank" rel="noopener">' + ICON_WEB + " Site do projeto</a>" +
+          '<a class="btn btn-primary" href="' + esc(p.site) + '" target="_blank" rel="noopener">' + ICON_WEB + " " + t("projectSite", "Site do projeto") + "</a>" +
           '<a class="btn" href="' + esc(gh) + '" target="_blank" rel="noopener">' + ICON_GH + " GitHub</a>" +
         "</div>" +
         extra +
@@ -434,13 +454,13 @@
       if (nav.hidden) { nav.innerHTML = ""; return; }
       var from = page * PER_PAGE + 1, to = Math.min(list.length, from + PER_PAGE - 1);
       nav.innerHTML =
-        '<button type="button" class="pg-step" data-page="' + (page - 1) + '"' + (page === 0 ? " disabled" : "") + ' aria-label="Página anterior">' + ICON_PREV + "<span>Anterior</span></button>" +
+        '<button type="button" class="pg-step" data-page="' + (page - 1) + '"' + (page === 0 ? " disabled" : "") + ' aria-label="' + t("prevPage", "Página anterior") + '">' + ICON_PREV + "<span>" + t("prev", "Anterior") + "</span></button>" +
         '<ol class="pg-nums">' + pageNums(pages).map(function (n) {
           return n < 0 ? '<li class="pg-gap" aria-hidden="true">…</li>'
-            : '<li><button type="button" data-page="' + n + '"' + (n === page ? ' aria-current="page"' : "") + ' aria-label="Página ' + (n + 1) + '">' + (n + 1) + "</button></li>";
+            : '<li><button type="button" data-page="' + n + '"' + (n === page ? ' aria-current="page"' : "") + ' aria-label="' + t("page", "Página") + " " + (n + 1) + '">' + (n + 1) + "</button></li>";
         }).join("") + "</ol>" +
-        '<button type="button" class="pg-step" data-page="' + (page + 1) + '"' + (page === pages - 1 ? " disabled" : "") + ' aria-label="Próxima página"><span>Próxima</span>' + ICON_NEXT + "</button>" +
-        '<p class="pg-info">' + from + "–" + to + " de " + list.length + " " + noun + "</p>";
+        '<button type="button" class="pg-step" data-page="' + (page + 1) + '"' + (page === pages - 1 ? " disabled" : "") + ' aria-label="' + t("nextPage", "Próxima página") + '"><span>' + t("next", "Próxima") + "</span>" + ICON_NEXT + "</button>" +
+        '<p class="pg-info">' + from + "–" + to + " " + t("of", "de") + " " + list.length + " " + noun + "</p>";
     }
     function render() {
       var pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
@@ -476,7 +496,7 @@
       },
     };
   }
-  var projPager = makePager(grid, $("pager"), "projetos");
+  var projPager = makePager(grid, $("pager"), t("projectsNoun", "projetos"));
 
   // Filtragem com animação FLIP: os cards que permanecem deslizam até a nova posição.
   // Devolve quantos cards ficaram visíveis.
@@ -509,7 +529,7 @@
   function renderFilters() {
     var counts = {};
     projects.forEach(function (p) { counts[p.category] = (counts[p.category] || 0) + 1; });
-    var items = [["all", "Todos", projects.length]].concat(
+    var items = [["all", t("all", "Todos"), projects.length]].concat(
       Object.keys(categories).filter(function (k) { return counts[k]; }).map(function (k) {
         return [k, categories[k], counts[k]];
       })
@@ -636,7 +656,7 @@
     var run = eng.filter(function (k) { return w.run && w.run[k]; }).map(function (k) {
       return '<div class="run-line"><span class="eng eng-' + k + '">' + esc(engines[k]) + "</span>" +
         "<code>" + esc(w.run[k]) + "</code>" +
-        '<button type="button" class="run-copy" data-copy="' + esc(w.run[k]) + '" aria-label="Copiar comando ' + esc(engines[k]) + '">' + ICON_COPY + "</button></div>";
+        '<button type="button" class="run-copy" data-copy="' + esc(w.run[k]) + '" aria-label="' + t("copyCmd", "Copiar comando") + " " + esc(engines[k]) + '">' + ICON_COPY + "</button></div>";
     }).join("");
     return (
       '<article class="card wf-card" id="w-' + slug(w) + '" data-cat="bio">' +
@@ -644,20 +664,20 @@
           '<span class="avatar" aria-hidden="true">' + esc(initials(w.name)) + "</span>" +
           "<div>" +
             '<h3 title="' + esc(w.name) + '">' + esc(w.name).replace(/-/g, "-<wbr>") + "</h3>" +
-            '<p class="cat"><span>Workflow</span><span class="status">' + esc(w.status) + "</span></p>" +
+            '<p class="cat"><span>' + t("workflow", "Workflow") + '</span><span class="status">' + esc(w.status) + "</span></p>" +
           "</div>" +
         "</div>" +
         '<p class="summary">' + esc(w.summary) + "</p>" +
         (w.details ? '<p class="details">' + esc(w.details) + "</p>" : "") +
-        '<ul class="platforms engines" aria-label="Motores">' + badges + "</ul>" +
-        (run ? '<div class="run" aria-label="Como rodar">' + run + "</div>" : "") +
-        (tags ? '<ul class="tags" aria-label="Temas">' + tags + "</ul>" : "") +
+        '<ul class="platforms engines" aria-label="' + t("engines", "Motores") + '">' + badges + "</ul>" +
+        (run ? '<div class="run" aria-label="' + t("howToRun", "Como rodar") + '">' + run + "</div>" : "") +
+        (tags ? '<ul class="tags" aria-label="' + t("topics", "Temas") + '">' + tags + "</ul>" : "") +
         '<dl class="meta">' +
-          "<div><dt>Licença</dt><dd>" + esc(w.license) + "</dd></div>" +
-          '<div><dt>Versão</dt><dd class="loading" data-version="' + esc(w.repo) + '">…</dd></div>' +
+          "<div><dt>" + t("license", "Licença") + "</dt><dd>" + esc(w.license) + "</dd></div>" +
+          '<div><dt>' + t("version", "Versão") + '</dt><dd class="loading" data-version="' + esc(w.repo) + '">…</dd></div>' +
         "</dl>" +
         '<div class="actions">' +
-          (w.site ? '<a class="btn btn-primary" href="' + esc(w.site) + '" target="_blank" rel="noopener">' + ICON_WEB + " Documentação</a>" : "") +
+          (w.site ? '<a class="btn btn-primary" href="' + esc(w.site) + '" target="_blank" rel="noopener">' + ICON_WEB + " " + t("docs", "Documentação") + "</a>" : "") +
           '<a class="btn" href="' + esc(gh) + '" target="_blank" rel="noopener">' + ICON_GH + " GitHub</a>" +
         "</div>" +
       "</article>"
@@ -674,7 +694,7 @@
     if (!workflows.length) {
       $("wf-toolbar").hidden = true;
       wfEmpty.hidden = false;
-      wfEmpty.innerHTML = 'Os primeiros workflows estão a caminho. Acompanhe no <a href="https://github.com/LaBiOmicS" target="_blank" rel="noopener">GitHub do LaBiOmicS</a>.';
+      wfEmpty.innerHTML = t("wfSoon", 'Os primeiros workflows estão a caminho. Acompanhe no <a href="https://github.com/LaBiOmicS" target="_blank" rel="noopener">GitHub do LaBiOmicS</a>.');
       return;
     }
     var counts = { all: workflows.length, both: 0 };
@@ -683,9 +703,9 @@
       eng.forEach(function (k) { counts[k] = (counts[k] || 0) + 1; });
       if (eng.length > 1) counts.both++;
     });
-    var items = [["all", "Todos"]]
+    var items = [["all", t("all", "Todos")]]
       .concat(engOrder.filter(function (k) { return counts[k]; }).map(function (k) { return [k, engines[k]]; }))
-      .concat(counts.both ? [["both", "Nos dois motores"]] : []);
+      .concat(counts.both ? [["both", t("bothEngines", "Nos dois motores")]] : []);
     wfFilters.insertAdjacentHTML("beforeend", items.map(function (it) {
       return '<button type="button" role="tab" data-cat="' + it[0] + '" aria-selected="' + (it[0] === wfActive) + '">' +
         esc(it[1]) + ' <span class="count">' + counts[it[0]] + "</span></button>";
@@ -697,7 +717,7 @@
       el.style.setProperty("--i", i % 3);
       if (finePointer && !reduce) tilt(el);
     });
-    var wfPager = makePager(wfGrid, $("wf-pager"), "workflows");
+    var wfPager = makePager(wfGrid, $("wf-pager"), t("workflowsNoun", "workflows"));
     wfPager.update(wfMatches, true);
     wfFilters.addEventListener("click", function (e) {
       var b = e.target.closest("button");
@@ -721,7 +741,7 @@
     var B = "TCAG", AA = "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG";
     var TABLE = {};
     for (var i = 0; i < 64; i++) TABLE[B[(i >> 4) & 3] + B[(i >> 2) & 3] + B[i & 3]] = AA[i];
-    var NAMES = {
+    var NAMES = t("aminoacids", null) || {
       A: ["Ala", "Alanina"], R: ["Arg", "Arginina"], N: ["Asn", "Asparagina"], D: ["Asp", "Aspartato"], C: ["Cys", "Cisteína"],
       Q: ["Gln", "Glutamina"], E: ["Glu", "Glutamato"], G: ["Gly", "Glicina"], H: ["His", "Histidina"], I: ["Ile", "Isoleucina"],
       L: ["Leu", "Leucina"], K: ["Lys", "Lisina"], M: ["Met", "Metionina"], F: ["Phe", "Fenilalanina"], P: ["Pro", "Prolina"],
@@ -791,10 +811,10 @@
       var prot = BIO.translate(seq), stop = prot.indexOf("*");
       var gc = BIO.gc(seq);
       metrics.innerHTML =
-        "<div><dt>Comprimento</dt><dd>" + seq.length + " pb</dd></div>" +
-        "<div><dt>Conteúdo GC</dt><dd>" + gc.toFixed(1).replace(".", ",") + '%</dd><span class="gc-bar"><i></i></span></div>' +
-        "<div><dt>Códons</dt><dd>" + codons.length + "</dd></div>" +
-        "<div><dt>Proteína</dt><dd>" + (stop === -1 ? prot.length : stop) + " aa</dd></div>";
+        "<div><dt>" + t("length", "Comprimento") + "</dt><dd>" + seq.length + " " + t("bp", "pb") + "</dd></div>" +
+        "<div><dt>" + t("gcContent", "Conteúdo GC") + "</dt><dd>" + num(gc, 1) + '%</dd><span class="gc-bar"><i></i></span></div>' +
+        "<div><dt>" + t("codons", "Códons") + "</dt><dd>" + codons.length + "</dd></div>" +
+        "<div><dt>" + t("protein", "Proteína") + "</dt><dd>" + (stop === -1 ? prot.length : stop) + " aa</dd></div>";
       requestAnimationFrame(function () { var b = metrics.querySelector(".gc-bar i"); if (b) b.style.width = gc + "%"; });
       go(0, true);
     }
@@ -807,7 +827,7 @@
       track.style.transform = "translateX(" + x + "px)";
       if (instant) { void track.offsetWidth; track.style.transition = ""; }
       var c = codons[idx], a = BIO.aa(c), n = BIO.NAMES[a];
-      now.innerHTML = "códon " + (idx + 1) + "/" + codons.length + " · <b>" + c.replace(/T/g, "U") + "</b> → <b>" + n[0] + "</b> " + n[1];
+      now.innerHTML = t("codon", "códon") + " " + (idx + 1) + "/" + codons.length + " · <b>" + c.replace(/T/g, "U") + "</b> → <b>" + n[0] + "</b> " + n[1];
     }
     function tick() {
       if (hover || !visible || !active || document.hidden || Date.now() < holdUntil) return;
@@ -836,7 +856,7 @@
       var dna = BIO.clean(input.value);
       if (dna.length < 3) {
         input.classList.remove("bad"); void input.offsetWidth; input.classList.add("bad");
-        now.textContent = "sequência inválida: use A, C, G, T (ou U), mínimo 3 nt";
+        now.textContent = t("badSeq", "sequência inválida: use A, C, G, T (ou U), mínimo 3 nt");
         holdUntil = Date.now() + 3500;
         return;
       }
@@ -880,27 +900,35 @@
       return '<button type="button" class="t-link ' + COLS[p.category] + '" data-proj="' + slug(p) + '">' + esc(name) +
         '</button><span class="t-dim">' + esc(p.status) + "</span>";
     }
+    // Nomes dos comandos no idioma da página; os nomes em português e em inglês sempre funcionam também.
+    var NAME = t("cmd", {
+      help: "ajuda", ls: "ls", open: "ver", filter: "filtrar", about: "sobre", lines: "linhas", areas: "areas",
+      translate: "traduzir", dna: "dna", contact: "contato", theme: "tema", clear: "limpar",
+    });
+    var ALIAS = {
+      ajuda: "help", ver: "open", filtrar: "filter", sobre: "about", linhas: "lines", traduzir: "translate",
+      contato: "contact", tema: "theme", limpar: "clear",
+    };
+    var CATARG = t("catArg", { all: "todos" });
     var CMDS = {
-      ajuda: function () {
-        return [
-          ["ls", "lista os projetos (clique para ver)"],
-          ["ver &lt;projeto&gt;", "mostra o card do projeto"],
-          ["filtrar &lt;ia|bio|ensino&gt;", "filtra o catálogo"],
-          ["sobre", "o laboratório"],
-          ["linhas", "linhas de pesquisa"],
-          ["areas", "áreas de atuação"],
-          ["traduzir &lt;seq&gt;", "DNA → proteína"],
-          ["dna [n]", "gera uma sequência aleatória"],
-          ["contato", "como falar com o laboratório"],
-          ["tema", "alterna claro/escuro"],
-          ["limpar", "limpa o terminal"],
-        ].map(function (c) { return '  <span class="t-bio">' + c[0] + "</span>" + new Array(Math.max(2, 27 - c[0].replace(/&lt;|&gt;/g, "x").length)).join(" ") + '<span class="t-dim">' + c[1] + "</span>"; });
+      help: function () {
+        var d = t("help", {
+          ls: "lista os projetos (clique para ver)", open: "mostra o card do projeto", filter: "filtra o catálogo",
+          about: "o laboratório", lines: "linhas de pesquisa", areas: "áreas de atuação", translate: "DNA → proteína",
+          dna: "gera uma sequência aleatória", contact: "como falar com o laboratório", theme: "alterna claro/escuro",
+          clear: "limpa o terminal",
+        });
+        var arg = { open: " &lt;" + t("argProject", "projeto") + "&gt;", filter: " &lt;ia|bio|" + esc(categoryArg("ensino")) + "&gt;", translate: " &lt;seq&gt;", dna: " [n]" };
+        return ["ls", "open", "filter", "about", "lines", "areas", "translate", "dna", "contact", "theme", "clear"].map(function (id) {
+          var c = esc(NAME[id]) + (arg[id] || "");
+          return '  <span class="t-bio">' + c + "</span>" + new Array(Math.max(2, 27 - c.replace(/&lt;|&gt;/g, "x").length)).join(" ") + '<span class="t-dim">' + d[id] + "</span>";
+        });
       },
       ls: function () { return projects.map(projLine); },
-      sobre: function () {
+      about: function () {
         return [
-          "Laboratório de Bioinformática e Ciências Ômicas",
-          '<span class="t-dim">Menegidio Lab · Ciência Aberta · reprodutibilidade</span>',
+          t("aboutLine", "Laboratório de Bioinformática e Ciências Ômicas"),
+          '<span class="t-dim">' + t("aboutSub", "Menegidio Lab · Ciência Aberta · reprodutibilidade") + "</span>",
         ];
       },
       areas: function () {
@@ -909,29 +937,31 @@
           return '<span class="t-g">0' + (i + 1) + "</span> " + esc(a.slice(0, k)) + '\n   <span class="t-dim">' + esc(a.slice(k + 2)) + "</span>";
         });
       },
-      linhas: function () {
+      lines: function () {
         return Array.prototype.map.call(document.querySelectorAll(".rline h3"), function (h, i) {
           return '<span class="t-dim">' + (i + 1) + ".</span> " + esc(h.textContent);
         });
       },
-      traduzir: function (arg) {
+      translate: function (arg) {
         var dna = BIO.clean(arg || "");
-        if (dna.length < 3) return ['<span class="t-err">uso:</span> traduzir ATGGCC... <span class="t-dim">(mínimo 3 nt)</span>'];
+        if (dna.length < 3) return ['<span class="t-err">' + t("usage", "uso:") + "</span> " + esc(NAME.translate) + ' ATGGCC... <span class="t-dim">(' + t("min3", "mínimo 3 nt") + ")</span>"];
         var prot = BIO.translate(dna);
         var col = { apolar: "t-bio", polar: "t-ia", basico: "t-g", acido: "t-ensino", stop: "t-err", x: "t-dim" };
         var p = prot.split("").map(function (a) { return '<span class="' + col[BIO.CLASS[a]] + '">' + a + "</span>"; }).join("");
         if (dogmaCtl) dogmaCtl.show(dna);
+        var lbl = t("protein", "Proteína").toLowerCase(), w = Math.max(lbl.length, 4) + 1;
+        var padTo = function (x) { return x + new Array(Math.max(1, w - x.length + 1)).join(" "); };
         return [
-          '<span class="t-dim">mRNA</span>     ' + esc(dna.replace(/T/g, "U").slice(0, 60)) + (dna.length > 60 ? "…" : ""),
-          '<span class="t-dim">proteína</span> ' + p,
-          '<span class="t-dim">GC ' + BIO.gc(dna).toFixed(1).replace(".", ",") + "% · " + dna.length + " pb · veja na aba dogma central</span>",
+          '<span class="t-dim">' + padTo("mRNA") + "</span>" + esc(dna.replace(/T/g, "U").slice(0, 60)) + (dna.length > 60 ? "…" : ""),
+          '<span class="t-dim">' + padTo(esc(lbl)) + "</span>" + p,
+          '<span class="t-dim">GC ' + num(BIO.gc(dna), 1) + "% · " + dna.length + " " + t("bp", "pb") + " · " + t("seeDogma", "veja na aba dogma central") + "</span>",
         ];
       },
-      contato: function () {
+      contact: function () {
         return ['<a class="t-link t-bio" href="mailto:labiomics@bioinformatica.com.br">labiomics@bioinformatica.com.br</a>',
                 '<a class="t-link t-ia" href="https://github.com/LaBiOmicS" target="_blank" rel="noopener">github.com/LaBiOmicS</a>'];
       },
-      tema: function () { toggleTheme(); return ['<span class="t-dim">tema: ' + (isDark() ? "escuro" : "claro") + "</span>"]; },
+      theme: function () { toggleTheme(); return ['<span class="t-dim">' + t("themeIs", "tema:") + " " + (isDark() ? t("dark", "escuro") : t("light", "claro")) + "</span>"]; },
       dna: function (arg) {
         var n = Math.max(6, Math.min(48, parseInt(arg, 10) || 36)), s = "", c = "";
         var B = { A: "t-ia", T: "t-bio", C: "t-ensino", G: "t-g" }, P = { A: "T", T: "A", C: "G", G: "C" };
@@ -942,37 +972,46 @@
         }
         return ["5' " + s + " 3'", "   " + new Array(n + 1).join("|"), "3' " + c + " 5'"];
       },
-      ver: function (arg) {
+      open: function (arg) {
         var a = norm(arg || "");
         var p = a && projects.filter(function (p) { return norm(p.name).indexOf(a) === 0; })[0];
-        if (!p) return ['<span class="t-err">projeto não encontrado: ' + esc(arg || "") + '</span> <span class="t-dim">(tente ls)</span>'];
+        if (!p) return ['<span class="t-err">' + t("notFoundProj", "projeto não encontrado:") + " " + esc(arg || "") + '</span> <span class="t-dim">(' + t("tryLs", "tente ls") + ")</span>"];
         setTimeout(function () { focusProject(p); }, 250);
-        return ['<span class="t-dim">→ abrindo</span> <span class="' + COLS[p.category] + '">' + esc(p.name) + "</span>"];
+        return ['<span class="t-dim">→ ' + t("opening", "abrindo") + '</span> <span class="' + COLS[p.category] + '">' + esc(p.name) + "</span>"];
       },
-      filtrar: function (arg) {
+      filter: function (arg) {
         var k = norm(arg || "all");
-        if (k === "todos") k = "all";
-        if (k !== "all" && !categories[k]) return ['<span class="t-err">categoria desconhecida:</span> ' + esc(arg) + ' <span class="t-dim">(ia, bio, ensino, todos)</span>'];
+        if (k === "todos" || k === norm(CATARG.all)) k = "all";
+        Object.keys(categories).forEach(function (c) { if (k === norm(categoryArg(c))) k = c; });
+        if (k !== "all" && !categories[k]) return ['<span class="t-err">' + t("badCat", "categoria desconhecida:") + "</span> " + esc(arg) + ' <span class="t-dim">(ia, bio, ' + esc(categoryArg("ensino")) + ", " + esc(CATARG.all) + ")</span>"];
         q.value = ""; setFilter(k);
         $("projetos").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
-        return ['<span class="t-dim">filtro:</span> ' + esc(k === "all" ? "todos" : categories[k])];
+        return ['<span class="t-dim">' + t("filterIs", "filtro:") + "</span> " + esc(k === "all" ? CATARG.all : categories[k])];
       },
     };
-    CMDS.help = CMDS.ajuda; CMDS.about = CMDS.sobre; CMDS.clear = CMDS.limpar; CMDS.open = CMDS.ver;
+    function categoryArg(k) { return CATARG[k] || k; }
+    // Resolve o comando digitado (no idioma da página, em português ou em inglês) para a chave interna.
+    function resolve(word) {
+      var w = norm(word);
+      for (var id in NAME) if (norm(NAME[id]) === w) return id;
+      if (ALIAS[w]) return ALIAS[w];
+      return CMDS[w] ? w : null;
+    }
 
     function run(raw) {
-      var parts = raw.trim().split(/\s+/), cmd = norm(parts[0] || ""), arg = parts.slice(1).join(" ");
-      if (cmd === "labiomics") { cmd = norm(parts[1] || "ajuda"); arg = parts.slice(2).join(" "); }
-      if (!cmd) return;
-      if (cmd === "limpar" || cmd === "clear") { body.innerHTML = ""; return; }
-      if (cmd === "sudo") { line('<span class="t-err">permissão negada:</span> aqui toda ciência é aberta, sem sudo.'); return; }
-      var f = CMDS[cmd];
-      if (!f) { line('<span class="t-err">comando não encontrado:</span> ' + esc(parts[0]) + ' <span class="t-dim">· digite ajuda</span>'); return; }
+      var parts = raw.trim().split(/\s+/), word = parts[0] || "", arg = parts.slice(1).join(" ");
+      if (norm(word) === "labiomics") { word = parts[1] || NAME.help; arg = parts.slice(2).join(" "); }
+      if (!word) return;
+      var cmd = resolve(word);
+      if (cmd === "clear") { body.innerHTML = ""; return; }
+      if (norm(word) === "sudo") { line('<span class="t-err">' + t("sudoDenied", "permissão negada:") + "</span> " + t("sudoMsg", "aqui toda ciência é aberta, sem sudo.")); return; }
+      var f = cmd && CMDS[cmd];
+      if (!f) { line('<span class="t-err">' + t("notFoundCmd", "comando não encontrado:") + "</span> " + esc(word) + ' <span class="t-dim">· ' + t("typeHelpShort", "digite") + " " + esc(NAME.help) + "</span>"); return; }
       f(arg).forEach(function (h) { line(h); });
     }
 
     function prompt() {
-      var row = line('<span class="t-ps">$</span><input class="t-input" aria-label="Comando do terminal" spellcheck="false" autocomplete="off" autocapitalize="off">', "t-input-row");
+      var row = line('<span class="t-ps">$</span><input class="t-input" aria-label="' + t("termCmd", "Comando do terminal") + '" spellcheck="false" autocomplete="off" autocapitalize="off">', "t-input-row");
       input = row.querySelector("input");
       busy = false;
       input.addEventListener("keydown", function (e) {
@@ -990,7 +1029,7 @@
           e.preventDefault(); hIdx = Math.min(history.length, hIdx + 1); input.value = history[hIdx] || "";
         } else if (e.key === "Tab") {
           var v2 = input.value, words = v2.split(" ");
-          var pool = words.length > 1 ? projects.map(function (p) { return p.name; }).concat(Object.keys(categories)) : Object.keys(CMDS);
+          var pool = words.length > 1 ? projects.map(function (p) { return p.name; }).concat(Object.keys(categories).map(categoryArg)) : Object.keys(NAME).map(function (k) { return NAME[k]; });
           var last = norm(words[words.length - 1]);
           var hit = last && pool.filter(function (w) { return norm(w).indexOf(last) === 0; });
           if (hit && hit.length === 1) { e.preventDefault(); words[words.length - 1] = hit[0]; input.value = words.join(" ") + " "; }
@@ -1013,8 +1052,8 @@
 
     // Sessão de abertura digitada automaticamente.
     var script = [
-      { cmd: "labiomics sobre" },
-      { cmd: "labiomics ls" },
+      { cmd: "labiomics " + NAME.about, id: "about" },
+      { cmd: "labiomics " + NAME.ls, id: "ls" },
     ];
     function typeCmd(text, done) {
       var row = line('<span class="t-ps">$</span> <span class="typed"></span><span class="t-cursor"></span>');
@@ -1032,13 +1071,12 @@
     function play(k) {
       if (k >= script.length) {
         line("");
-        line('<span class="t-dim"># digite </span><span class="t-bio">ajuda</span><span class="t-dim"> para ver os comandos</span>');
+        line('<span class="t-dim"># ' + t("typeHelpPre", "digite") + ' </span><span class="t-bio">' + esc(NAME.help) + '</span><span class="t-dim"> ' + t("typeHelpPost", "para ver os comandos") + "</span>");
         prompt();
         return;
       }
       typeCmd(script[k].cmd, function () {
-        var parts = script[k].cmd.split(" ");
-        var out = CMDS[parts[1]]("");
+        var out = CMDS[script[k].id]("");
         var j = 0;
         (function next() {
           if (j < out.length) { line(out[j++]); setTimeout(next, 70); }
@@ -1209,7 +1247,13 @@
     var steps = Array.prototype.slice.call(sec.querySelectorAll(".step"));
     var fill = sec.querySelector(".journey-fill"), track = sec.querySelector(".journey-track");
     var axTxt = $("opp-axis-txt"), lvTxt = $("opp-level-txt"), mail = $("opp-mail");
-    var AX = { exatas: "Exatas e computação", biologicas: "Biológicas e saúde" };
+    var AX = t("axes", { exatas: "Exatas e computação", biologicas: "Biológicas e saúde" });
+    var M = t("mail", {
+      subject: "[LaBiOmicS] Interesse em {level} ({axis})", hello: "Olá, LaBiOmicS!\n\nMeu nome é ", name: "seu nome",
+      from: ", sou de ", course: "curso e instituição", interest: " e tenho interesse em ", axis: " no eixo ",
+      topics: "Temas que me interessam: ", cv: "Currículo: ", bye: "Fico à disposição para conversar.\n\nObrigado(a)!",
+      to: "Para", subj: "Assunto", lowerLevel: true,
+    });
     var axis = "exatas";
 
     function setAxis(k, user) {
@@ -1250,19 +1294,19 @@
     function esc(t) { return t.replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
     function compose() {
       var v = {}; Object.keys(F).forEach(function (k) { v[k] = F[k].value.trim(); });
-      var subject = "[LaBiOmicS] Interesse em " + lastLv + " (" + AX[axis] + ")";
+      var subject = M.subject.replace("{level}", lastLv).replace("{axis}", AX[axis]);
       // partes: [texto, tipo] → tipo "ph" = ainda não preenchido, "fill" = escolha/campo
-      var parts = [["Olá, LaBiOmicS!\n\nMeu nome é "], [v.name || "seu nome", v.name ? "fill" : "ph"], [", sou de "],
-        [v.course || "curso e instituição", v.course ? "fill" : "ph"], [" e tenho interesse em "], [lastLv.toLowerCase(), "fill"],
-        [" no eixo "], [AX[axis], "fill"], [".\n\n"]];
-      if (v.msg) parts.push(["Temas que me interessam: "], [v.msg, "fill"], [".\n\n"]);
-      if (v.link) parts.push(["Currículo: "], [v.link, "fill"], ["\n\n"]);
-      parts.push(["Fico à disposição para conversar.\n\nObrigado(a)!"]);
+      var parts = [[M.hello], [v.name || M.name, v.name ? "fill" : "ph"], [M.from],
+        [v.course || M.course, v.course ? "fill" : "ph"], [M.interest], [M.lowerLevel ? lastLv.toLowerCase() : lastLv, "fill"],
+        [M.axis], [AX[axis], "fill"], [".\n\n"]];
+      if (v.msg) parts.push([M.topics], [v.msg, "fill"], [".\n\n"]);
+      if (v.link) parts.push([M.cv], [v.link, "fill"], ["\n\n"]);
+      parts.push([M.bye]);
       var plain = parts.map(function (p) { return p[1] === "ph" ? "[" + p[0] + "]" : p[0]; }).join("");
       mpSubject.textContent = subject;
       mpBody.innerHTML = parts.map(function (p) { return p[1] ? '<span class="' + p[1] + '">' + esc(p[0]) + "</span>" : esc(p[0]); }).join("");
       mail.href = "mailto:labiomics@bioinformatica.com.br?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(plain);
-      copyBtn.setAttribute("data-copy", "Para: labiomics@bioinformatica.com.br\nAssunto: " + subject + "\n\n" + plain);
+      copyBtn.setAttribute("data-copy", M.to + ": labiomics@bioinformatica.com.br\n" + M.subj + ": " + subject + "\n\n" + plain);
     }
     Object.keys(F).forEach(function (k) { F[k].addEventListener("input", compose); });
     $("apply-form").addEventListener("submit", function (e) { e.preventDefault(); mail.click(); });
@@ -1279,7 +1323,7 @@
     b.addEventListener("click", function () {
       var text = b.getAttribute("data-copy");
       function ok() {
-        b.classList.add("done"); label.textContent = "copiado!";
+        b.classList.add("done"); label.textContent = t("copied", "copiado!");
         clearTimeout(timer);
         timer = setTimeout(function () { b.classList.remove("done"); label.textContent = idle; }, 1800);
       }
@@ -1305,7 +1349,7 @@
     var lane = $("dx-lane"), field = $("dx-field"), dx = $("dx"), say = $("dx-say"), footer = lane && lane.closest(".footer");
     var playBtn = $("dx-play"), stats = $("dx-stats"), msg = $("dx-msg"), basesEl = $("dx-bases"), pad = $("dx-pad");
     if (!lane || !field || !dx) return;
-    var FACTS = [
+    var FACTS = t("facts", null) || [
       "Oi! Eu sou o Mr. DNA, a fita de DNA do LaBiOmicS.",
       "O genoma humano tem cerca de 3,1 bilhões de pares de bases.",
       "A pareia com T, C pareia com G. Somos inseparáveis!",
@@ -1382,7 +1426,7 @@
       if (codon.length === 3) {
         var aa = BIO.aa(codon), n = BIO.NAMES[aa];
         if (aa === "*") {
-          speak(codon + " é códon de parada! " + (protein ? "Proteína pronta: " + protein + " (" + protein.length + " aa)." : "Nada para traduzir ainda."), 3600);
+          speak(codon + " " + t("isStop", "é códon de parada!") + " " + (protein ? t("protReady", "Proteína pronta:") + " " + protein + " (" + protein.length + " aa)." : t("nothingYet", "Nada para traduzir ainda.")), 3600);
           protein = "";
         } else {
           protein += aa;
@@ -1401,8 +1445,8 @@
       var slots = "";
       for (var i = 0; i < 3; i++) slots += '<span class="slot">' + (codon[i] || "·") + "</span>";
       var prot = protein.length > 24 ? "…" + protein.slice(-24) : protein;
-      stats.innerHTML = "Códon " + slots + " · bases <b>" + collected + "</b>" +
-        (prot ? ' · proteína <span class="prot">' + esc(prot) + "</span>" : "");
+      stats.innerHTML = t("hudCodon", "Códon") + " " + slots + " · " + t("hudBases", "bases") + " <b>" + collected + "</b>" +
+        (prot ? " · " + t("hudProtein", "proteína") + ' <span class="prot">' + esc(prot) + "</span>" : "");
     }
 
     /* --- Laço principal --- */
@@ -1453,7 +1497,7 @@
       playing = on;
       lane.classList.toggle("playing", on);
       playBtn.setAttribute("aria-pressed", String(on));
-      playBtn.querySelector("span").textContent = on ? "Sair do jogo" : "Jogar com o Mr. DNA";
+      playBtn.querySelector("span").textContent = on ? t("quitGame", "Sair do jogo") : t("playGame", "Jogar com o Mr. DNA");
       keys.left = keys.right = false;
       dx.classList.remove("jumping", "waving");
       if (on) {
@@ -1461,7 +1505,7 @@
         drawHud();
         clearBases();
         for (var i = 0; i < 4; i++) spawn();
-        speak("Pegue as bases! A cada 3, eu traduzo o códon.", 3200);
+        speak(t("gameStart", "Pegue as bases! A cada 3, eu traduzo o códon."), 3200);
         // Espera a pista terminar de crescer e rola até o fim da página, onde ela fica.
         setTimeout(function () { window.scrollTo({ top: document.documentElement.scrollHeight, behavior: reduce ? "auto" : "smooth" }); }, 520);
         start();
@@ -1600,7 +1644,7 @@
     function set(open) {
       nav.classList.toggle("open", open);
       btn.setAttribute("aria-expanded", open ? "true" : "false");
-      btn.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+      btn.setAttribute("aria-label", open ? t("closeMenu", "Fechar menu") : t("openMenu", "Abrir menu"));
     }
     btn.addEventListener("click", function () { set(!nav.classList.contains("open")); });
     nav.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
@@ -1609,6 +1653,16 @@
     });
     document.addEventListener("click", function (e) {
       if (nav.classList.contains("open") && !nav.contains(e.target) && !btn.contains(e.target)) set(false);
+    });
+  })();
+
+  /* ---------------- Seletor de idioma ---------------- */
+  (function langMenu() {
+    var box = $("lang");
+    if (!box) return;
+    document.addEventListener("click", function (e) { if (box.open && !box.contains(e.target)) box.open = false; });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && box.open) { box.open = false; box.querySelector("summary").focus(); }
     });
   })();
 

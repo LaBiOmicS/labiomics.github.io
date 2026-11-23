@@ -8,3 +8,5 @@ for f in assets/style.css assets/app.js assets/projects.js; do
   sed -i -E "s#(${f})(\?v=[0-9a-f]+)?\"#\1?v=${h}\"#" index.html
 done
 grep -oE 'assets/[a-z]+\.(css|js)\?v=[0-9a-f]+' index.html
+# Regera as versões traduzidas (en/, es/, tlh/) com os ?v= atualizados.
+python3 scripts/build-i18n.py

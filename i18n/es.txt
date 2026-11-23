@@ -1,0 +1,546 @@
+## title
+<title>LaBiOmicS · Bioinformática</title>
+## mdesc
+content="LaBiOmicS: Laboratorio de Bioinformática y Ciencias Ómicas. Líneas de investigación, metodología y herramientas abiertas."
+## ogt
+content="LaBiOmicS · Bioinformática y Ciencias Ómicas"
+## ogd
+content="Desentrañando la complejidad biológica a través de la bioinformática."
+## ogalt
+content="Logotipo de LaBiOmicS"
+## navaria
+aria-label="Secciones"
+## nav1
+<a href="#pesquisa">Investigación</a>
+## nav2
+<a href="#atuacao">Áreas</a>
+## nav3
+<a href="#metodologia">Metodología</a>
+## nav4
+<a href="#ciencia-aberta">Ciencia abierta</a>
+## nav5
+<a href="#projetos">Proyectos</a>
+## nav6
+<a href="#sobre">Nosotros</a>
+## nav7
+<a href="#oportunidades">Oportunidades</a>
+## nav8
+<a href="#contato">Contacto</a>
+## theme
+aria-label="Cambiar tema claro/oscuro"
+## menu
+aria-label="Abrir menú"
+## menulbl
+<span class="menu-label" aria-hidden="true">Menú</span>
+## bdtitle
+<h1 id="bday-title">¡Feliz Día de la Bioinformática!</h1>
+## bdlead
+Hoy es el cumpleaños de <b>Margaret Oakley Dayhoff</b>, nacida el 11 de marzo de 1925. En su honor, la AB3C (la sociedad brasileña de bioinformática) eligió esta fecha para celebrar la bioinformática y a quienes la hacen ciencia.
+## bds1
+</span> años</dt><dd>del nacimiento de Dayhoff</dd>
+## bds2
+</span> años</dt><dd>del <em>Atlas of Protein Sequence and Structure</em></dd>
+## bdbtn
+>Conoce a Margaret Dayhoff</a>
+## bdalt
+alt="Foto en blanco y negro de Margaret Oakley Dayhoff sonriendo, con blazer oscuro y collar de cuentas"
+## bdmar
+<small>marzo</small>
+## bdcal
+<span>Día de la Bioinformática</span>
+## bdcredit
+Margaret Oakley Dayhoff · Foto: archivo de Ruth Dayhoff
+## h1
+Desentrañando la complejidad biológica a través de la <em class="accent">bioinformática</em>.
+## lead
+El Laboratorio de Bioinformática y Ciencias Ómicas (LaBiOmicS) investiga genómica, transcriptómica y metagenómica, combinando ciencia de datos y biología molecular para entender la estructura, la función y la evolución de los sistemas biológicos, con herramientas abiertas para
+## rot
+aria-live="off">bioinformática</span><span class="sr-only">, evaluación científica asistida por IA y enseñanza con datos reales</span>
+## herob1
+href="#pesquisa">Líneas de investigación</a>
+## herob2
+href="#projetos">Herramientas abiertas</a>
+## heroGh
+aria-label="LaBiOmicS en GitHub"
+## tabs
+aria-label="Panel interactivo"
+## tabdogma
+aria-selected="true">dogma central</button>
+## dogmaaria
+aria-label="Lectura de un gen codón a codón: ADN, ARNm y proteína"
+## dogmaprot
+<span>Proteína</span>
+## dogmaview
+aria-label="Usa las flechas para avanzar o retroceder codones"
+## seqlbl
+for="dogma-in">Secuencia de ADN o ARN</label>
+## seqph
+placeholder="pega una secuencia (ATGC…)"
+## btntr
+class="mini">traducir</button>
+## rc
+title="Complemento inverso">comp. inv.</button>
+## rand
+title="Generar un nuevo gen aleatorio"
+## termaria
+aria-label="Terminal interactiva de LaBiOmicS"
+## k1
+<p class="kicker">01 · Investigación</p>
+## pesqh2
+<h2>Líneas de investigación</h2>
+## pesqsub
+Áreas de concentración y experiencia científica del laboratorio.
+## r1h
+<h3>Genómica Estructural y Funcional</h3>
+## r1p
+Estudio de la arquitectura de genomas nucleares y mitocondriales (mitogenomas), con foco en anotación génica, predicción de estructuras y análisis comparativo para dilucidar mecanismos evolutivos.
+## r1t
+<li>Mitogenómica</li><li>Variación genómica</li>
+## r2h
+<h3>Transcriptómica y Expresión Génica</h3>
+## r2p
+Análisis global de la expresión génica mediante RNA-Seq para identificar redes de coexpresión, splicing alternativo y biomarcadores en respuesta a estrés biótico y abiótico.
+## r2t
+<li>Redes génicas</li><li>Transcriptoma</li>
+## r3h
+<h3>Microbioma y Viroma</h3>
+## r3p
+Caracterización de la diversidad microbiana y viral (bacterioma, micobioma, viroma) y de sus interacciones con los hospedadores, con marcadores moleculares y enfoques ecológicos.
+## r3t
+<li>Diversidad viral</li><li>Interacción con el hospedador</li><li>Ecología microbiana</li>
+## r4h
+<h3>Metagenómica y Resistoma</h3>
+## r4p
+Exploración funcional de comunidades microbianas mediante shotgun, con énfasis en minería de datos y en la identificación de genes de resistencia a antimicrobianos en el ambiente.
+## r4t
+<li>Resistencia (ARG)</li>
+## r5h
+<h3>Biología Computacional e IA</h3>
+## r5p
+Desarrollo de algoritmos y aplicación de machine learning y deep learning para reconocer patrones en datos biológicos masivos y construir modelos predictivos.
+## r6h
+<h3>Reproducibilidad y Replicabilidad</h3>
+## r6p
+Estandarización de workflows bioinformáticos, benchmarking de herramientas y entornos en contenedores para garantizar robustez y transparencia científica.
+## k2
+<p class="kicker">02 · Áreas</p>
+## atuh2
+<h2>Áreas de actuación</h2>
+## atusub
+Cuatro ejes conectados: los datos ómicos alimentan los modelos computacionales, que responden preguntas de salud y se convierten en innovación.
+## axaria
+aria-label="Ejes de actuación"
+## ax1tab
+<b>Ciencias ómicas</b><small>Del genoma a la comunidad microbiana</small>
+## ax2tab
+<b>Biología computacional y evolución</b><small>De los datos a los modelos</small>
+## ax3tab
+<b>Salud humana, animal y biomédica</b><small>Una sola salud</small>
+## ax4tab
+<b>Biotecnología, innovación y emprendimiento</b><small>Ciencia que sale del laboratorio</small>
+## ax1head
+<p class="ax-sub">Del genoma a la comunidad microbiana</p><h3>Ciencias ómicas</h3>
+## ax2head
+<p class="ax-sub">De los datos a los modelos</p><h3>Biología computacional y evolución</h3>
+## ax3head
+<p class="ax-sub">Una sola salud</p><h3>Salud humana, animal y biomédica</h3>
+## ax4head
+<p class="ax-sub">Ciencia que sale del laboratorio</p><h3>Biotecnología, innovación y emprendimiento</h3>
+## ax1lead
+Genomas, transcriptomas y comunidades microbianas analizados a gran escala. De aquí salen los datos de todos los demás frentes del laboratorio.
+## ax2lead
+Algoritmos, estadística e inteligencia artificial para transformar datos en modelos: redes génicas, filogenias, patrones ecológicos y workflows reproducibles.
+## ax3lead
+Desde la perspectiva de Una Sola Salud, las mismas herramientas analíticas sirven a la salud humana, a la salud animal y a la ingeniería biomédica.
+## ax4lead
+Procesos biotecnológicos, software científico abierto y startups de base biotecnológica llevan los resultados de la investigación a la sociedad y al mercado.
+## axareas
+<h4>Áreas</h4>
+## axprat
+<h4>En la práctica</h4>
+## ax1chips
+<li>Genómica</li><li>Transcriptómica</li><li>Proteómica</li><li>Metabolómica</li><li>Microbioma</li><li>Metagenómica</li>
+## ax2chips
+<li>Biología de sistemas</li><li>Machine learning</li><li>Evolución biológica</li><li>Filogenómica</li><li>Ecología molecular</li>
+## ax3chips
+<li>Enfermedades infecciosas</li><li>Microbioma humano</li><li>Salud animal</li><li>Epidemiología</li><li>Ingeniería biomédica</li>
+## ax4chips
+<li>Biotecnología ambiental</li><li>Bioenergía</li><li>Resistoma</li><li>Software científico</li><li>Emprendimiento</li>
+## kindpesq
+<span class="kind">investigación</span>
+## kindtool
+>herramienta</a>
+## pr1
+<span>Microbioma de la leche bovina en diferentes poblaciones</span>
+## pr2
+<span>lncRNAs en el transcriptoma canino de interés clínico-veterinario</span>
+## pr3
+<span>HumaninFinder: péptidos mitocondriales en genomas y ensamblajes</span>
+## pr4
+<span>nextSSR: microsatélites (SSR) y primers en genomas completos</span>
+## pr5
+<span>q2-periobiome: complejos de Socransky y disbiosis subgingival en QIIME 2</span>
+## pr6
+<span>Filogenómica mitocondrial de peces neotropicales</span>
+## pr7
+<span>Redes de coexpresión génica mediante RNA-Seq</span>
+## pr8
+<span>Benchmarking de herramientas y workflows en contenedores</span>
+## pr9
+<span>Firmas del microbioma intestinal en el Trastorno del Espectro Autista</span>
+## pr10
+<span>Disbiosis oral asociada al tabaquismo y al vapeo</span>
+## pr11
+<span>whoqol-toolkit: calidad de vida según las reglas de la OMS</span>
+## pr12
+<span>EpiDados: datos del DATASUS para la enseñanza en salud</span>
+## pr13
+<span>Dinámica microbiana en biodigestores para optimizar la producción de biogás</span>
+## pr14
+<span>Genes de resistencia a antimicrobianos en el ambiente</span>
+## pr15
+<span>EasyOmics, Brycon Soluções Biotecnológicas y Dayhoff Solutions</span>
+## k3
+<p class="kicker">03 · Enfoque metodológico</p>
+## meth2
+<h2>De la secuenciación a la herramienta abierta</h2>
+## m1h
+<h3>Secuenciación y recolección</h3>
+## m1p
+Datos brutos de plataformas NGS y curaduría de bases públicas (NCBI, SRA, ENA), reanalizados para poner a prueba nuevas hipótesis.
+## m2h
+<h3>Procesamiento in silico</h3>
+## m2p
+Pipelines y workflows reproducibles (Nextflow, Snakemake, contenedores Docker/Singularity y Galaxy).
+## m3h
+<h3>Integración biológica</h3>
+## m3p
+Estadística multivariada y biología de sistemas para interpretar los fenómenos biológicos detrás de los datos.
+## m4h
+<h3>Herramienta abierta</h3>
+## m4p
+El método se convierte en software libre, con código público en GitHub y licencia MIT.
+## k4
+<p class="kicker">04 · Ciencia abierta</p>
+## osh2
+<h2>Ciencia que se puede verificar</h2>
+## ossub
+Reutilizamos datos públicos, publicamos lo que producimos y organizamos cada análisis para que otras personas puedan rehacerlo.
+## seal
+Sello Proud Research Parasite, con un bacteriófago en el centro: datos públicos, ciencia nueva
+## parh3
+<h3>Parásitos de la investigación, con orgullo</h3>
+## parp1
+En 2016, un editorial del <em>New England Journal of Medicine</em> llamó <em>research parasites</em> a los científicos que analizan datos generados por otros grupos. La comunidad adoptó el término como un elogio, y hoy incluso da nombre a un premio, el <em>Research Parasite Award</em>.
+## parp2
+LaBiOmicS forma parte de ese grupo. Buena parte de nuestras preguntas se responde con datos que ya están en bases públicas: reanalizar lo que se secuenció con dinero público pone a prueba resultados antiguos, genera hipótesis nuevas y multiplica el retorno de esa inversión. Siempre citamos a los autores originales de cada dato.
+## parsrc
+aria-label="Fuentes de datos públicos que usamos"
+## fairk
+<p class="kicker">Principios FAIR</p>
+## fairh
+<h3 class="sub-title">Datos y software que otros pueden usar</h3>
+## fairsub
+Cuatro criterios para que lo que publicamos se pueda encontrar y aprovechar, por personas y por máquinas.
+## fairF
+<small>localizable</small></h4><p>Datos citados por número de acceso (SRA, ENA, GenBank) y herramientas con repositorio y versiones publicadas.</p>
+## fairA
+<small>accesible</small></h4><p>Código abierto a cualquier persona, sin registro, y datos brutos en repositorios públicos internacionales.</p>
+## fairI
+<small>interoperable</small></h4><p>Formatos estándar del área (FASTA, FASTQ, GFF3, BED, TSV) y metadatos descritos, para encajar en otras herramientas.</p>
+## fairR
+<small>reutilizable</small></h4><p>Licencia abierta, documentación con ejemplos de uso y el origen de cada dato registrado.</p>
+## rk
+<p class="kicker">Las tres R</p>
+## rh
+<h3 class="sub-title">Repetir, reproducir, replicar</h3>
+## rsub
+Parecen sinónimos, pero cada uno pone a prueba algo distinto. Lo que cambia es quién rehace el análisis y con qué datos.
+## rq1
+</span> si se ejecuta otra vez, ¿sale el mismo resultado?</p>
+## rq2
+</span> ¿otro equipo llega al mismo resultado?</p>
+## rq3
+</span> con datos nuevos, ¿se sostiene la conclusión?</p>
+## rh1
+<h4>Repetibilidad</h4>
+## rh2
+<h4>Reproducibilidad</h4>
+## rh3
+<h4>Replicabilidad</h4>
+## rdt1
+<dt>Equipo</dt>
+## rdt2
+<dt>Datos</dt>
+## rdt3
+<dt>Código</dt>
+## rdd1
+<dd>mismo</dd>
+## rdd2
+<dd>mismos</dd>
+## rdd3
+<dd>mismo</dd>
+## rdd4
+<dd>otro</dd>
+## rdd5
+<dd>nuevos</dd>
+## rdd6
+<dd>otro</dd>
+## rp1
+Versiones de software fijadas, semillas aleatorias registradas y entornos en contenedores.
+## rp2
+Workflows públicos, listos para ejecutar del dato bruto a la figura final, en cualquier infraestructura.
+## rp3
+Aquí vuelven a entrar los datos públicos: ponemos a prueba hipótesis en muestras de otros estudios y benchmarks.
+## rref
+Los términos varían entre áreas. Seguimos las definiciones de la ACM (2020) y de las <span class="nw">National Academies of Sciences (2019)</span>.
+## dhcap
+Su nombre, escrito en el código de una letra que ella misma creó. La <b>O</b> es la pirrolisina, el 22.º aminoácido, descubierto recién en 2002.
+## dhk
+<p class="kicker">Homenaje</p>
+## dhsub
+1925–1983 · la madre de la bioinformática
+## dhmar
+<small>mar</small><b>11</b>
+## dhday
+<span>Nació el <b>11 de marzo</b>, fecha elegida por la <a href="https://site.ab3c.org.br/ab3c/anuncios/173-dia-da-bioinformatica" target="_blank" rel="noopener">AB3C</a> (Asociación Brasileña de Bioinformática y Biología Computacional) para celebrar en su honor el <b>Día de la Bioinformática</b> en Brasil.</span>
+## dhp
+Química y pionera en el uso de computadoras en biología, Dayhoff reunió todas las secuencias de proteínas conocidas en un único libro y lo distribuyó a quien quisiera usarlo, décadas antes de que existieran internet y las bases de datos públicas. Buena parte de lo que hacemos aquí, desde alinear secuencias hasta reconstruir filogenias, empieza en su trabajo.
+## dhl1
+<small>La primera colección de secuencias de proteínas, origen del Protein Information Resource (PIR).</small>
+## dhl2
+<b>Código de una letra</b><small>Los aminoácidos como letras únicas (A, R, N, D…), el alfabeto que todavía usamos en FASTA.</small>
+## dhl3
+<b>Matrices PAM</b><small>Modelos de sustitución de aminoácidos para puntuar alineamientos y medir distancia evolutiva.</small>
+## dhq
+<p>“Madre y padre de la bioinformática.”</p> <footer>David Lipman, exdirector del NCBI</footer>
+## k5
+<p class="kicker">05 · Herramientas abiertas</p>
+## projh2
+<h2>Proyectos</h2>
+## projsub
+Elige una categoría o busca por nombre, tema o plataforma.
+## search
+placeholder="Buscar proyectos" autocomplete="off" aria-label="Buscar proyectos"
+## cats
+aria-label="Categorías"
+## pager
+aria-label="Páginas de proyectos"
+## empty
+>No se encontró ningún proyecto.</p>
+## wfk
+<p class="kicker">Pipelines reproducibles</p>
+## wfsub
+Análisis completos en Snakemake y Nextflow, con contenedores y entornos versionados. Algunos funcionan en los dos motores.
+## wfaria
+aria-label="Motores de workflow"
+## wfpager
+aria-label="Páginas de workflows"
+## wfempty
+>No se encontró ningún workflow.</p>
+## k6
+<p class="kicker">06 · El laboratorio</p>
+## abh2
+<h2>Sobre el laboratorio</h2>
+## abp1
+LaBiOmicS (Laboratorio de Bioinformática y Ciencias Ómicas) forma parte del Núcleo Integrado de Biotecnología (NIB) y del Núcleo de Investigaciones Tecnológicas (NPT) de la Universidad de Mogi das Cruzes (UMC), y de los Programas de Posgrado en Biotecnología y en Ingeniería Biomédica de la UMC. El laboratorio investiga genómica, transcriptómica, microbioma y metagenómica, combinando ciencia de datos y biología molecular para responder preguntas sobre la estructura, la función y la evolución de los sistemas biológicos.
+## abp2
+Los proyectos en curso van de la salud humana y animal a la biotecnología ambiental: el microbioma de la leche bovina en diferentes poblaciones, firmas del microbioma intestinal en el Trastorno del Espectro Autista, la disbiosis oral asociada al tabaquismo y al vapeo, la dinámica microbiana en biodigestores para optimizar la producción de biogás, la filogenómica mitocondrial de peces neotropicales y la prospección de ARN largos no codificantes (lncRNAs) en el transcriptoma canino.
+## abp3
+Todo el trabajo sigue los principios de la Ciencia Abierta: datos, código y métodos quedan disponibles para quien quiera verificarlos o reutilizarlos. <a href="#ciencia-aberta">Mira cómo lo hacemos</a>.
+## infra
+<h3 class="infra-title">Infraestructura</h3>
+## infra1
+<dt>Hardware local</dt><dd>2 servidores + 12 estaciones de trabajo</dd>
+## infra2
+<dt>Plataformas externas</dt><dd>Galaxy Project (EE. UU., UE, AU)</dd>
+## coordk
+<p class="kicker">Coordinación</p>
+## coordalt
+alt="Foto del Prof. Dr. Fabiano Bezerra Menegidio"
+## cp1
+Biólogo e informático, con maestría y doctorado en Biotecnología. Ha pasado su carrera en el punto donde la mesada se encuentra con la terminal: coordina LaBiOmicS y es docente de los Programas de Posgrado en Biotecnología y en Ingeniería Biomédica de la UMC.
+## cp2
+Parásito de la investigación declarado, cree que un dato público bien reanalizado vale más que una planilla olvidada en un cajón. Trabaja con genómica, transcriptómica, microbioma y metagenómica, siempre con código abierto y workflows que cualquiera puede volver a ejecutar.
+## cp3
+Fuera de la universidad, lleva la bioinformática al mercado como cofundador y CTO de las startups EasyOmics, Brycon Soluções Biotecnológicas y Dayhoff Solutions (sí, en homenaje a <a href="#dayhoff">Margaret Dayhoff</a>, la madre de la bioinformática).
+## cp4
+<span>Nació el 11 de marzo, Día de la Bioinformática. O sea: la carrera ya venía anotada en el genoma.</span>
+## lattes
+>Currículum Lattes</a>
+## mailaria
+aria-label="Enviar un correo a fabianomenegidio@umc.br"
+## bitsh2
+<h2 id="bits-title">Cada base, dos bits</h2>
+## bitsp1
+Para la computadora, un genoma es una secuencia binaria. En el formato 2bit, cada nucleótido ocupa solo dos bits:
+## bitsp2
+Pasa el cursor (o desliza el dedo) por la hélice para leer el código.
+## k7
+<p class="kicker">07 · Oportunidades</p>
+## opph2
+<h2>Ven a hacer ciencia con nosotros</h2>
+## oppsub
+Dos caminos que se encuentran en la bioinformática. Buscamos estudiantes con ganas de aprender en la práctica, en proyectos reales y con código abierto.
+## patharia
+aria-label="Elige tu eje"
+## pxaria
+aria-label="Eje Ciencias exactas y computación"
+## pbaria
+aria-label="Eje Ciencias biológicas y de la salud"
+## selected
+aria-hidden="true">seleccionado</span>
+## pxsub
+<p class="path-sub">Del código a la biología</p>
+## pxh3
+<h3>Ciencias exactas y computación</h3>
+## pxlead
+Para quienes vienen de la computación, las ingenierías, la estadística, la matemática o la física y quieren aplicar programación y modelado a datos biológicos.
+## pxcourses
+<li>Computación</li><li>Sistemas de Información</li><li>Ingenierías</li><li>Estadística</li><li>Matemática</li><li>Física</li>
+## inlab
+<h4>En el laboratorio</h4>
+## pxtodo
+<li>Pipelines y workflows reproducibles</li><li>Machine learning en datos ómicos</li><li>Herramientas abiertas en Python</li><li>Procesamiento en servidores y en Galaxy</li>
+## nice
+<b>Deseable:</b>
+## pxnice
+Python o R, Linux y Git. La biología la aprendes aquí.
+## hub
+<b>Bioinformática</b>
+## pbsub
+<p class="path-sub">De la mesada al dato</p>
+## pbh3
+<h3>Ciencias biológicas y de la salud</h3>
+## pblead
+Para quienes vienen de las ciencias biológicas y de la salud y quieren analizar datos de secuenciación con análisis reproducibles.
+## pbcourses
+<li>Ciencias Biológicas</li><li>Biomedicina</li><li>Biotecnología</li><li>Medicina Veterinaria</li><li>Farmacia</li><li>Medicina</li>
+## pbtodo
+<li>Microbioma y metagenómica</li><li>RNA-Seq y redes génicas</li><li>Genómica mitocondrial y filogenia</li><li>Interpretación biológica y escritura científica</li>
+## pbnice
+Base en biología molecular. La programación la aprendes aquí.
+## ppgl
+<p class="ppgs-label">Posgrado en la UMC</p>
+## ppgh
+<h3>Dos programas, los dos ejes</h3>
+## ppgnote
+Los dos programas reciben estudiantes de ciencias exactas y de ciencias biológicas.
+## ppgem
+<small>Posgrado en</small>
+## ppg1
+<h4>Biotecnología</h4><p>Microbioma, metagenómica, transcriptómica y genómica.</p>
+## ppg1tag
+<span class="ppg-tag">Maestría y Doctorado</span>
+## ppg2
+<h4>Ingeniería Biomédica</h4><p>Biología computacional, inteligencia artificial y herramientas para la salud.</p>
+## ppg2tag
+<span class="ppg-tag">Maestría</span>
+## jlegend
+<legend>¿En qué momento estás?</legend>
+## jgrad
+<small>Grado</small>
+## jpos
+<small>Posgrado</small>
+## jpd
+<small>Después del doctorado</small>
+## j1
+<b>Iniciación científica</b><em>Primer proyecto de investigación, con orientación cercana.</em>
+## j2
+<b>Pasantía</b><em>Rutina de laboratorio: análisis, pipelines y herramientas.</em>
+## j3
+<b>Tutoría</b><em>Apoyo a clases y cursos, aprendiendo a enseñar bioinformática.</em>
+## j4
+<b>Maestría</b><em>Tesis en uno de los dos posgrados de la UMC.</em>
+## j5
+<b>Doctorado</b><em>Investigación original, artículos y herramientas abiertas.</em>
+## j6
+<b>Posdoctorado</b><em>Proyecto propio, codirección y liderazgo de líneas de investigación.</em>
+## apk
+<p class="apply-kicker">Quiero participar</p>
+## aph
+<h3>Arma tu mensaje</h3>
+## apsub
+Completa lo básico y el correo sale listo. Nada se envía desde aquí: el mensaje se abre en tu propio correo.
+## apaxis
+id="opp-axis-txt">Ciencias exactas y computación</span>
+## aplevel
+id="opp-level-txt">Iniciación científica</span>
+## fname
+<span>Nombre</span><input id="ap-name" name="nome" autocomplete="name" placeholder="Tu nombre">
+## fcourse
+<span>Carrera e institución</span><input id="ap-course" name="curso" placeholder="Ej.: Biomedicina, UMC, 5.º semestre">
+## flink
+<span>Lattes o GitHub <em>opcional</em></span>
+## fmsg
+<span>¿Qué te interesa? <em>opcional</em></span>
+## fmsgph
+placeholder="Ej.: microbioma, machine learning, RNA-Seq…"
+## openmail
+href="mailto:labiomics@bioinformatica.com.br">Abrir en el correo
+## copymsg
+<span>copiar mensaje</span>
+## mparia
+aria-label="Vista previa del correo"
+## mpnew
+<span>Mensaje nuevo</span>
+## mpto
+<dt>Para</dt>
+## mpsubj
+<dt>Asunto</dt>
+## k8
+<p class="kicker">08 · Contacto</p>
+## cth2
+<h2>¿Colaboramos?</h2>
+## ctp
+Universidades, institutos y empresas interesados en investigación conjunta, proyectos de I+D o en nuestras herramientas abiertas: escriban al laboratorio.
+## ctcopyaria
+aria-label="Copiar correo"
+## ctcopy
+<span>copiar</span>
+## ctwhere
+<dt>Dónde estamos</dt>
+## ctstud
+<dt>Estudiantes</dt>
+## ctstudd
+Iniciación Científica, Pasantía, Tutoría, Maestría, Doctorado y Posdoctorado
+## ctcode
+<dt>Código abierto</dt>
+## evoq
+<p id="evo-title">Nada tiene sentido en biología si no es a la luz de la <em>evolución</em>.</p>
+## evolead
+La evolución es la teoría que unifica la biología, y es ella la que da sentido a lo que hacemos aquí. Comparar secuencias es comparar historias: en el fondo, cada análisis del laboratorio pregunta qué dejaron escrito en los genomas la selección natural, la deriva y el tiempo.
+## evo1
+<b>Genómica y mitogenómica</b><span>Los genomas comparados cuentan la historia de las especies, y los mitogenomas reconstruyen la filogenia de peces neotropicales.</span>
+## evo2
+<b>Alineamientos y matrices PAM</b><span>Puntuar un alineamiento es estimar cuántas mutaciones separan dos secuencias. Dayhoff construyó las PAM a partir de árboles evolutivos.</span>
+## evo3
+<b>Transcriptómica</b><span>Genes y redes conservados entre especies señalan función; los lncRNAs surgen y desaparecen rápido a lo largo de la evolución.</span>
+## evo4
+<b>Microbioma y viroma</b><span>Hospedadores y microorganismos coevolucionan, y la disbiosis es un desequilibrio de esa relación antigua.</span>
+## evo5
+<b>Resistoma</b><span>La resistencia a antimicrobianos es selección natural ocurriendo ahora, en tiempo real, en el ambiente y en la clínica.</span>
+## evo6
+<b>Péptidos mitocondriales</b><span>Separar copias mitocondriales de NUMTs es leer la historia de la transferencia de ADN de la mitocondria al núcleo.</span>
+## lab
+Laboratorio de Bioinformática y Ciencias Ómicas
+## fquote
+“Desentrañando la vida, un dato a la vez.”
+## fsite
+>Sitio institucional</a>
+## fbadges
+aria-label="Principios del laboratorio"
+## gamekeys
+← → caminar · espacio saltar · Esc salir
+## totop
+aria-label="Ir al inicio de la página"
+## topo
+<span>arriba</span>
+## play
+<span>Jugar con Mr. DNA</span>
+## tobottom
+aria-label="Ir al final de la página"
+## totoptitle
+title="Ir al inicio"
+## tobottomtitle
+title="Ir al final"

@@ -1,0 +1,547 @@
+#! tlhIngan Hol. Termos técnicos (DNA, genomics, pipeline…) ficam como empréstimos.
+## title
+<title>LaBiOmicS · yIn De'QeD</title>
+## mdesc
+content="LaBiOmicS: yIn De'QeD 'ej 'omIgh QeD QeDpa'. Qul tlheghmey, mIwmey, luch poS je."
+## ogt
+content="LaBiOmicS · yIn De'QeD 'ej 'omIgh QeD"
+## ogd
+content="yIn De'QeD lo'taHvIS, yIn pegh wItu'."
+## ogalt
+content="LaBiOmicS Degh"
+## navaria
+aria-label="'ay'mey"
+## nav1
+<a href="#pesquisa">Qul</a>
+## nav2
+<a href="#atuacao">Qu'mey</a>
+## nav3
+<a href="#metodologia">mIw</a>
+## nav4
+<a href="#ciencia-aberta">QeD poS</a>
+## nav5
+<a href="#projetos">jInmolmey</a>
+## nav6
+<a href="#sobre">'Iv maH?</a>
+## nav7
+<a href="#oportunidades">DuHmey</a>
+## nav8
+<a href="#contato">maQumjaj</a>
+## theme
+aria-label="wov Hurgh je yIchoH"
+## menu
+aria-label="HIDjolev yIpoSmoH"
+## menulbl
+<span class="menu-label" aria-hidden="true">HIDjolev</span>
+## bdtitle
+<h1 id="bday-title">Qapla'! yIn De'QeD jaj!</h1>
+## bdlead
+DaHjaj <b>Margaret Oakley Dayhoff</b> qoS 'oH. jar wej jaj 11, 1925 DIS boghpu'. ghaH quvmoHmeH, yIn De'QeD 'ej yIn De'QeD chenmoHwI'pu' lopmeH jajvam wIv AB3C.
+## bds1
+</span> DIS</dt><dd>Dayhoff boghpu'DI'</dd>
+## bds2
+</span> DIS</dt><dd><em>Atlas of Protein Sequence and Structure</em> ghItlh</dd>
+## bdbtn
+>Margaret Dayhoff yIghov</a>
+## bdalt
+alt="Margaret Oakley Dayhoff mIllogh: Hagh, wep Hurgh tuQ"
+## bdmar
+<small>jar wej</small>
+## bdcal
+<span>yIn De'QeD jaj</span>
+## bdcredit
+Margaret Oakley Dayhoff · mIllogh: Ruth Dayhoff
+## h1
+<em class="accent">yIn De'QeD</em> lo'taHvIS, yIn pegh wItu'.
+## lead
+yIn De'QeD 'ej 'omIgh QeD QeDpa' (LaBiOmicS) genomics, transcriptomics, metagenomics je Qul. De'QeD molecular yInQeD je wImuvmoH; yIn pat mIllogh, Qu', choH je wIyaj. luch poS wIchenmoH:
+## rot
+aria-live="off">yIn De'QeD</span><span class="sr-only">, De'wI' Qub Qul, ghojmoHmeH De' teH</span>
+## herob1
+href="#pesquisa">Qul tlheghmey</a>
+## herob2
+href="#projetos">luch poS</a>
+## heroGh
+aria-label="LaBiOmicS GitHub Daq"
+## tabs
+aria-label="SeHlaw"
+## tabdogma
+aria-selected="true">yIn mIw</button>
+## dogmaaria
+aria-label="gene wIlaD, codon wa' wa': DNA, mRNA, protein"
+## dogmaprot
+<span>protein</span>
+## dogmaview
+aria-label="codon DachoHmeH naQjejmey yIlo'"
+## seqlbl
+for="dogma-in">DNA pagh RNA tlhegh</label>
+## seqph
+placeholder="tlhegh yIlan (ATGC…)"
+## btntr
+class="mini">mugh</button>
+## rc
+title="tlhegh lotlh">lotlh</button>
+## rand
+title="gene chu' yIchenmoH"
+## termaria
+aria-label="LaBiOmicS terminal"
+## k1
+<p class="kicker">01 · Qul</p>
+## pesqh2
+<h2>Qul tlheghmey</h2>
+## pesqsub
+QeDpa' Qu' potlh 'ej QeD Sov.
+## r1h
+<h3>genomics: pat 'ej Qu'</h3>
+## r1p
+nucleus genome mitochondria genome (mitogenome) je pat wIQul. gene wIper, mIllogh wIbej, genome wIchel; yIn choH mIw wIyaj.
+## r1t
+<li>mitogenomics</li><li>genome choH</li>
+## r2h
+<h3>transcriptomics 'ej gene 'angghach</h3>
+## r2p
+RNA-Seq lo'taHvIS Hoch gene 'angghach wIQul: co-expression ghomHom, splicing pIm, biomarker je wISam; ghIj yIn jangDI'.
+## r2t
+<li>gene ghomHom</li><li>transcriptome</li>
+## r3h
+<h3>microbiome 'ej virome</h3>
+## r3p
+mach yIn pIm (bacteriome, mycobiome, virome) rewbe' Qu'chaj je wIQul. molecular marker Sep QeD je wIlo'.
+## r3t
+<li>virus pIm</li><li>rewbe' Qu'</li><li>mach Sep QeD</li>
+## r4h
+<h3>metagenomics 'ej resistome</h3>
+## r4p
+shotgun lo'taHvIS mach ghommey Qu' wInej. De' wIbuS, 'ej qo'Daq antimicrobial resistance gene wISam.
+## r4t
+<li>resistance (ARG)</li>
+## r5h
+<h3>De'wI' yInQeD 'ej De'wI' Qub</h3>
+## r5p
+algorithm wIchenmoH; machine learning deep learning je wIlo'. yIn De' tInDaq mIllogh wISam, 'ej ghIq wISIm.
+## r6h
+<h3>chenqa'laHghach 'ej Qapqa'laHghach</h3>
+## r6p
+yIn De'QeD workflow wIpabmoH, luch wInuD (benchmark), container Daq wIQap: QeD HoS, QeD poS je.
+## k2
+<p class="kicker">02 · Qu'mey</p>
+## atuh2
+<h2>Qu' yoSmey</h2>
+## atusub
+loS He rarlu'. 'omIgh De' Sop De'wI' mIllogh; mIllogh pIv ghel jang, 'ej chu'ghach moj.
+## axaria
+aria-label="Qu' Hemey"
+## ax1tab
+<b>'omIgh QeD</b><small>genome vo' mach ghomDaq</small>
+## ax2tab
+<b>De'wI' yInQeD 'ej yIn choH</b><small>De' vo' mIlloghDaq</small>
+## ax3tab
+<b>ghot pIv, Ha'DIbaH pIv, Qel QeD</b><small>wa' pIv</small>
+## ax4tab
+<b>yIn mIw, chu'ghach, Suy' Qu'</b><small>QeDpa' mejbogh QeD</small>
+## ax1head
+<p class="ax-sub">genome vo' mach ghomDaq</p><h3>'omIgh QeD</h3>
+## ax2head
+<p class="ax-sub">De' vo' mIlloghDaq</p><h3>De'wI' yInQeD 'ej yIn choH</h3>
+## ax3head
+<p class="ax-sub">wa' pIv</p><h3>ghot pIv, Ha'DIbaH pIv, Qel QeD</h3>
+## ax4head
+<p class="ax-sub">QeDpa' mejbogh QeD</p><h3>yIn mIw, chu'ghach, Suy' Qu'</h3>
+## ax1lead
+genome, transcriptome, mach ghom je tInmo' wIQul. naDevvo' QeDpa' Qu'mey Hoch De' lutlhap.
+## ax2lead
+algorithm, mI' boS QeD, De'wI' Qub je lo'taHvIS, De' mIllogh moj: gene ghomHom, phylogeny, Sep mIllogh, workflow chenqa'laHbogh.
+## ax3lead
+wa' pIv: ghot pIv, Ha'DIbaH pIv, Qel jonta' QeD je toy' luch rap.
+## ax4lead
+yIn mIw, QeD ngoq poS, Suy' jInmol je Qul Qapmey lungeH ghotpu'Daq Suy'Daq je.
+## axareas
+<h4>yoSmey</h4>
+## axprat
+<h4>wIta'</h4>
+## ax1chips
+<li>genomics</li><li>transcriptomics</li><li>proteomics</li><li>metabolomics</li><li>microbiome</li><li>metagenomics</li>
+## ax2chips
+<li>pat yInQeD</li><li>machine learning</li><li>yIn choH</li><li>phylogenomics</li><li>molecular Sep QeD</li>
+## ax3chips
+<li>rop ghoD</li><li>ghot microbiome</li><li>Ha'DIbaH pIv</li><li>epidemiology</li><li>Qel jonta' QeD</li>
+## ax4chips
+<li>Sep yIn mIw</li><li>yIn HoS</li><li>resistome</li><li>QeD ngoq</li><li>Suy' Qu'</li>
+## kindpesq
+<span class="kind">Qul</span>
+## kindtool
+>luch</a>
+## pr1
+<span>tangqa' nIm microbiome, ghotpu' pIm Daq</span>
+## pr2
+<span>tera' targh transcriptome lncRNAs, Qel QeDvaD</span>
+## pr3
+<span>HumaninFinder: genome Daq mitochondria peptide</span>
+## pr4
+<span>nextSSR: genome naQ Daq microsatellite (SSR) primer je</span>
+## pr5
+<span>q2-periobiome: Socransky ghom Ho' rop je, QIIME 2 Daq</span>
+## pr6
+<span>neotropical ghotI' mitochondria phylogenomics</span>
+## pr7
+<span>RNA-Seq gene ghomHom</span>
+## pr8
+<span>luch container workflow je wInuD</span>
+## pr9
+<span>Autism ghot chor microbiome mIllogh</span>
+## pr10
+<span>tlhIch vape je: nuj microbiome QIH</span>
+## pr11
+<span>whoqol-toolkit: WHO chut lo'taHvIS yIn QaQ'a'?</span>
+## pr12
+<span>EpiDados: pIv ghojmoHmeH DATASUS De'</span>
+## pr13
+<span>biogas ghurmoHmeH biodigester mach choH</span>
+## pr14
+<span>qo'Daq antimicrobial resistance gene</span>
+## pr15
+<span>EasyOmics, Brycon Soluções Biotecnológicas, Dayhoff Solutions je</span>
+## k3
+<p class="kicker">03 · mIw</p>
+## meth2
+<h2>tlhegh laD vo' luch poSDaq</h2>
+## m1h
+<h3>tlhegh laD 'ej De' boS</h3>
+## m1p
+NGS De' Ql' De' pol poS je (NCBI, SRA, ENA) wIQulqa'; qech chu' wInuD.
+## m2h
+<h3>in silico mIw</h3>
+## m2p
+pipeline workflow je chenqa'laHbogh (Nextflow, Snakemake, Docker/Singularity container, Galaxy).
+## m3h
+<h3>yIn muvghach</h3>
+## m3p
+mI' boS QeD pat yInQeD je lo'taHvIS, De' Hop yIn wIyaj.
+## m4h
+<h3>luch poS</h3>
+## m4p
+mIw moj De'wI' ngoq poS: GitHub Daq ngoq, MIT chaw'.
+## k4
+<p class="kicker">04 · QeD poS</p>
+## osh2
+<h2>QeDmaj lunuDlaH</h2>
+## ossub
+De' poS wIlo'qa', wIchenmoHbogh wIghItlh, Hoch Qul wInab: latlh ghotpu' luta'qa'laH.
+## seal
+Proud Research Parasite Degh, bacteriophage botlhDaq: De' poS, QeD chu'
+## parh3
+<h3>Qul parasite maH, 'ej maHemqu'!</h3>
+## parp1
+2016 DIS, <em>New England Journal of Medicine</em> ghItlh: latlh ghom De' luQulbogh QeDpInpu' ponglu' <em>research parasites</em>. mu'vam quvmoH QeD ghom, 'ej DaH pop pong: <em>Research Parasite Award</em>.
+## parp2
+ghomvam muv LaBiOmicS. De' pol poS Daq De' tu'lu'; ghelmeymaj law' jang. Huch Hatlh lo'taHvIS laDlu'pu'bogh tlhegh wIQulqa'DI', Qapmey ngo' wInuD, qech chu' wIchenmoH, Huch chegh ghur. Hoch De' chenmoHwI'pu' reH wIpong.
+## parsrc
+aria-label="De' poS Halmey wIlo'bogh"
+## fairk
+<p class="kicker">FAIR chutmey</p>
+## fairh
+<h3 class="sub-title">latlh ghotpu' lulo'laHbogh De' ngoq je</h3>
+## fairsub
+loS chut: wIghItlhbogh Datu'laH, Dalo'laH je; ghotpu' De'wI'mey je.
+## fairF
+<small>tu'laH</small></h4><p>accession mI' lo'taHvIS De' wIpong (SRA, ENA, GenBank); luch pol 'ej mI'mey poS.</p>
+## fairA
+<small>'elaH</small></h4><p>Hoch ghotvaD ngoq poS, pong poQbe'lu'; qo' pol poS Daq De' Ql'.</p>
+## fairI
+<small>muvlaH</small></h4><p>ghItlh mIw (FASTA, FASTQ, GFF3, BED, TSV) metadata Qal je: latlh luch muvlaH.</p>
+## fairR
+<small>lo'qa'laH</small></h4><p>chaw' poS, lo' ghojmoHghach, Hoch De' Hal je ghItlhlu'.</p>
+## rk
+<p class="kicker">wej R</p>
+## rh
+<h3 class="sub-title">nIDqa', chenqa', Qapqa'</h3>
+## rsub
+rap mu'meyvam, 'ach pIm Hoch nuD. 'Iv Qulqa'? De' nuq lo'? vaj pIm.
+## rq1
+</span> wInIDqa'DI', Qap rap'a'?</p>
+## rq2
+</span> latlh ghom Qap rap tu''a'?</p>
+## rq3
+</span> De' chu' lo'DI', qech teH'a'?</p>
+## rh1
+<h4>nIDqa'laHghach</h4>
+## rh2
+<h4>chenqa'laHghach</h4>
+## rh3
+<h4>Qapqa'laHghach</h4>
+## rdt1
+<dt>ghom</dt>
+## rdt2
+<dt>De'</dt>
+## rdt3
+<dt>ngoq</dt>
+## rdd1
+<dd>rap</dd>
+## rdd2
+<dd>rap</dd>
+## rdd3
+<dd>rap</dd>
+## rdd4
+<dd>latlh</dd>
+## rdd5
+<dd>chu'</dd>
+## rdd6
+<dd>latlh</dd>
+## rp1
+ngoq mI'mey ratlh, random seed ghItlhlu', container Daq Qap.
+## rp2
+workflow poS: De' Ql' vo' mIllogh QavDaq; Hoch DaqDaq Qap.
+## rp3
+naDev De' poS chegh: latlh Qul De' lo'taHvIS qech wInuD.
+## rref
+QeD yoSmey Daq pIm mu'mey. ACM (2020) <span class="nw">National Academies of Sciences (2019)</span> je mu'ghom wIpab.
+## dhcap
+ghaH pong, ghaH chenmoHbogh wa' ngutlh ngoq lo'taHvIS ghItlhlu'. <b>O</b> 'oH pyrrolysine'e', 22DIch amino acid; 2002 DIS tu'lu'pu'.
+## dhk
+<p class="kicker">quvmoH</p>
+## dhsub
+1925–1983 · yIn De'QeD SoS
+## dhmar
+<small>jar wej</small><b>11</b>
+## dhday
+<span><b>jar wej jaj 11</b> boghpu'. jajvam wIv <a href="https://site.ab3c.org.br/ab3c/anuncios/173-dia-da-bioinformatica" target="_blank" rel="noopener">AB3C</a> (Brazil yIn De'QeD ghom); ghaH quvmoHmeH, Brazil Daq <b>yIn De'QeD jaj</b> lop.</span>
+## dhp
+QeDpIn ghaH, yInQeDDaq De'wI' lo'wI' wa'DIch je. Sovlu'bogh Hoch protein tlhegh boS, wa' paq ghItlh, 'ej Hoch ghotvaD nob. internet De' pol poS je taH pa'. naDev wIta'bogh law', tlhegh DIrarDI' phylogeny wIchenqa'DI' je, Qu'Daj Daq tagh.
+## dhl1
+<small>protein tlhegh boSghach wa'DIch; Protein Information Resource (PIR) mung.</small>
+## dhl2
+<b>wa' ngutlh ngoq</b><small>amino acid wa' ngutlh (A, R, N, D…): DaH FASTA Daq wIlo'bogh ngutlhmey.</small>
+## dhl3
+<b>PAM mIllogh</b><small>amino acid choH mIllogh: DIrar wImI'meH, choH chuq wIjuvmeH.</small>
+## dhq
+<p>“yIn De'QeD SoS 'ej vav.”</p> <footer>David Lipman, NCBI DevwI' ngo'</footer>
+## k5
+<p class="kicker">05 · luch poS</p>
+## projh2
+<h2>jInmolmey</h2>
+## projsub
+Segh yIwIv, pagh pong, Qu', jan je yInej.
+## search
+placeholder="jInmol yInej" autocomplete="off" aria-label="jInmol yInej"
+## cats
+aria-label="Seghmey"
+## pager
+aria-label="jInmol navmey"
+## empty
+>jInmol tu'lu'be'.</p>
+## wfk
+<p class="kicker">pipeline chenqa'laHbogh</p>
+## wfsub
+Snakemake Nextflow je lo'taHvIS Qul naQ; container 'ej Daq mI' ghaj. 'op cha' QuQ lo'.
+## wfaria
+aria-label="workflow QuQmey"
+## wfpager
+aria-label="workflow navmey"
+## wfempty
+>workflow tu'lu'be'.</p>
+## k6
+<p class="kicker">06 · QeDpa'</p>
+## abh2
+<h2>'Iv maH?</h2>
+## abp1
+LaBiOmicS (yIn De'QeD 'ej 'omIgh QeD QeDpa') Mogi das Cruzes DuSaQ (UMC) Daq tu'lu'. yIn mIw ghom (NIB) jan Qul ghom (NPT) je muv, 'ej UMC Biotechnology Biomedical Engineering ghojmoH ghommey muv. genomics, transcriptomics, microbiome, metagenomics je Qul QeDpa'; De'QeD molecular yInQeD je muvmoH, yIn pat mIllogh, Qu', choH je ghel jang.
+## abp2
+DaH jInmolmey: ghot pIv, Ha'DIbaH pIv, Sep yIn mIw je. tangqa' nIm microbiome, Autism chor microbiome, tlhIch vape je nuj QIH, biogas ghurmoHmeH biodigester mach, neotropical ghotI' mitochondria phylogenomics, tera' targh transcriptome lncRNAs je.
+## abp3
+QeD poS chutmey wIpab: De', ngoq, mIw je Hoch ghotvaD poS. <a href="#ciencia-aberta">chay' wIta' yIlegh</a>.
+## infra
+<h3 class="infra-title">jan</h3>
+## infra1
+<dt>naDev jan</dt><dd>2 De'wI' tIn + 12 De'wI'</dd>
+## infra2
+<dt>Hop jan</dt><dd>Galaxy Project (US, EU, AU)</dd>
+## coordk
+<p class="kicker">DevwI'</p>
+## coordalt
+alt="Prof. Dr. Fabiano Bezerra Menegidio mIllogh"
+## cp1
+yInQeD QeDpIn De'wI' QeDpIn je ghaH; Biotechnology Daq cha' patlh Hev. Qu'Daj Hoch, QeD raS terminal je ghomDaq: LaBiOmicS DevmoH, UMC ghojmoH ghommey Daq ghojmoH.
+## cp2
+Qul parasite ghaH, 'ej Hem. QaQ Qulqa'lu'bogh De' poS lo'laHqu'; lIjlu'bogh mI' tetlh lo'laHbe'. genomics, transcriptomics, microbiome, metagenomics je Qul; reH ngoq poS Hoch ghot Qapqa'laHbogh workflow je lo'.
+## cp3
+DuSaQ Hop, Suy'Daq yIn De'QeD qem: EasyOmics, Brycon Soluções Biotecnológicas, Dayhoff Solutions je chenmoHwI' CTO je ghaH (HIja', <a href="#dayhoff">Margaret Dayhoff</a> quvmoH pong, yIn De'QeD SoS).
+## cp4
+<span>jar wej jaj 11 boghpu', yIn De'QeD jaj. Qu'Daj ghItlhlu'pu' genome Daq!</span>
+## lattes
+>Lattes ghItlh</a>
+## mailaria
+aria-label="fabianomenegidio@umc.br QIn yIngeH"
+## bitsh2
+<h2 id="bits-title">Hoch base, cha' bit</h2>
+## bitsp1
+De'wI'vaD, genome 'oH cha' mI' tlhegh'e'. 2bit mIw Daq, Hoch nucleotide cha' bit neH lo':
+## bitsp2
+ngoq DalaDmeH, tlhegh Dung ghop yIHej (pagh nItlh yIlo').
+## k7
+<p class="kicker">07 · DuHmey</p>
+## opph2
+<h2>maH tlhej QeD yIta'!</h2>
+## oppsub
+yIn De'QeD Daq cha' He ghom. ghojwI'pu' wInej: jInmol teH Daq ngoq poS Daq je ghoj lumaS.
+## patharia
+aria-label="He yIwIv"
+## pxaria
+aria-label="He: mI' QeD 'ej De'wI'"
+## pbaria
+aria-label="He: yInQeD 'ej pIv"
+## selected
+aria-hidden="true">wIvlu'</span>
+## pxsub
+<p class="path-sub">ngoq vo' yInQeDDaq</p>
+## pxh3
+<h3>mI' QeD 'ej De'wI'</h3>
+## pxlead
+De'wI' QeD, jonta' QeD, mI' QeD, Hap QeD je ghojwI'vaD: yIn De' DaQulmeH ngoq mIllogh je Dalo'.
+## pxcourses
+<li>De'wI' QeD</li><li>De' pat</li><li>jonta' QeD</li><li>mI' boS QeD</li><li>mI' QeD</li><li>Hap QeD</li>
+## inlab
+<h4>QeDpa' Daq</h4>
+## pxtodo
+<li>pipeline workflow je chenqa'laHbogh</li><li>'omIgh De' Daq machine learning</li><li>Python luch poS</li><li>De'wI' tIn Galaxy je Daq Qap</li>
+## nice
+<b>QaQ:</b>
+## pxnice
+Python pagh R, Linux, Git je. yInQeD naDev Daghoj.
+## hub
+<b>yIn De'QeD</b>
+## pbsub
+<p class="path-sub">raS vo' De'Daq</p>
+## pbh3
+<h3>yInQeD 'ej pIv</h3>
+## pblead
+yInQeD pIv QeD je ghojwI'vaD: tlhegh laD De' DaQulmeH, chenqa'laHbogh mIw Dalo'.
+## pbcourses
+<li>yInQeD</li><li>Qel yInQeD</li><li>yIn mIw QeD</li><li>Ha'DIbaH Qel QeD</li><li>Hergh QeD</li><li>Qel QeD</li>
+## pbtodo
+<li>microbiome 'ej metagenomics</li><li>RNA-Seq 'ej gene ghomHom</li><li>mitochondria genomics 'ej phylogeny</li><li>yIn yajghach 'ej QeD ghItlh</li>
+## pbnice
+molecular yInQeD Sov. ngoq naDev Daghoj.
+## ppgl
+<p class="ppgs-label">UMC Daq patlh Dun</p>
+## ppgh
+<h3>cha' ghojmoH ghom, cha' He</h3>
+## ppgnote
+cha' ghom Hev mI' QeD ghojwI' yInQeD ghojwI' je.
+## ppgem
+<small>ghojmoH ghom:</small>
+## ppg1
+<h4>yIn mIw QeD</h4><p>microbiome, metagenomics, transcriptomics, genomics je.</p>
+## ppg1tag
+<span class="ppg-tag">Master, PhD je</span>
+## ppg2
+<h4>Qel jonta' QeD</h4><p>De'wI' yInQeD, De'wI' Qub, pIv luch je.</p>
+## ppg2tag
+<span class="ppg-tag">Master</span>
+## jlegend
+<legend>nuqDaq SoH?</legend>
+## jgrad
+<small>ghojwI'</small>
+## jpos
+<small>ghojwI' Dun</small>
+## jpd
+<small>PhD pIq</small>
+## j1
+<b>Qul wa'DIch</b><em>Qul jInmol wa'DIch; ghojmoHwI' Sum.</em>
+## j2
+<b>QeDpa' Qu'</b><em>Hoch jaj QeDpa' Qu': Qul, pipeline, luch.</em>
+## j3
+<b>ghojmoH QaH</b><em>ghojmoH ghom DaQaH, yIn De'QeD ghojmoH Daghoj.</em>
+## j4
+<b>Master</b><em>UMC ghojmoH ghom wa' Daq ghItlh.</em>
+## j5
+<b>PhD</b><em>Qul chu', ghItlhmey, luch poS je.</em>
+## j6
+<b>PhD pIq Qul</b><em>jInmollIj, ghojmoH QaH, Qul tlhegh DevmoH.</em>
+## apk
+<p class="apply-kicker">jImuvqang</p>
+## aph
+<h3>QInlIj yIghItlh</h3>
+## apsub
+potlh De' yIghItlh; QIn ghItlhlu'. naDevvo' ngeHlu'be': QInlIj De'wI' Daq poSmoHlu'.
+## apaxis
+id="opp-axis-txt">mI' QeD 'ej De'wI'</span>
+## aplevel
+id="opp-level-txt">Qul wa'DIch</span>
+## fname
+<span>pong</span><input id="ap-name" name="nome" autocomplete="name" placeholder="ponglIj">
+## fcourse
+<span>ghojmoH ghom 'ej DuSaQ</span><input id="ap-course" name="curso" placeholder="chovnatlh: Qel yInQeD, UMC, 5DIch poH">
+## flink
+<span>Lattes pagh GitHub <em>DaneHchugh</em></span>
+## fmsg
+<span>nuq DaSaH? <em>DaneHchugh</em></span>
+## fmsgph
+placeholder="chovnatlh: microbiome, machine learning, RNA-Seq…"
+## openmail
+href="mailto:labiomics@bioinformatica.com.br">QIn yIpoSmoH
+## copymsg
+<span>QIn velqa'</span>
+## mparia
+aria-label="QIn yIlegh"
+## mpnew
+<span>QIn chu'</span>
+## mpto
+<dt>HevwI'</dt>
+## mpsubj
+<dt>meq</dt>
+## k8
+<p class="kicker">08 · maQumjaj</p>
+## cth2
+<h2>maQumjaj!</h2>
+## ctp
+DuSaQ, Qul ghom, Suy' ghom je: Qul wIta'meH, P&amp;D jInmol, luch poSmaj je. QeDpa'vaD yIghItlh!
+## ctcopyaria
+aria-label="QIn Daq velqa'"
+## ctcopy
+<span>velqa'</span>
+## ctwhere
+<dt>nuqDaq maH?</dt>
+## ctstud
+<dt>ghojwI'pu'</dt>
+## ctstudd
+Qul wa'DIch, QeDpa' Qu', ghojmoH QaH, Master, PhD, PhD pIq Qul
+## ctcode
+<dt>ngoq poS</dt>
+## evoq
+<p id="evo-title"><em>yIn choH</em> wovmoHbe'chugh, yInQeD Daq pagh yajlu'.</p>
+## evolead
+yInQeD Hoch muvmoHbogh qech 'oH yIn choH'e', 'ej naDev wIta'bogh Hoch yajmoH. tlhegh wIchelDI', qun wIchel. Hoch QeDpa' Qul ghel: genome Daq nuq ghItlhpu' natural selection, drift, poH je?
+## evo1
+<b>genomics 'ej mitogenomics</b><span>genome wIchelDI', Segh qun ja'; neotropical ghotI' phylogeny chenqa'moH mitogenome.</span>
+## evo2
+<b>DIrar 'ej PAM mIllogh</b><span>DIrar DamI'DI', cha' tlhegh chevbogh choH 'ar DaSIm. yIn choH Sor lo'taHvIS PAM chenmoH Dayhoff.</span>
+## evo3
+<b>transcriptomics</b><span>Seghmey rap gene ghomHom je Qu' 'agh; yIn choHtaHvIS, lncRNAs nom moj 'ej nom ngab.</span>
+## evo4
+<b>microbiome 'ej virome</b><span>tay' choH rewbe' mach je; disbiosis 'oH ngo' rarghach QIH'e'.</span>
+## evo5
+<b>resistome</b><span>antimicrobial resistance 'oH DaH natural selection'e': qo'Daq, Qel pa'Daq je.</span>
+## evo6
+<b>mitochondria peptide</b><span>mitochondria velqa' NUMTs je DamuvHa'DI', mitochondria vo' nucleus Daq DNA vIHghach qun DalaD.</span>
+## lab
+yIn De'QeD 'ej 'omIgh QeD QeDpa'
+## fquote
+“yIn wIyaj, De' wa' wa'.”
+## fsite
+>DuSaQ Daq</a>
+## fbadges
+aria-label="QeDpa' chutmey"
+## gamekeys
+← → yIyIt · chIm yISup · Esc yImej
+## totop
+aria-label="Dung yIghoS"
+## topo
+<span>Dung</span>
+## play
+<span>Mr. DNA tlhej yIQuj</span>
+## tobottom
+aria-label="bIng yIghoS"
+## totoptitle
+title="Dung yIghoS"
+## tobottomtitle
+title="bIng yIghoS"

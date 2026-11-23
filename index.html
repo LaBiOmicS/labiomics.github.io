@@ -14,6 +14,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Logo do LaBiOmicS">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="pt-BR" href="https://labiomics.github.io/">
+  <link rel="alternate" hreflang="en" href="https://labiomics.github.io/en/">
+  <link rel="alternate" hreflang="es" href="https://labiomics.github.io/es/">
+  <link rel="alternate" hreflang="tlh" href="https://labiomics.github.io/tlh/">
+  <link rel="alternate" hreflang="x-default" href="https://labiomics.github.io/">
   <link rel="icon" href="images/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
@@ -21,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=44dc040a">
+  <link rel="stylesheet" href="assets/style.css?v=a2ef8235">
   <script>
     document.documentElement.classList.add("js");
     try { var t = localStorage.getItem("labiomics-theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
@@ -47,6 +52,15 @@
           <a href="#contato">Contato</a>
         </div>
       </nav>
+      <details class="lang" id="lang">
+        <summary aria-label="Idioma: Português"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><span class="lang-code">PT</span></summary>
+        <ul class="lang-list">
+          <li><a href="./" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a></li>
+          <li><a href="en/" hreflang="en" lang="en">English</a></li>
+          <li><a href="es/" hreflang="es" lang="es">Español</a></li>
+          <li><a href="tlh/" hreflang="tlh" lang="tlh">tlhIngan Hol <small>Klingon</small></a></li>
+        </ul>
+      </details>
       <button class="theme-toggle" id="theme" type="button" aria-label="Alternar tema claro/escuro">
         <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
         <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -775,6 +789,25 @@
           <div><span class="cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><dt>Código aberto</dt><dd><a href="https://github.com/LaBiOmicS" target="_blank" rel="noopener">github.com/LaBiOmicS</a></dd></div>
         </dl>
       </div>
+      <section class="evo" id="evolucao" aria-labelledby="evo-title" data-reveal>
+        <div class="evo-head">
+          <p class="kicker">Theodosius Dobzhansky, 1973</p>
+          <blockquote class="evo-quote">
+            <p id="evo-title">Nada em biologia faz sentido, exceto à luz da <em>evolução</em>.</p>
+            <footer lang="en">“Nothing in biology makes sense except in the light of evolution.”</footer>
+          </blockquote>
+          <p class="evo-lead">A evolução é a teoria que unifica a biologia, e é ela que dá sentido ao que fazemos aqui. Comparar sequências é comparar histórias: cada análise do laboratório pergunta, no fundo, o que a seleção natural, a deriva e o tempo deixaram escrito nos genomas.</p>
+        </div>
+        <ol class="evo-tree">
+          <li style="--k:0"><b>Genômica e mitogenômica</b><span>Genomas comparados contam a história das espécies, e os mitogenomas reconstroem a filogenia de peixes neotropicais.</span></li>
+          <li style="--k:1"><b>Alinhamentos e matrizes PAM</b><span>Pontuar um alinhamento é estimar quantas mutações separam duas sequências. Dayhoff construiu as PAM a partir de árvores evolutivas.</span></li>
+          <li style="--k:2"><b>Transcriptômica</b><span>Genes e redes conservados entre espécies apontam função; os lncRNAs surgem e desaparecem depressa ao longo da evolução.</span></li>
+          <li style="--k:3"><b>Microbioma e viroma</b><span>Hospedeiros e microrganismos coevoluem, e a disbiose é um desequilíbrio dessa relação antiga.</span></li>
+          <li style="--k:4"><b>Resistoma</b><span>A resistência a antimicrobianos é seleção natural acontecendo agora, em tempo real, no ambiente e na clínica.</span></li>
+          <li style="--k:5"><b>Peptídeos mitocondriais</b><span>Separar cópias mitocondriais de NUMTs é ler a história da transferência de DNA da mitocôndria para o núcleo.</span></li>
+        </ol>
+        <p class="ref">Dobzhansky T. Nothing in Biology Makes Sense except in the Light of Evolution. <span class="nw"><em>Am Biol Teach</em> 1973;35(3):125–129.</span> <a href="https://doi.org/10.2307/4444260" target="_blank" rel="noopener">doi:10.2307/4444260</a></p>
+      </section>
       <div class="footer-inner">
         <img class="footer-emblem" src="images/emblema-labiomics.png" srcset="images/emblema-labiomics@2x.png 2x, images/emblema-labiomics@3x.png 3x" width="200" height="143" loading="lazy" decoding="async" alt="LaBiOmicS · Laboratório de Bioinformática e Ciências Ômicas">
         <div class="footer-text">
@@ -841,6 +874,6 @@
   </div>
 
   <script src="assets/projects.js?v=95763254"></script>
-  <script src="assets/app.js?v=972bb392"></script>
+  <script src="assets/app.js?v=29ac534f"></script>
 </body>
 </html>

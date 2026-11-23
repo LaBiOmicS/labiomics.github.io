@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LaBiOmicS · Bioinformática</title>
+  <meta name="description" content="LaBiOmicS: Laboratorio de Bioinformática y Ciencias Ómicas. Líneas de investigación, metodología y herramientas abiertas.">
+  <meta property="og:title" content="LaBiOmicS · Bioinformática y Ciencias Ómicas">
+  <meta property="og:description" content="Desentrañando la complejidad biológica a través de la bioinformática.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://labiomics.github.io/es/">
+  <meta property="og:image" content="https://labiomics.github.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo de LaBiOmicS">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="pt-BR" href="https://labiomics.github.io/">
+  <link rel="alternate" hreflang="en" href="https://labiomics.github.io/en/">
+  <link rel="alternate" hreflang="es" href="https://labiomics.github.io/es/">
+  <link rel="alternate" hreflang="tlh" href="https://labiomics.github.io/tlh/">
+  <link rel="canonical" href="https://labiomics.github.io/es/">
+  <link rel="alternate" hreflang="x-default" href="https://labiomics.github.io/">
+  <link rel="icon" href="../images/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../images/favicon-192.png">
+  <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=a2ef8235">
+  <script>
+    document.documentElement.classList.add("js");
+    try { var t = localStorage.getItem("labiomics-theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#inicio">
+        <img class="logo" src="../images/logo-labiomics.png" srcset="../images/logo-labiomics@2x.png 2x, ../images/logo-labiomics@3x.png 3x" width="338" height="100" alt="LaBiOmicS">
+      </a>
+      <nav id="nav" aria-label="Secciones">
+        <div class="nav-inner">
+          <a href="#pesquisa">Investigación</a>
+          <a href="#atuacao">Áreas</a>
+          <a href="#metodologia">Metodología</a>
+          <a href="#ciencia-aberta">Ciencia abierta</a>
+          <a href="#projetos">Proyectos</a>
+          <a href="#sobre">Nosotros</a>
+          <a href="#oportunidades">Oportunidades</a>
+          <a href="#contato">Contacto</a>
+        </div>
+      </nav>
+      <details class="lang" id="lang">
+        <summary aria-label="Idioma: Español"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><span class="lang-code">ES</span></summary>
+        <ul class="lang-list">
+          <li><a href="../" hreflang="pt-BR" lang="pt-BR">Português</a></li>
+          <li><a href="../en/" hreflang="en" lang="en">English</a></li>
+          <li><a href="../es/" hreflang="es" lang="es" aria-current="page">Español</a></li>
+          <li><a href="../tlh/" hreflang="tlh" lang="tlh">tlhIngan Hol <small>Klingon</small></a></li>
+        </ul>
+      </details>
+      <button class="theme-toggle" id="theme" type="button" aria-label="Cambiar tema claro/oscuro">
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="menu-label" aria-hidden="true">Menú</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero comemorativo: substitui o hero comum só em 11 de março (data local do visitante). Prévia: ?dia-da-bioinformatica -->
+    <section class="bday" id="dia-da-bioinformatica" aria-labelledby="bday-title" hidden>
+      <div class="bday-rain" id="bday-rain" aria-hidden="true"></div>
+      <div class="wrap bday-grid">
+        <div class="bday-copy">
+          <p class="bday-kicker"><span class="prompt">$&gt;</span> date +%d/%m <span class="bday-out">11/03</span></p>
+          <h1 id="bday-title">¡Feliz Día de la Bioinformática!</h1>
+          <p class="bday-lead">
+            Hoy es el cumpleaños de <b>Margaret Oakley Dayhoff</b>, nacida el 11 de marzo de 1925. En su honor, la AB3C (la sociedad brasileña de bioinformática) eligió esta fecha para celebrar la bioinformática y a quienes la hacen ciencia.
+          </p>
+          <dl class="bday-stats">
+            <div><dt><span data-bday-since="1925">100</span> años</dt><dd>del nacimiento de Dayhoff</dd></div>
+            <div><dt><span data-bday-since="1965">60</span> años</dt><dd>del <em>Atlas of Protein Sequence and Structure</em></dd></div>
+          </dl>
+          <div class="bday-actions">
+            <a class="btn bday-btn-main" href="#dayhoff">Conoce a Margaret Dayhoff</a>
+            <a class="btn bday-btn" href="https://site.ab3c.org.br/ab3c/anuncios/173-dia-da-bioinformatica" target="_blank" rel="noopener">#DiadaBioinformática</a>
+          </div>
+        </div>
+        <figure class="bday-art">
+          <div class="bday-photo">
+            <img src="../images/margaret-dayhoff.jpg" width="350" height="350" alt="Foto en blanco y negro de Margaret Oakley Dayhoff sonriendo, con blazer oscuro y collar de cuentas">
+          </div>
+          <div class="bday-cal" aria-hidden="true">
+            <small>marzo</small>
+            <b>11</b>
+            <span>Día de la Bioinformática</span>
+          </div>
+          <figcaption class="bday-credit">Margaret Oakley Dayhoff · Foto: archivo de Ruth Dayhoff</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-t"></span><span class="blob blob-a"></span><span class="blob blob-g"></span><span class="blob blob-c"></span>
+        <span class="dots-grid"></span>
+      </div>
+      <canvas class="helix" id="helix" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal><span class="prompt">$&gt;</span> LaBiOmicS · NIB | NPT · UMC</p>
+          <h1 data-reveal>Desentrañando la complejidad biológica a través de la <em class="accent">bioinformática</em>.</h1>
+          <p class="lead" data-reveal>
+            El Laboratorio de Bioinformática y Ciencias Ómicas (LaBiOmicS) investiga genómica, transcriptómica y metagenómica, combinando ciencia de datos y biología molecular para entender la estructura, la función y la evolución de los sistemas biológicos, con herramientas abiertas para
+            <span class="rotator" id="rotator" aria-live="off">bioinformática</span><span class="sr-only">, evaluación científica asistida por IA y enseñanza con datos reales</span>.
+          </p>
+          <div class="hero-actions" data-reveal>
+            <a class="btn btn-primary btn-glow" href="#pesquisa">Líneas de investigación</a>
+            <a class="btn" href="#projetos">Herramientas abiertas</a>
+            <a class="btn btn-icon" href="https://github.com/LaBiOmicS" target="_blank" rel="noopener" aria-label="LaBiOmicS en GitHub">
+              <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            </a>
+          </div>
+          <dl class="stats" id="stats" data-reveal></dl>
+        </div>
+
+        <div class="lab-stage" id="lab-stage">
+        <span class="lab-glow" aria-hidden="true"></span>
+        <div class="term lab" id="lab" data-reveal>
+          <div class="term-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="tabs" role="tablist" aria-label="Panel interactivo">
+              <button type="button" role="tab" id="tab-dogma" aria-controls="pane-dogma" aria-selected="true">dogma central</button>
+              <button type="button" role="tab" id="tab-term" aria-controls="pane-term" aria-selected="false">terminal</button>
+            </div>
+          </div>
+
+          <div class="pane" id="pane-dogma" role="tabpanel" aria-labelledby="tab-dogma">
+            <div class="dogma" id="dogma" aria-label="Lectura de un gen codón a codón: ADN, ARNm y proteína">
+              <div class="dogma-labels" aria-hidden="true">
+                <span>DNA</span><span>mRNA</span><span>Proteína</span>
+              </div>
+              <div class="dogma-view" id="dogma-view" tabindex="0" aria-label="Usa las flechas para avanzar o retroceder codones">
+                <div class="dogma-head" aria-hidden="true"></div>
+                <div class="dogma-track" id="dogma-track"></div>
+              </div>
+            </div>
+            <p class="dogma-now" id="dogma-now"></p>
+            <dl class="dogma-metrics" id="dogma-metrics"></dl>
+            <form class="dogma-form" id="dogma-form" autocomplete="off">
+              <label class="sr-only" for="dogma-in">Secuencia de ADN o ARN</label>
+              <input id="dogma-in" spellcheck="false" placeholder="pega una secuencia (ATGC…)" maxlength="3000">
+              <button type="submit" class="mini">traducir</button>
+              <button type="button" class="mini" id="dogma-rc" title="Complemento inverso">comp. inv.</button>
+              <button type="button" class="mini" id="dogma-rand" title="Generar un nuevo gen aleatorio"><svg aria-hidden="true" viewBox="0 0 16 16" width="12" height="12"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3"/></svg> gene</button>
+            </form>
+          </div>
+
+          <div class="pane" id="pane-term" role="tabpanel" aria-labelledby="tab-term" hidden>
+            <div class="term-body" id="term" role="log" aria-label="Terminal interactiva de LaBiOmicS"></div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <section id="pesquisa" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">01 · Investigación</p>
+          <h2>Líneas de investigación</h2>
+          <p class="muted">Áreas de concentración y experiencia científica del laboratorio.</p>
+        </div>
+        <div class="rlines" id="rlines">
+          <article class="rline" data-reveal style="--i:0">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 3c0 5 10 4 10 9s-10 4-10 9M17 3c0 5-10 4-10 9s10 4 10 9M8.5 6.5h7M8.5 17.5h7"/></svg></span>
+            <h3>Genómica Estructural y Funcional</h3>
+            <p>Estudio de la arquitectura de genomas nucleares y mitocondriales (mitogenomas), con foco en anotación génica, predicción de estructuras y análisis comparativo para dilucidar mecanismos evolutivos.</p>
+            <ul class="rline-tags"><li>Assembly</li><li>Mitogenómica</li><li>Variación genómica</li></ul>
+          </article>
+          <article class="rline" data-reveal style="--i:1">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+            <h3>Transcriptómica y Expresión Génica</h3>
+            <p>Análisis global de la expresión génica mediante RNA-Seq para identificar redes de coexpresión, splicing alternativo y biomarcadores en respuesta a estrés biótico y abiótico.</p>
+            <ul class="rline-tags"><li>RNA-Seq</li><li>Redes génicas</li><li>Transcriptoma</li></ul>
+          </article>
+          <article class="rline" data-reveal style="--i:2">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11 8.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 15a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM9 18.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM16 5.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg></span>
+            <h3>Microbioma y Viroma</h3>
+            <p>Caracterización de la diversidad microbiana y viral (bacterioma, micobioma, viroma) y de sus interacciones con los hospedadores, con marcadores moleculares y enfoques ecológicos.</p>
+            <ul class="rline-tags"><li>Diversidad viral</li><li>Interacción con el hospedador</li><li>Ecología microbiana</li></ul>
+          </article>
+          <article class="rline" data-reveal style="--i:0">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 11h9M4 16h5M17 17.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2.2-.8L21 19"/></svg></span>
+            <h3>Metagenómica y Resistoma</h3>
+            <p>Exploración funcional de comunidades microbianas mediante shotgun, con énfasis en minería de datos y en la identificación de genes de resistencia a antimicrobianos en el ambiente.</p>
+            <ul class="rline-tags"><li>Shotgun</li><li>Resistencia (ARG)</li><li>Gene mining</li></ul>
+          </article>
+          <article class="rline" data-reveal style="--i:1">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></span>
+            <h3>Biología Computacional e IA</h3>
+            <p>Desarrollo de algoritmos y aplicación de machine learning y deep learning para reconocer patrones en datos biológicos masivos y construir modelos predictivos.</p>
+            <ul class="rline-tags"><li>Machine learning</li><li>Data science</li><li>Tool dev</li></ul>
+          </article>
+          <article class="rline" data-reveal style="--i:2">
+            <span class="rline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 1 1-2.6-6.4L21 8M21 3v5h-5"/></svg></span>
+            <h3>Reproducibilidad y Replicabilidad</h3>
+            <p>Estandarización de workflows bioinformáticos, benchmarking de herramientas y entornos en contenedores para garantizar robustez y transparencia científica.</p>
+            <ul class="rline-tags"><li>Benchmarking</li><li>Containers</li><li>Workflows</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="atuacao" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">02 · Áreas</p>
+          <h2>Áreas de actuación</h2>
+          <p class="muted">Cuatro ejes conectados: los datos ómicos alimentan los modelos computacionales, que responden preguntas de salud y se convierten en innovación.</p>
+        </div>
+        <div class="axes" id="areas" data-reveal>
+          <div class="ax-tabs" role="tablist" aria-label="Ejes de actuación">
+            <button type="button" role="tab" id="ax-tab-0" aria-controls="ax-0" aria-selected="true" class="g1">
+              <span class="ax-n">01</span><span class="ax-t"><b>Ciencias ómicas</b><small>Del genoma a la comunidad microbiana</small></span><i class="ax-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" id="ax-tab-1" aria-controls="ax-1" aria-selected="false" class="g2">
+              <span class="ax-n">02</span><span class="ax-t"><b>Biología computacional y evolución</b><small>De los datos a los modelos</small></span><i class="ax-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" id="ax-tab-2" aria-controls="ax-2" aria-selected="false" class="g3">
+              <span class="ax-n">03</span><span class="ax-t"><b>Salud humana, animal y biomédica</b><small>Una sola salud</small></span><i class="ax-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" id="ax-tab-3" aria-controls="ax-3" aria-selected="false" class="g4">
+              <span class="ax-n">04</span><span class="ax-t"><b>Biotecnología, innovación y emprendimiento</b><small>Ciencia que sale del laboratorio</small></span><i class="ax-bar" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="ax-panels">
+          <article class="axis g1" id="ax-0" role="tabpanel" aria-labelledby="ax-tab-0">
+            <header>
+              <span class="ax-n">01</span>
+              <div><p class="ax-sub">Del genoma a la comunidad microbiana</p><h3>Ciencias ómicas</h3></div>
+            </header>
+            <p class="ax-lead">Genomas, transcriptomas y comunidades microbianas analizados a gran escala. De aquí salen los datos de todos los demás frentes del laboratorio.</p>
+            <div class="ax-cols">
+              <div>
+                <h4>Áreas</h4>
+                <ul class="ax-chips"><li>Genómica</li><li>Transcriptómica</li><li>Proteómica</li><li>Metabolómica</li><li>Microbioma</li><li>Metagenómica</li></ul>
+              </div>
+              <div>
+                <h4>En la práctica</h4>
+                <ul class="ax-practice">
+                  <li><span class="kind">investigación</span><span>Microbioma de la leche bovina en diferentes poblaciones</span></li>
+                  <li><span class="kind">investigación</span><span>lncRNAs en el transcriptoma canino de interés clínico-veterinario</span></li>
+                  <li><a class="kind kind-tool" href="#p-humaninfinder" data-goto="humaninfinder">herramienta</a><span>HumaninFinder: péptidos mitocondriales en genomas y ensamblajes</span></li>
+                  <li><a class="kind kind-tool" href="#p-nextssr" data-goto="nextssr">herramienta</a><span>nextSSR: microsatélites (SSR) y primers en genomas completos</span></li>
+                  <li><a class="kind kind-tool" href="#p-q2-periobiome" data-goto="q2-periobiome">herramienta</a><span>q2-periobiome: complejos de Socransky y disbiosis subgingival en QIIME 2</span></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="axis g2" id="ax-1" role="tabpanel" aria-labelledby="ax-tab-1">
+            <header>
+              <span class="ax-n">02</span>
+              <div><p class="ax-sub">De los datos a los modelos</p><h3>Biología computacional y evolución</h3></div>
+            </header>
+            <p class="ax-lead">Algoritmos, estadística e inteligencia artificial para transformar datos en modelos: redes génicas, filogenias, patrones ecológicos y workflows reproducibles.</p>
+            <div class="ax-cols">
+              <div>
+                <h4>Áreas</h4>
+                <ul class="ax-chips"><li>Biología de sistemas</li><li>Machine learning</li><li>Evolución biológica</li><li>Filogenómica</li><li>Ecología molecular</li></ul>
+              </div>
+              <div>
+                <h4>En la práctica</h4>
+                <ul class="ax-practice">
+                  <li><span class="kind">investigación</span><span>Filogenómica mitocondrial de peces neotropicales</span></li>
+                  <li><span class="kind">investigación</span><span>Redes de coexpresión génica mediante RNA-Seq</span></li>
+                  <li><span class="kind">investigación</span><span>Benchmarking de herramientas y workflows en contenedores</span></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="axis g3" id="ax-2" role="tabpanel" aria-labelledby="ax-tab-2">
+            <header>
+              <span class="ax-n">03</span>
+              <div><p class="ax-sub">Una sola salud</p><h3>Salud humana, animal y biomédica</h3></div>
+            </header>
+            <p class="ax-lead">Desde la perspectiva de Una Sola Salud, las mismas herramientas analíticas sirven a la salud humana, a la salud animal y a la ingeniería biomédica.</p>
+            <div class="ax-cols">
+              <div>
+                <h4>Áreas</h4>
+                <ul class="ax-chips"><li>Enfermedades infecciosas</li><li>Microbioma humano</li><li>Salud animal</li><li>Epidemiología</li><li>Ingeniería biomédica</li></ul>
+              </div>
+              <div>
+                <h4>En la práctica</h4>
+                <ul class="ax-practice">
+                  <li><span class="kind">investigación</span><span>Firmas del microbioma intestinal en el Trastorno del Espectro Autista</span></li>
+                  <li><span class="kind">investigación</span><span>Disbiosis oral asociada al tabaquismo y al vapeo</span></li>
+                  <li><a class="kind kind-tool" href="#p-whoqol-toolkit" data-goto="whoqol-toolkit">herramienta</a><span>whoqol-toolkit: calidad de vida según las reglas de la OMS</span></li>
+                  <li><a class="kind kind-tool" href="#p-epidados" data-goto="epidados">herramienta</a><span>EpiDados: datos del DATASUS para la enseñanza en salud</span></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="axis g4" id="ax-3" role="tabpanel" aria-labelledby="ax-tab-3">
+            <header>
+              <span class="ax-n">04</span>
+              <div><p class="ax-sub">Ciencia que sale del laboratorio</p><h3>Biotecnología, innovación y emprendimiento</h3></div>
+            </header>
+            <p class="ax-lead">Procesos biotecnológicos, software científico abierto y startups de base biotecnológica llevan los resultados de la investigación a la sociedad y al mercado.</p>
+            <div class="ax-cols">
+              <div>
+                <h4>Áreas</h4>
+                <ul class="ax-chips"><li>Biotecnología ambiental</li><li>Bioenergía</li><li>Resistoma</li><li>Software científico</li><li>Emprendimiento</li></ul>
+              </div>
+              <div>
+                <h4>En la práctica</h4>
+                <ul class="ax-practice">
+                  <li><span class="kind">investigación</span><span>Dinámica microbiana en biodigestores para optimizar la producción de biogás</span></li>
+                  <li><span class="kind">investigación</span><span>Genes de resistencia a antimicrobianos en el ambiente</span></li>
+                  <li><span class="kind">startups</span><span>EasyOmics, Brycon Soluções Biotecnológicas y Dayhoff Solutions</span></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="metodologia" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">03 · Enfoque metodológico</p>
+          <h2>De la secuenciación a la herramienta abierta</h2>
+        </div>
+        <ol class="flow">
+          <li data-reveal style="--i:0">
+            <span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zm0 0v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
+            <h3>Secuenciación y recolección</h3>
+            <p>Datos brutos de plataformas NGS y curaduría de bases públicas (NCBI, SRA, ENA), reanalizados para poner a prueba nuevas hipótesis.</p>
+          </li>
+          <li data-reveal style="--i:1">
+            <span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8 9-4 3 4 3m8-6 4 3-4 3M14 5l-4 14"/></svg></span>
+            <h3>Procesamiento in silico</h3>
+            <p>Pipelines y workflows reproducibles (Nextflow, Snakemake, contenedores Docker/Singularity y Galaxy).</p>
+          </li>
+          <li data-reveal style="--i:2">
+            <span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v6M12 15v6M5.6 5.6l4.2 4.2M14.2 14.2l4.2 4.2M3 12h6M15 12h6M5.6 18.4l4.2-4.2M14.2 9.8l4.2-4.2"/></svg></span>
+            <h3>Integración biológica</h3>
+            <p>Estadística multivariada y biología de sistemas para interpretar los fenómenos biológicos detrás de los datos.</p>
+          </li>
+          <li data-reveal style="--i:3">
+            <span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v6c0 4.4-3 7.7-7 9-4-1.3-7-4.6-7-9V6zm-3 9 2 2 4-4"/></svg></span>
+            <h3>Herramienta abierta</h3>
+            <p>El método se convierte en software libre, con código público en GitHub y licencia MIT.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="ciencia-aberta" class="section section-alt osci">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">04 · Ciencia abierta</p>
+          <h2>Ciencia que se puede verificar</h2>
+          <p class="muted">Reutilizamos datos públicos, publicamos lo que producimos y organizamos cada análisis para que otras personas puedan rehacerlo.</p>
+        </div>
+
+        <div class="parasite" data-reveal>
+          <div class="seal-wrap">
+            <svg class="seal" viewBox="0 0 240 240" role="img" aria-labelledby="seal-title">
+              <title id="seal-title">Sello Proud Research Parasite, con un bacteriófago en el centro: datos públicos, ciencia nueva</title>
+              <defs><path id="seal-arc" d="M120 120m-93 0a93 93 0 1 1 186 0a93 93 0 1 1-186 0"/></defs>
+              <circle class="seal-bg" cx="120" cy="120" r="118"/>
+              <circle class="seal-line" cx="120" cy="120" r="111"/>
+              <g class="seal-ring">
+                <text class="seal-txt"><textPath href="#seal-arc" textLength="580" lengthAdjust="spacing">PROUD RESEARCH PARASITE ✦ PUBLIC DATA ✦ NEW SCIENCE ✦</textPath></text>
+              </g>
+              <circle class="seal-line" cx="120" cy="120" r="76"/>
+              <g class="seal-phage" transform="translate(120 120) scale(1.22) translate(-120 -107)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path class="ph-head" d="M120 58l19 11v22l-19 11-19-11V69z"/>
+                <path class="ph-dna" d="M113 68c0 6 14 6 14 12s-14 6-14 12M127 68c0 6-14 6-14 12s14 6 14 12"/>
+                <path d="M112 102h16M115 106v26M125 106v26M115 112h10M115 119h10M115 126h10M106 132h28"/>
+                <path d="M108 132l-12 10 4 12M132 132l12 10-4 12M113 132l-6 13 6 11M127 132l6 13-6 11"/>
+              </g>
+            </svg>
+          </div>
+          <div class="parasite-copy">
+            <p class="parasite-eyebrow">Proud research parasites</p>
+            <h3>Parásitos de la investigación, con orgullo</h3>
+            <p>
+              En 2016, un editorial del <em>New England Journal of Medicine</em> llamó <em>research parasites</em> a los científicos que analizan datos generados por otros grupos. La comunidad adoptó el término como un elogio, y hoy incluso da nombre a un premio, el <em>Research Parasite Award</em>.
+            </p>
+            <p>
+              LaBiOmicS forma parte de ese grupo. Buena parte de nuestras preguntas se responde con datos que ya están en bases públicas: reanalizar lo que se secuenció con dinero público pone a prueba resultados antiguos, genera hipótesis nuevas y multiplica el retorno de esa inversión. Siempre citamos a los autores originales de cada dato.
+            </p>
+            <ul class="parasite-src" aria-label="Fuentes de datos públicos que usamos">
+              <li>NCBI SRA</li><li>ENA</li><li>GenBank</li><li>DATASUS</li>
+            </ul>
+            <p class="ref">Longo DL, Drazen JM. Data Sharing. <span class="nw"><em>N Engl J Med</em> 2016;374:276–277.</span> <a href="https://doi.org/10.1056/NEJMe1516564" target="_blank" rel="noopener">doi:10.1056/NEJMe1516564</a></p>
+          </div>
+        </div>
+
+        <div class="subsection" id="fair">
+          <div class="section-head" data-reveal>
+            <p class="kicker">Principios FAIR</p>
+            <h3 class="sub-title">Datos y software que otros pueden usar</h3>
+            <p class="muted">Cuatro criterios para que lo que publicamos se pueda encontrar y aprovechar, por personas y por máquinas.</p>
+          </div>
+          <ol class="fair">
+            <li data-reveal style="--i:0"><span class="fair-l" aria-hidden="true">F</span><h4>Findable <small>localizable</small></h4><p>Datos citados por número de acceso (SRA, ENA, GenBank) y herramientas con repositorio y versiones publicadas.</p></li>
+            <li data-reveal style="--i:1"><span class="fair-l" aria-hidden="true">A</span><h4>Accessible <small>accesible</small></h4><p>Código abierto a cualquier persona, sin registro, y datos brutos en repositorios públicos internacionales.</p></li>
+            <li data-reveal style="--i:2"><span class="fair-l" aria-hidden="true">I</span><h4>Interoperable <small>interoperable</small></h4><p>Formatos estándar del área (FASTA, FASTQ, GFF3, BED, TSV) y metadatos descritos, para encajar en otras herramientas.</p></li>
+            <li data-reveal style="--i:3"><span class="fair-l" aria-hidden="true">R</span><h4>Reusable <small>reutilizable</small></h4><p>Licencia abierta, documentación con ejemplos de uso y el origen de cada dato registrado.</p></li>
+          </ol>
+          <p class="ref" data-reveal>Wilkinson MD <em>et al.</em> The FAIR Guiding Principles for scientific data management and stewardship. <span class="nw"><em>Sci Data</em> 2016;3:160018.</span> <a href="https://doi.org/10.1038/sdata.2016.18" target="_blank" rel="noopener">doi:10.1038/sdata.2016.18</a></p>
+        </div>
+
+        <div class="subsection" id="3r">
+          <div class="section-head" data-reveal>
+            <p class="kicker">Las tres R</p>
+            <h3 class="sub-title">Repetir, reproducir, replicar</h3>
+            <p class="muted">Parecen sinónimos, pero cada uno pone a prueba algo distinto. Lo que cambia es quién rehace el análisis y con qué datos.</p>
+          </div>
+          <div class="rrr">
+            <article class="r3" data-reveal style="--i:0">
+              <p class="r3-q"><span class="prompt">$&gt;</span> si se ejecuta otra vez, ¿sale el mismo resultado?</p>
+              <h4>Repetibilidad</h4>
+              <dl class="r3-grid">
+                <div><dt>Equipo</dt><dd>mismo</dd></div>
+                <div><dt>Datos</dt><dd>mismos</dd></div>
+                <div><dt>Código</dt><dd>mismo</dd></div>
+              </dl>
+              <p>Versiones de software fijadas, semillas aleatorias registradas y entornos en contenedores.</p>
+            </article>
+            <article class="r3" data-reveal style="--i:1">
+              <p class="r3-q"><span class="prompt">$&gt;</span> ¿otro equipo llega al mismo resultado?</p>
+              <h4>Reproducibilidad</h4>
+              <dl class="r3-grid">
+                <div class="chg"><dt>Equipo</dt><dd>otro</dd></div>
+                <div><dt>Datos</dt><dd>mismos</dd></div>
+                <div><dt>Código</dt><dd>mismo</dd></div>
+              </dl>
+              <p>Workflows públicos, listos para ejecutar del dato bruto a la figura final, en cualquier infraestructura.</p>
+            </article>
+            <article class="r3" data-reveal style="--i:2">
+              <p class="r3-q"><span class="prompt">$&gt;</span> con datos nuevos, ¿se sostiene la conclusión?</p>
+              <h4>Replicabilidad</h4>
+              <dl class="r3-grid">
+                <div class="chg"><dt>Equipo</dt><dd>otro</dd></div>
+                <div class="chg"><dt>Datos</dt><dd>nuevos</dd></div>
+                <div class="chg"><dt>Código</dt><dd>otro</dd></div>
+              </dl>
+              <p>Aquí vuelven a entrar los datos públicos: ponemos a prueba hipótesis en muestras de otros estudios y benchmarks.</p>
+            </article>
+          </div>
+          <p class="ref" data-reveal>Los términos varían entre áreas. Seguimos las definiciones de la ACM (2020) y de las <span class="nw">National Academies of Sciences (2019)</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dayhoff" class="section dayhoff" aria-labelledby="dayhoff-title">
+      <div class="wrap dh-grid">
+        <figure class="dh-portrait" data-reveal>
+          <div class="dh-seq" id="dh-seq" aria-hidden="true"></div>
+          <figcaption>
+            Su nombre, escrito en el código de una letra que ella misma creó. La <b>O</b> es la pirrolisina, el 22.º aminoácido, descubierto recién en 2002.
+          </figcaption>
+        </figure>
+        <div class="dh-copy" data-reveal style="--i:1">
+          <p class="kicker">Homenaje</p>
+          <h2 id="dayhoff-title">Margaret Oakley Dayhoff</h2>
+          <p class="dh-sub">1925–1983 · la madre de la bioinformática</p>
+          <p class="dh-day">
+            <span class="dh-cal" aria-hidden="true"><small>mar</small><b>11</b></span>
+            <span>Nació el <b>11 de marzo</b>, fecha elegida por la <a href="https://site.ab3c.org.br/ab3c/anuncios/173-dia-da-bioinformatica" target="_blank" rel="noopener">AB3C</a> (Asociación Brasileña de Bioinformática y Biología Computacional) para celebrar en su honor el <b>Día de la Bioinformática</b> en Brasil.</span>
+          </p>
+          <p>
+            Química y pionera en el uso de computadoras en biología, Dayhoff reunió todas las secuencias de proteínas conocidas en un único libro y lo distribuyó a quien quisiera usarlo, décadas antes de que existieran internet y las bases de datos públicas. Buena parte de lo que hacemos aquí, desde alinear secuencias hasta reconstruir filogenias, empieza en su trabajo.
+          </p>
+          <ul class="dh-legacy">
+            <li><span class="dh-year">1965</span><div><b>Atlas of Protein Sequence and Structure</b><small>La primera colección de secuencias de proteínas, origen del Protein Information Resource (PIR).</small></div></li>
+            <li><span class="dh-year">A·R·N</span><div><b>Código de una letra</b><small>Los aminoácidos como letras únicas (A, R, N, D…), el alfabeto que todavía usamos en FASTA.</small></div></li>
+            <li><span class="dh-year">1978</span><div><b>Matrices PAM</b><small>Modelos de sustitución de aminoácidos para puntuar alineamientos y medir distancia evolutiva.</small></div></li>
+          </ul>
+          <blockquote class="dh-quote">
+            <p>“Madre y padre de la bioinformática.”</p> <footer>David Lipman, exdirector del NCBI</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">05 · Herramientas abiertas</p>
+          <h2>Proyectos</h2>
+          <p class="muted">Elige una categoría o busca por nombre, tema o plataforma.</p>
+        </div>
+
+        <div class="toolbar" data-reveal>
+          <label class="search">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm10 2-4.35-4.35"/></svg>
+            <input id="q" type="search" placeholder="Buscar proyectos" autocomplete="off" aria-label="Buscar proyectos">
+            <kbd>/</kbd>
+          </label>
+          <div class="filters" id="filters" role="tablist" aria-label="Categorías"><span class="pill" aria-hidden="true"></span></div>
+        </div>
+
+        <div class="grid" id="grid" aria-live="polite"></div>
+        <nav class="pager" id="pager" aria-label="Páginas de proyectos" hidden></nav>
+        <p class="empty" id="empty" hidden>No se encontró ningún proyecto.</p>
+
+        <div class="subsection" id="workflows">
+          <div class="section-head" data-reveal>
+            <p class="kicker">Pipelines reproducibles</p>
+            <h3 class="sub-title">Workflows</h3>
+            <p class="muted">Análisis completos en Snakemake y Nextflow, con contenedores y entornos versionados. Algunos funcionan en los dos motores.</p>
+          </div>
+          <div class="toolbar" id="wf-toolbar" data-reveal>
+            <div class="filters" id="wf-filters" role="tablist" aria-label="Motores de workflow"><span class="pill" aria-hidden="true"></span></div>
+          </div>
+          <div class="grid" id="wf-grid" aria-live="polite"></div>
+          <nav class="pager" id="wf-pager" aria-label="Páginas de workflows" hidden></nav>
+          <p class="empty" id="wf-empty" hidden>No se encontró ningún workflow.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="wrap about">
+        <div data-reveal>
+          <p class="kicker">06 · El laboratorio</p>
+          <h2>Sobre el laboratorio</h2>
+          <p>
+            LaBiOmicS (Laboratorio de Bioinformática y Ciencias Ómicas) forma parte del Núcleo Integrado de Biotecnología (NIB) y del Núcleo de Investigaciones Tecnológicas (NPT) de la Universidad de Mogi das Cruzes (UMC), y de los Programas de Posgrado en Biotecnología y en Ingeniería Biomédica de la UMC. El laboratorio investiga genómica, transcriptómica, microbioma y metagenómica, combinando ciencia de datos y biología molecular para responder preguntas sobre la estructura, la función y la evolución de los sistemas biológicos.
+          </p>
+          <p>
+            Los proyectos en curso van de la salud humana y animal a la biotecnología ambiental: el microbioma de la leche bovina en diferentes poblaciones, firmas del microbioma intestinal en el Trastorno del Espectro Autista, la disbiosis oral asociada al tabaquismo y al vapeo, la dinámica microbiana en biodigestores para optimizar la producción de biogás, la filogenómica mitocondrial de peces neotropicales y la prospección de ARN largos no codificantes (lncRNAs) en el transcriptoma canino.
+          </p>
+          <p>
+            Todo el trabajo sigue los principios de la Ciencia Abierta: datos, código y métodos quedan disponibles para quien quiera verificarlos o reutilizarlos. <a href="#ciencia-aberta">Mira cómo lo hacemos</a>.
+          </p>
+          <h3 class="infra-title">Infraestructura</h3>
+          <dl class="infra">
+            <div><dt>Hardware local</dt><dd>2 servidores + 12 estaciones de trabajo</dd></div>
+            <div><dt>Plataformas externas</dt><dd>Galaxy Project (EE. UU., UE, AU)</dd></div>
+            <div><dt>Workflows</dt><dd>Nextflow / Snakemake</dd></div>
+          </dl>
+        </div>
+        <div data-reveal style="--i:1">
+          <article class="person">
+            <p class="kicker">Coordinación</p>
+            <div class="person-top">
+              <img class="person-avatar" src="../images/fabiano-menegidio.jpg" alt="Foto del Prof. Dr. Fabiano Bezerra Menegidio" width="64" height="64" loading="lazy">
+              <h3><small class="person-title">Prof. Dr.</small> <span class="person-name">Fabiano Bezerra Menegidio</span></h3>
+            </div>
+            <p>
+              Biólogo e informático, con maestría y doctorado en Biotecnología. Ha pasado su carrera en el punto donde la mesada se encuentra con la terminal: coordina LaBiOmicS y es docente de los Programas de Posgrado en Biotecnología y en Ingeniería Biomédica de la UMC.
+            </p>
+            <p>
+              Parásito de la investigación declarado, cree que un dato público bien reanalizado vale más que una planilla olvidada en un cajón. Trabaja con genómica, transcriptómica, microbioma y metagenómica, siempre con código abierto y workflows que cualquiera puede volver a ejecutar.
+            </p>
+            <p>
+              Fuera de la universidad, lleva la bioinformática al mercado como cofundador y CTO de las startups EasyOmics, Brycon Soluções Biotecnológicas y Dayhoff Solutions (sí, en homenaje a <a href="#dayhoff">Margaret Dayhoff</a>, la madre de la bioinformática).
+            </p>
+            <p class="person-fun">
+              <span class="person-fun-ico" aria-hidden="true">11/03</span>
+              <span>Nació el 11 de marzo, Día de la Bioinformática. O sea: la carrera ya venía anotada en el genoma.</span>
+            </p>
+            <div class="person-links">
+              <a class="btn" href="http://lattes.cnpq.br/2745899638505571" target="_blank" rel="noopener">Currículum Lattes</a>
+              <a class="btn" href="https://www.linkedin.com/in/fabianomenegidio/" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="btn" href="mailto:fabianomenegidio@umc.br" title="fabianomenegidio@umc.br" aria-label="Enviar un correo a fabianomenegidio@umc.br">E-mail</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bits" class="section section-alt bits" aria-labelledby="bits-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">bio → bits</p>
+          <h2 id="bits-title">Cada base, dos bits</h2>
+          <p class="muted">Para la computadora, un genoma es una secuencia binaria. En el formato 2bit, cada nucleótido ocupa solo dos bits:
+            <span class="bit-key"><b class="b-a">A</b> 00 <b class="b-c">C</b> 01 <b class="b-g">G</b> 10 <b class="b-t">T</b> 11</span>.
+            Pasa el cursor (o desliza el dedo) por la hélice para leer el código.</p>
+        </div>
+      </div>
+      <div class="bits-stage">
+        <canvas id="bits-canvas" aria-hidden="true"></canvas>
+        <p class="bits-readout" id="bits-readout" aria-hidden="true"></p>
+      </div>
+    </section>
+
+    <section id="oportunidades" class="section opp">
+      <div class="wrap">
+        <div class="section-head opp-head" data-reveal>
+          <p class="kicker">07 · Oportunidades</p>
+          <h2>Ven a hacer ciencia con nosotros</h2>
+          <p class="muted">Dos caminos que se encuentran en la bioinformática. Buscamos estudiantes con ganas de aprender en la práctica, en proyectos reales y con código abierto.</p>
+        </div>
+
+        <div class="paths" role="radiogroup" aria-label="Elige tu eje" data-reveal>
+          <article class="path" data-axis="exatas" tabindex="0" role="radio" aria-checked="false" aria-label="Eje Ciencias exactas y computación">
+            <span class="path-badge" aria-hidden="true">seleccionado</span>
+            <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8 9-4 3 4 3m8-6 4 3-4 3M14 5l-4 14"/></svg></span>
+            <p class="path-sub">Del código a la biología</p>
+            <h3>Ciencias exactas y computación</h3>
+            <p class="path-lead">Para quienes vienen de la computación, las ingenierías, la estadística, la matemática o la física y quieren aplicar programación y modelado a datos biológicos.</p>
+            <ul class="path-courses"><li>Computación</li><li>Sistemas de Información</li><li>Ingenierías</li><li>Estadística</li><li>Matemática</li><li>Física</li></ul>
+            <h4>En el laboratorio</h4>
+            <ul class="path-todo"><li>Pipelines y workflows reproducibles</li><li>Machine learning en datos ómicos</li><li>Herramientas abiertas en Python</li><li>Procesamiento en servidores y en Galaxy</li></ul>
+            <p class="path-nice"><b>Deseable:</b> Python o R, Linux y Git. La biología la aprendes aquí.</p>
+          </article>
+          <div class="hub" aria-hidden="true">
+            <span class="hub-line hub-l"></span>
+            <span class="hub-core">
+              <svg viewBox="0 0 32 32" width="40" height="40"><g fill="none" stroke-linecap="round"><path d="M12.6 16h6.8" stroke="#ffb066" stroke-width="3.4"/><path d="M22.5 5C22.5 11 9.5 10.5 9.5 16S22.5 21 22.5 27" stroke="currentColor" stroke-width="3.6" opacity=".55"/><path d="M9.5 5C9.5 11 22.5 10.5 22.5 16S9.5 21 9.5 27" stroke="currentColor" stroke-width="3.6"/></g></svg>
+              <b>Bioinformática</b>
+            </span>
+            <span class="hub-line hub-r"></span>
+          </div>
+          <article class="path" data-axis="biologicas" tabindex="0" role="radio" aria-checked="false" aria-label="Eje Ciencias biológicas y de la salud">
+            <span class="path-badge" aria-hidden="true">seleccionado</span>
+            <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 3c0 5 10 4 10 9s-10 4-10 9M17 3c0 5-10 4-10 9s10 4 10 9M8.5 6.5h7M8.5 17.5h7"/></svg></span>
+            <p class="path-sub">De la mesada al dato</p>
+            <h3>Ciencias biológicas y de la salud</h3>
+            <p class="path-lead">Para quienes vienen de las ciencias biológicas y de la salud y quieren analizar datos de secuenciación con análisis reproducibles.</p>
+            <ul class="path-courses"><li>Ciencias Biológicas</li><li>Biomedicina</li><li>Biotecnología</li><li>Medicina Veterinaria</li><li>Farmacia</li><li>Medicina</li></ul>
+            <h4>En el laboratorio</h4>
+            <ul class="path-todo"><li>Microbioma y metagenómica</li><li>RNA-Seq y redes génicas</li><li>Genómica mitocondrial y filogenia</li><li>Interpretación biológica y escritura científica</li></ul>
+            <p class="path-nice"><b>Deseable:</b> Base en biología molecular. La programación la aprendes aquí.</p>
+          </article>
+        </div>
+
+        <div class="ppgs" data-reveal>
+          <div class="ppgs-head">
+            <p class="ppgs-label">Posgrado en la UMC</p>
+            <h3>Dos programas, los dos ejes</h3>
+            <p class="ppgs-note"><span class="ppgs-dot dx"></span><span class="ppgs-dot db"></span>Los dos programas reciben estudiantes de ciencias exactas y de ciencias biológicas.</p>
+          </div>
+          <article class="ppg">
+            <span class="ppg-icon"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3M7.5 14h9"/></svg></span>
+            <div><small>Posgrado en</small><h4>Biotecnología</h4><p>Microbioma, metagenómica, transcriptómica y genómica.</p></div>
+            <span class="ppg-tag">Maestría y Doctorado</span>
+          </article>
+          <article class="ppg">
+            <span class="ppg-icon"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+            <div><small>Posgrado en</small><h4>Ingeniería Biomédica</h4><p>Biología computacional, inteligencia artificial y herramientas para la salud.</p></div>
+            <span class="ppg-tag">Maestría</span>
+          </article>
+        </div>
+
+        <fieldset class="journey" data-reveal>
+          <legend>¿En qué momento estás?</legend>
+          <div class="journey-track">
+            <span class="journey-fill" aria-hidden="true"></span>
+            <label class="step" data-level="ic">
+              <input type="radio" name="opp-level" value="ic" checked>
+              <span class="step-dot" aria-hidden="true">1</span>
+              <span class="step-txt"><small>Grado</small><b>Iniciación científica</b><em>Primer proyecto de investigación, con orientación cercana.</em></span>
+            </label>
+            <label class="step" data-level="estagio">
+              <input type="radio" name="opp-level" value="estagio">
+              <span class="step-dot" aria-hidden="true">2</span>
+              <span class="step-txt"><small>Grado</small><b>Pasantía</b><em>Rutina de laboratorio: análisis, pipelines y herramientas.</em></span>
+            </label>
+            <label class="step" data-level="tutoria">
+              <input type="radio" name="opp-level" value="tutoria">
+              <span class="step-dot" aria-hidden="true">3</span>
+              <span class="step-txt"><small>Grado</small><b>Tutoría</b><em>Apoyo a clases y cursos, aprendiendo a enseñar bioinformática.</em></span>
+            </label>
+            <label class="step" data-level="mestrado">
+              <input type="radio" name="opp-level" value="mestrado">
+              <span class="step-dot" aria-hidden="true">4</span>
+              <span class="step-txt"><small>Posgrado</small><b>Maestría</b><em>Tesis en uno de los dos posgrados de la UMC.</em></span>
+            </label>
+            <label class="step" data-level="doutorado">
+              <input type="radio" name="opp-level" value="doutorado">
+              <span class="step-dot" aria-hidden="true">5</span>
+              <span class="step-txt"><small>Posgrado</small><b>Doctorado</b><em>Investigación original, artículos y herramientas abiertas.</em></span>
+            </label>
+            <label class="step" data-level="posdoc">
+              <input type="radio" name="opp-level" value="posdoc">
+              <span class="step-dot" aria-hidden="true">6</span>
+              <span class="step-txt"><small>Después del doctorado</small><b>Posdoctorado</b><em>Proyecto propio, codirección y liderazgo de líneas de investigación.</em></span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="apply" data-reveal>
+          <form class="apply-form" id="apply-form" novalidate>
+            <p class="apply-kicker">Quiero participar</p>
+            <h3>Arma tu mensaje</h3>
+            <p class="apply-sub">Completa lo básico y el correo sale listo. Nada se envía desde aquí: el mensaje se abre en tu propio correo.</p>
+            <div class="opp-choice" aria-live="polite">
+              <span class="choice-chip choice-axis"><i aria-hidden="true"></i><span id="opp-axis-txt">Ciencias exactas y computación</span></span>
+              <span class="choice-chip" id="opp-level-txt">Iniciación científica</span>
+            </div>
+            <div class="fields">
+              <label class="field"><span>Nombre</span><input id="ap-name" name="nome" autocomplete="name" placeholder="Tu nombre"></label>
+              <label class="field"><span>Carrera e institución</span><input id="ap-course" name="curso" placeholder="Ej.: Biomedicina, UMC, 5.º semestre"></label>
+              <label class="field field-wide"><span>Lattes o GitHub <em>opcional</em></span><input id="ap-link" name="link" inputmode="url" placeholder="https://"></label>
+              <label class="field field-wide"><span>¿Qué te interesa? <em>opcional</em></span><textarea id="ap-msg" name="interesses" rows="2" placeholder="Ej.: microbioma, machine learning, RNA-Seq…"></textarea></label>
+            </div>
+            <div class="apply-actions">
+              <a class="btn btn-primary btn-glow" id="opp-mail" href="mailto:labiomics@bioinformatica.com.br">Abrir en el correo
+                <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10m-4-4 4 4-4 4"/></svg>
+              </a>
+              <button type="button" class="btn apply-copy" id="ap-copy" data-copy=""><span>copiar mensaje</span></button>
+            </div>
+          </form>
+          <div class="mail-preview" aria-label="Vista previa del correo">
+            <div class="mp-bar" aria-hidden="true"><i></i><i></i><i></i><span>Mensaje nuevo</span></div>
+            <dl class="mp-head">
+              <div><dt>Para</dt><dd>labiomics@bioinformatica.com.br</dd></div>
+              <div><dt>Asunto</dt><dd id="mp-subject"></dd></div>
+            </dl>
+            <div class="mp-body" id="mp-body"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="footer">
+    <div class="wrap">
+      <div class="cta-panel" data-reveal>
+        <svg class="cta-art" viewBox="0 0 400 400" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-linecap="round">
+            <path d="M120 -20C120 80 280 70 280 170S120 270 120 370S280 470 280 520" stroke-width="10"/>
+            <path d="M280 -20C280 80 120 70 120 170S280 270 280 370S120 470 120 520" stroke-width="10" opacity=".55"/>
+            <path d="M150 40h100M140 120h120M150 220h100M140 300h120" stroke-width="6" opacity=".35"/>
+          </g>
+        </svg>
+        <div class="cta-main">
+          <p class="kicker">08 · Contacto</p>
+          <h2>¿Colaboramos?</h2>
+          <p>Universidades, institutos y empresas interesados en investigación conjunta, proyectos de I+D o en nuestras herramientas abiertas: escriban al laboratorio.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-glow cta-mail" href="mailto:labiomics@bioinformatica.com.br">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4zm0 0 8 7 8-7"/></svg>
+              labiomics@bioinformatica.com.br
+            </a>
+            <button type="button" class="btn cta-copy" id="copy-mail" data-copy="labiomics@bioinformatica.com.br" aria-label="Copiar correo">
+              <svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5.5 5.5V3.2c0-.4.3-.7.7-.7h6.6c.4 0 .7.3.7.7v6.6c0 .4-.3.7-.7.7h-2.3M3.2 5.5h6.6c.4 0 .7.3.7.7v6.6c0 .4-.3.7-.7.7H3.2c-.4 0-.7-.3-.7-.7V6.2c0-.4.3-.7.7-.7z"/></svg>
+              <span>copiar</span>
+            </button>
+          </div>
+        </div>
+        <dl class="cta-info">
+          <div><span class="cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></span><dt>Dónde estamos</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Universidade%20de%20Mogi%20das%20Cruzes%2C%20Av.%20Dr.%20C%C3%A2ndido%20Xavier%20de%20Almeida%20Souza%2C%20200%2C%20Mogi%20das%20Cruzes%20-%20SP" target="_blank" rel="noopener">NIB | NPT · Universidade de Mogi das Cruzes<br>Av. Dr. Cândido Xavier de Almeida Souza,&nbsp;200<br>Mogi das Cruzes, SP</a></dd></div>
+          <div><span class="cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg></span><dt>Estudiantes</dt><dd><a href="#oportunidades">Iniciación Científica, Pasantía, Tutoría, Maestría, Doctorado y Posdoctorado</a></dd></div>
+          <div><span class="cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><dt>Código abierto</dt><dd><a href="https://github.com/LaBiOmicS" target="_blank" rel="noopener">github.com/LaBiOmicS</a></dd></div>
+        </dl>
+      </div>
+      <section class="evo" id="evolucao" aria-labelledby="evo-title" data-reveal>
+        <div class="evo-head">
+          <p class="kicker">Theodosius Dobzhansky, 1973</p>
+          <blockquote class="evo-quote">
+            <p id="evo-title">Nada tiene sentido en biología si no es a la luz de la <em>evolución</em>.</p>
+            <footer lang="en">“Nothing in biology makes sense except in the light of evolution.”</footer>
+          </blockquote>
+          <p class="evo-lead">La evolución es la teoría que unifica la biología, y es ella la que da sentido a lo que hacemos aquí. Comparar secuencias es comparar historias: en el fondo, cada análisis del laboratorio pregunta qué dejaron escrito en los genomas la selección natural, la deriva y el tiempo.</p>
+        </div>
+        <ol class="evo-tree">
+          <li style="--k:0"><b>Genómica y mitogenómica</b><span>Los genomas comparados cuentan la historia de las especies, y los mitogenomas reconstruyen la filogenia de peces neotropicales.</span></li>
+          <li style="--k:1"><b>Alineamientos y matrices PAM</b><span>Puntuar un alineamiento es estimar cuántas mutaciones separan dos secuencias. Dayhoff construyó las PAM a partir de árboles evolutivos.</span></li>
+          <li style="--k:2"><b>Transcriptómica</b><span>Genes y redes conservados entre especies señalan función; los lncRNAs surgen y desaparecen rápido a lo largo de la evolución.</span></li>
+          <li style="--k:3"><b>Microbioma y viroma</b><span>Hospedadores y microorganismos coevolucionan, y la disbiosis es un desequilibrio de esa relación antigua.</span></li>
+          <li style="--k:4"><b>Resistoma</b><span>La resistencia a antimicrobianos es selección natural ocurriendo ahora, en tiempo real, en el ambiente y en la clínica.</span></li>
+          <li style="--k:5"><b>Péptidos mitocondriales</b><span>Separar copias mitocondriales de NUMTs es leer la historia de la transferencia de ADN de la mitocondria al núcleo.</span></li>
+        </ol>
+        <p class="ref">Dobzhansky T. Nothing in Biology Makes Sense except in the Light of Evolution. <span class="nw"><em>Am Biol Teach</em> 1973;35(3):125–129.</span> <a href="https://doi.org/10.2307/4444260" target="_blank" rel="noopener">doi:10.2307/4444260</a></p>
+      </section>
+      <div class="footer-inner">
+        <img class="footer-emblem" src="../images/emblema-labiomics.png" srcset="../images/emblema-labiomics@2x.png 2x, ../images/emblema-labiomics@3x.png 3x" width="200" height="143" loading="lazy" decoding="async" alt="LaBiOmicS · Laboratorio de Bioinformática y Ciencias Ómicas">
+        <div class="footer-text">
+          <strong>LaBiOmicS</strong> · Laboratorio de Bioinformática y Ciencias Ómicas
+          <p class="muted small">NIB | NPT · Universidade de Mogi das Cruzes, Mogi das Cruzes, SP</p>
+          <p class="muted quote">“Desentrañando la vida, un dato a la vez.”</p>
+          <ul class="footer-links">
+            <li><a href="https://labiomics.bioinformatica.com.br/" target="_blank" rel="noopener">Sitio institucional</a></li>
+            <li><a href="https://github.com/LaBiOmicS" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </div>
+        <ul class="open-badges" aria-label="Principios del laboratorio">
+          <li class="ob ob-science"><span class="ob-l"><svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4.5 7V4.8a3.5 3.5 0 0 1 6.8-1.2"/><rect x="2.5" y="7" width="11" height="7.5" rx="1.6" fill="currentColor"/></svg>open</span><span class="ob-r">science</span></li>
+          <li class="ob ob-data"><span class="ob-l"><svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4.5 7V4.8a3.5 3.5 0 0 1 6.8-1.2"/><rect x="2.5" y="7" width="11" height="7.5" rx="1.6" fill="currentColor"/></svg>open</span><span class="ob-r">data</span></li>
+          <li class="ob ob-source"><span class="ob-l"><svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4.5 7V4.8a3.5 3.5 0 0 1 6.8-1.2"/><rect x="2.5" y="7" width="11" height="7.5" rx="1.6" fill="currentColor"/></svg>open</span><span class="ob-r">source</span></li>
+          <li class="ob ob-knowledge"><span class="ob-l"><svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4.5 7V4.8a3.5 3.5 0 0 1 6.8-1.2"/><rect x="2.5" y="7" width="11" height="7.5" rx="1.6" fill="currentColor"/></svg>open</span><span class="ob-r">knowledge</span></li>
+          <li><a class="ob ob-parasite" href="#ciencia-aberta"><span class="ob-l"><svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11"><path fill="currentColor" d="M8 1l4 2.3v4.4L8 10 4 7.7V3.3z"/><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M8 10v3M5 15l3-2 3 2"/></svg>research</span><span class="ob-r">parasite</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="dx-lane" id="dx-lane">
+      <div class="dx-top">
+        <div class="dx-hud" id="dx-hud">
+          <span class="dx-stats" id="dx-stats"></span>
+          <span class="dx-msg" id="dx-msg" aria-live="polite"></span>
+          <span class="keys">← → caminar · espacio saltar · Esc salir</span>
+        </div>
+        <button type="button" class="dx-top-btn" id="dx-up" aria-label="Ir al inicio de la página"><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6"/></svg><span>arriba</span></button>
+        <button type="button" class="dx-play" id="dx-play" aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 11h4M8 9v4M15 12h.01M18 10h.01M17.3 5H6.7a4 4 0 0 0-4 3.6l-.6 5.2A3 3 0 0 0 5 17c1 0 1.5-.5 2-1l1.4-1.4A2 2 0 0 1 9.8 14h4.4a2 2 0 0 1 1.4.6L17 16c.5.5 1 1 2 1a3 3 0 0 0 2.9-3.2l-.6-5.2A4 4 0 0 0 17.3 5z"/></svg>
+          <span>Jugar con Mr. DNA</span>
+        </button>
+      </div>
+      <div class="dx-field" id="dx-field">
+      <div class="dx-bases" id="dx-bases" aria-hidden="true"></div>
+      <div class="dx-bot" id="dx" aria-hidden="true">
+        <p class="dx-say" id="dx-say"></p>
+        <svg class="dx-svg" viewBox="-30 -4 60 96" width="78" height="125">
+          <g class="dx-bob">
+            <g class="dx-leg dx-leg-l"><path d="M-5 70v12"/><path class="dx-shoe" d="M-10 84h8a3 3 0 0 0-3-4h-3a2 2 0 0 0-2 2z"/></g>
+            <g class="dx-leg dx-leg-r"><path d="M5 70v12"/><path class="dx-shoe" d="M10 84h-8a3 3 0 0 1 3-4h3a2 2 0 0 1 2 2z"/></g>
+            <path class="dx-arm dx-arm-l" d="M-12 44q-9 4-12 12"/>
+            <path class="dx-arm dx-arm-r" d="M12 44q9 4 12 12"/>
+            <g class="dx-body" transform="translate(0 30)"><g transform="translate(0 0)"><g class="dx-rung" style="--k:0"><line x1="-11" x2="11"/><circle class="dx-n0" cx="-11" r="3.3"/><circle class="dx-n2" cx="11" r="3.3"/></g></g><g transform="translate(0 7)"><g class="dx-rung" style="--k:1"><line x1="-11" x2="11"/><circle class="dx-n1" cx="-11" r="3.3"/><circle class="dx-n3" cx="11" r="3.3"/></g></g><g transform="translate(0 14)"><g class="dx-rung" style="--k:2"><line x1="-11" x2="11"/><circle class="dx-n2" cx="-11" r="3.3"/><circle class="dx-n0" cx="11" r="3.3"/></g></g><g transform="translate(0 21)"><g class="dx-rung" style="--k:3"><line x1="-11" x2="11"/><circle class="dx-n3" cx="-11" r="3.3"/><circle class="dx-n1" cx="11" r="3.3"/></g></g><g transform="translate(0 28)"><g class="dx-rung" style="--k:4"><line x1="-11" x2="11"/><circle class="dx-n0" cx="-11" r="3.3"/><circle class="dx-n2" cx="11" r="3.3"/></g></g><g transform="translate(0 35)"><g class="dx-rung" style="--k:5"><line x1="-11" x2="11"/><circle class="dx-n1" cx="-11" r="3.3"/><circle class="dx-n3" cx="11" r="3.3"/></g></g></g>
+            <g class="dx-head">
+              <circle cx="0" cy="16" r="15"/>
+              <g class="dx-eyes"><ellipse cx="-5.5" cy="14" rx="2.4" ry="3"/><ellipse cx="5.5" cy="14" rx="2.4" ry="3"/></g>
+              <path class="dx-smile" d="M-5 21q5 4.5 10 0"/>
+              <circle class="dx-cheek" cx="-10" cy="20" r="2.2"/><circle class="dx-cheek" cx="10" cy="20" r="2.2"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+      </div>
+      <div class="dx-pad" id="dx-pad" aria-hidden="true">
+        <button type="button" data-key="left" tabindex="-1">◀</button><button type="button" data-key="jump" tabindex="-1">▲</button><button type="button" data-key="right" tabindex="-1">▶</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="jump" id="jump">
+    <button type="button" class="jump-btn" id="jump-up" aria-label="Ir al inicio de la página" title="Ir al inicio"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+    <button type="button" class="jump-btn" id="jump-down" aria-label="Ir al final de la página" title="Ir al final"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m-6-6 6 6 6-6"/></svg></button>
+  </div>
+
+  <script>window.I18N = {"ui":{"decimal":",","rotator":["bioinformática","evaluación científica con IA","enseñanza con datos reales"],"statLines":"Líneas de investigación","statTools":"Herramientas abiertas","statOpen":"Código abierto","platforms":"Plataformas","topics":"Temas","language":"Lenguaje","license":"Licencia","version":"Versión","projectSite":"Sitio del proyecto","docs":"Documentación","engines":"Motores","howToRun":"Cómo ejecutar","copyCmd":"Copiar comando","workflow":"Workflow","prevPage":"Página anterior","prev":"Anterior","page":"Página","nextPage":"Página siguiente","next":"Siguiente","of":"de","projectsNoun":"proyectos","workflowsNoun":"workflows","all":"Todos","bothEngines":"En los dos motores","wfSoon":"Los primeros workflows están en camino. Síguenos en el <a href=\"https://github.com/LaBiOmicS\" target=\"_blank\" rel=\"noopener\">GitHub de LaBiOmicS<\/a>.","aminoacids":{"A":["Ala","Alanina"],"R":["Arg","Arginina"],"N":["Asn","Asparagina"],"D":["Asp","Aspartato"],"C":["Cys","Cisteína"],"Q":["Gln","Glutamina"],"E":["Glu","Glutamato"],"G":["Gly","Glicina"],"H":["His","Histidina"],"I":["Ile","Isoleucina"],"L":["Leu","Leucina"],"K":["Lys","Lisina"],"M":["Met","Metionina"],"F":["Phe","Fenilalanina"],"P":["Pro","Prolina"],"S":["Ser","Serina"],"T":["Thr","Treonina"],"W":["Trp","Triptófano"],"Y":["Tyr","Tirosina"],"V":["Val","Valina"],"*":["Stop","codón de terminación"],"X":["???","indeterminado"]},"length":"Longitud","bp":"pb","gcContent":"Contenido GC","codons":"Codones","protein":"Proteína","codon":"codón","badSeq":"secuencia inválida: usa A, C, G, T (o U), mínimo 3 nt","cmd":{"help":"ayuda","ls":"ls","open":"ver","filter":"filtrar","about":"acerca","lines":"lineas","areas":"areas","translate":"traducir","dna":"adn","contact":"contacto","theme":"tema","clear":"limpiar"},"catArg":{"all":"todos","ensino":"ensenanza"},"help":{"ls":"lista los proyectos (haz clic para ver)","open":"muestra la tarjeta del proyecto","filter":"filtra el catálogo","about":"el laboratorio","lines":"líneas de investigación","areas":"áreas de actuación","translate":"ADN → proteína","dna":"genera una secuencia aleatoria","contact":"cómo contactar al laboratorio","theme":"alterna claro/oscuro","clear":"limpia la terminal"},"argProject":"proyecto","aboutLine":"Laboratorio de Bioinformática y Ciencias Ómicas","aboutSub":"Menegidio Lab · Ciencia Abierta · reproducibilidad","usage":"uso:","min3":"mínimo 3 nt","seeDogma":"mira la pestaña dogma central","themeIs":"tema:","dark":"oscuro","light":"claro","notFoundProj":"proyecto no encontrado:","tryLs":"prueba ls","opening":"abriendo","badCat":"categoría desconocida:","filterIs":"filtro:","sudoDenied":"permiso denegado:","sudoMsg":"aquí toda la ciencia es abierta, sin sudo.","notFoundCmd":"comando no encontrado:","typeHelpShort":"escribe","termCmd":"Comando de la terminal","typeHelpPre":"escribe","typeHelpPost":"para ver los comandos","axes":{"exatas":"Ciencias exactas y computación","biologicas":"Ciencias biológicas y de la salud"},"mail":{"subject":"[LaBiOmicS] Interés en {level} ({axis})","hello":"¡Hola, LaBiOmicS!\n\nMe llamo ","name":"tu nombre","from":", estudio ","course":"carrera e institución","interest":" y me interesa ","axis":" en el eje ","topics":"Temas que me interesan: ","cv":"Currículum: ","bye":"Quedo a disposición para conversar.\n\n¡Gracias!","to":"Para","subj":"Asunto","lowerLevel":true},"copied":"¡copiado!","facts":["¡Hola! Soy Mr. DNA, la hebra de ADN de LaBiOmicS.","El genoma humano tiene unos 3100 millones de pares de bases.","A se aparea con T, C con G. ¡Somos inseparables!","Una vuelta completa de la doble hélice tiene unos 10,5 pares de bases.","Estirado, el ADN de una célula humana mide unos 2 metros.","Son 64 codones para solo 20 aminoácidos. La redundancia tiene su encanto.","Una cucharada de suelo puede tener más de mil especies de bacterias.","¿Quieres jugar? Haz clic en \"Jugar con Mr. DNA\" aquí arriba."],"isStop":"¡es un codón de terminación!","protReady":"Proteína lista:","nothingYet":"Todavía no hay nada que traducir.","hudCodon":"Codón","hudBases":"bases","hudProtein":"proteína","quitGame":"Salir del juego","playGame":"Jugar con Mr. DNA","gameStart":"¡Atrapa las bases! Cada 3, traduzco el codón.","closeMenu":"Cerrar menú","openMenu":"Abrir menú"},"categories":{"bio":"Bioinformática","ia":"Plugins de IA para investigación","ensino":"Enseñanza y datos abiertos"},"projects":{"nextSSR":{"summary":"Búsqueda rápida y precisa de microsatélites (SSR), compatible con MISA, en la línea de comandos o en el navegador.","details":"Sustituto directo de MISA escrito en Rust, con salida idéntica byte a byte en el modo compatible. El modo nativo encuentra SSR imperfectos, diseña primers y comprueba por PCR in silico que cada par amplifique un único producto. Informe HTML, GFF3, BED y TSV; en el navegador, los datos se analizan localmente, sin subirlos.","platforms":["CLI","Navegador"],"tags":["microsatélites","MISA","primers","PCR in silico","WebAssembly"],"extraLabel":"Ejecutar en el navegador"},"q2-periobiome":{"summary":"Plugin de QIIME 2 que calcula complejos de Socransky e índices de disbiosis a partir de datos de 16S rRNA subgingival.","details":"Para cada muestra, informa la abundancia relativa de los complejos de Socransky, el SMDI (49 especies y versión simplificada), el PC2014_moderate y medidas de control de calidad, cada referencia rastreable en la literatura. Validado en 16 conjuntos públicos de 16S, con informe HTML offline y comparación entre grupos.","tags":["microbioma oral","periodontitis","16S rRNA","disbiosis","QIIME 2"]},"academic-peer-review":{"summary":"Panel de revisión por pares asistida por IA para manuscritos científicos, con metarrevisión editorial de severidad calibrada.","details":"Auditoría determinista antes de la revisión (statcheck, citas y retractaciones vía OpenAlex, FAIR, procedencia de IA, contenido oculto, alcance de la revista). Informes en Markdown, CSV, JSON y PDF.","tags":["revisión por pares","integridad científica","OpenAlex","statcheck"]},"congress-abstract-review":{"summary":"Evaluación de resúmenes y resúmenes extendidos de congresos, con verificación de la convocatoria, puntuación por rúbrica y planilla para el comité.","details":"Evaluadores independientes puntúan cada criterio de la rúbrica y el plugin sugiere aprobación o rechazo. Sirve al comité científico y al autor que quiere revisar su resumen antes de enviarlo.","tags":["eventos científicos","rúbrica","convocatoria"]},"whoqol-toolkit":{"summary":"Puntuación según las reglas de la OMS, psicometría y estadística lista para publicar de cuestionarios WHOQOL.","details":"Admite WHOQOL-BREF, OLD, EUROHIS-QOL 8, HIV, SRPB, DIS y WHOQOL-100. Genera tablas APA, figuras y un borrador de métodos y resultados a partir de un paquete de Python probado y determinista.","tags":["calidad de vida","psicometría","WHOQOL-BREF","MCP"]},"HumaninFinder":{"summary":"Localización y anotación por homología de Humanina y SHLP1-6 en mitogenomas, contigs y ensamblajes nucleares.","details":"Localiza cada péptido por su posición en el gen MT-RNR2 con perfiles HMM, distinguiendo copias mitocondriales de NUMTs. Disponible en PyPI, como contenedor Docker y ejecutable en el navegador.","platforms":["CLI","PyPI","Contenedor","Navegador"],"tags":["péptidos mitocondriales","MT-RNR2","HMM","genómica"],"extraLabel":"Ejecutar en el navegador"},"EpiDados":{"summary":"Datos reales del DATASUS para enseñar salud, epidemiología y ciencia de datos.","details":"Estudios de caso interprofesionales (veterinaria, medicina, enfermería, farmacia, odontología) y datasets listos para scikit-learn. Se actualiza cada mes con GitHub Actions y se valida contra TabNet.","platforms":["Sitio","Datasets para IA"],"tags":["DATASUS","Una Sola Salud","epidemiología","machine learning"]},"humaninFlow":{"summary":"Búsqueda de Humanina y SHLP1-6 a gran escala, de un mitogenoma a cohortes enteras y ensamblajes nucleares.","details":"Lleva HumaninFinder a Nextflow DSL2 y Snakemake: valida los FASTA de entrada, paraleliza en una estación de trabajo o un clúster HPC y cruza los péptidos encontrados con los metadatos clínicos y epidemiológicos de las muestras.","tags":["péptidos mitocondriales","MT-RNR2","HPC","genómica poblacional"]}}};</script>
+  <script src="../assets/projects.js?v=95763254"></script>
+  <script src="../assets/app.js?v=29ac534f"></script>
+</body>
+</html>
