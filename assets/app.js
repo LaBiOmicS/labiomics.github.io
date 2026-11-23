@@ -1121,7 +1121,7 @@
   /* ---------------- Rolagem: progresso, topo, seção ativa ---------------- */
   (function scrolling() {
     var bar = $("progress"), topbar = document.querySelector(".topbar");
-    var links = Array.prototype.slice.call(document.querySelectorAll("#nav a"));
+    var links = Array.prototype.slice.call(document.querySelectorAll('#nav a[href^="#"]'));
     var sections = links.map(function (a) { return document.querySelector(a.getAttribute("href")); });
     var ticking = false;
     function update() {
