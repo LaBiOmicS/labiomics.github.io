@@ -98,6 +98,22 @@ window.PROJECTS = [
     license: "MIT",
   },
   {
+    name: "cep-umc-tutor",
+    repo: "LaBiOmicS/cep-umc-tutor",
+    version: "v0.2.0",
+    site: "https://labiomics.github.io/cep-umc-tutor/",
+    category: "ia",
+    status: "beta",
+    summary:
+      "Revisão assistida por IA do protocolo de pesquisa antes do envio ao Comitê de Ética em Pesquisa da UMC (CEP-UMC).",
+    details:
+      "Confere os documentos exigidos (projeto, TCLE, TALE, TAI, cartas) e aponta cada pendência com o requisito e a fonte. Separa as exigências éticas das sugestões de metodologia, estatística e escrita, que o comitê não cobra. Apoia o pesquisador; não emite parecer nem substitui o CEP.",
+    platforms: ["Claude Code", "Antigravity"],
+    tags: ["ética em pesquisa", "Plataforma Brasil", "TCLE", "EQUATOR"],
+    language: "Python",
+    license: "MIT",
+  },
+  {
     name: "HumaninFinder",
     repo: "LaBiOmicS/humaninfinder",
     version: "v1.0.0b5",

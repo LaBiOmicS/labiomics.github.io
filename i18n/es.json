@@ -90,6 +90,11 @@
       "details": "Admite WHOQOL-BREF, OLD, EUROHIS-QOL 8, HIV, SRPB, DIS y WHOQOL-100. Genera tablas APA, figuras y un borrador de métodos y resultados a partir de un paquete de Python probado y determinista.",
       "tags": ["calidad de vida", "psicometría", "WHOQOL-BREF", "MCP"]
     },
+    "cep-umc-tutor": {
+      "summary": "Revisión asistida por IA del protocolo de investigación antes del envío al Comité de Ética en Investigación de la UMC (CEP-UMC).",
+      "details": "Verifica los documentos exigidos (proyecto, consentimiento y asentimiento informados, acuerdos, cartas) y señala cada pendiente con el requisito y la fuente. Separa las exigencias éticas de las sugerencias de metodología, estadística y redacción, que el comité no exige. Apoya al investigador; no emite dictamen ni sustituye al comité.",
+      "tags": ["ética en investigación", "Plataforma Brasil", "consentimiento informado", "EQUATOR"]
+    },
     "HumaninFinder": {
       "summary": "Localización y anotación por homología de Humanina y SHLP1-6 en mitogenomas, contigs y ensamblajes nucleares.",
       "details": "Localiza cada péptido por su posición en el gen MT-RNR2 con perfiles HMM, distinguiendo copias mitocondriales de NUMTs. Disponible en PyPI, como contenedor Docker y ejecutable en el navegador.",
