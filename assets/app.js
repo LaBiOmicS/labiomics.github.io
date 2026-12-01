@@ -336,7 +336,7 @@
   function renderStats() {
     var stats = [
       [t("statLines", "Linhas de pesquisa"), document.querySelectorAll(".rline").length, ""],
-      [t("statTools", "Ferramentas abertas"), projects.length + workflows.length, ""],
+      [t("statTools", "Ferramentas abertas"), projects.length, ""], // o mesmo número do filtro "Todos"; os workflows têm seção própria
       [t("statOpen", "Código aberto"), 100, "%"],
     ];
     $("stats").innerHTML = stats.map(function (s) {
