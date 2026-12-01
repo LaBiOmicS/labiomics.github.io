@@ -110,6 +110,12 @@
       "details": "Checks the required documents (project, informed consent and assent forms, agreements, letters) and flags each issue with the requirement and its source. Keeps ethical requirements apart from suggestions on methodology, statistics and writing, which the committee does not demand. It supports the researcher; it issues no opinion and does not replace the committee.",
       "tags": ["research ethics", "Plataforma Brasil", "informed consent", "EQUATOR"]
     },
+    "veterinary-clinical-trials": {
+      "summary": "AI agent access to the AVMA Veterinary Clinical Trials Registry, with scientometrics of research topics.",
+      "details": "Finds studies that are recruiting by species, disease and location, with inclusion and exclusion criteria, covered costs and the nearest sites. For researchers, it selects and screens a topic's studies against explicit criteria and produces a scientometric report (HTML, DOCX and PDF) compared with the rest of the registry. Every number comes from a dated snapshot with SHA-256; the agent never estimates values. It is not veterinary advice.",
+      "platforms": ["Claude Code", "Antigravity", "MCP", "CLI"],
+      "tags": ["clinical trials", "veterinary medicine", "scientometrics", "AVMA", "MCP"]
+    },
     "HumaninFinder": {
       "summary": "Homology-based location and annotation of Humanin and SHLP1-6 in mitogenomes, contigs and nuclear assemblies.",
       "details": "Locates each peptide by its position in the MT-RNR2 gene with HMM profiles, telling mitochondrial copies apart from NUMTs. Available on PyPI, as a Docker container and as a browser app.",

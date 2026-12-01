@@ -110,6 +110,12 @@
       "details": "Verifica los documentos exigidos (proyecto, consentimiento y asentimiento informados, acuerdos, cartas) y señala cada pendiente con el requisito y la fuente. Separa las exigencias éticas de las sugerencias de metodología, estadística y redacción, que el comité no exige. Apoya al investigador; no emite dictamen ni sustituye al comité.",
       "tags": ["ética en investigación", "Plataforma Brasil", "consentimiento informado", "EQUATOR"]
     },
+    "veterinary-clinical-trials": {
+      "summary": "Acceso de agentes de IA al registro de ensayos clínicos veterinarios de la AVMA, con cienciometría de temas de investigación.",
+      "details": "Busca estudios que están reclutando por especie, enfermedad y lugar, con criterios de inclusión y exclusión, costos cubiertos y los centros más cercanos. Para investigadores, selecciona y criba los estudios de un tema según criterios explícitos y genera un informe cienciométrico (HTML, DOCX y PDF) comparado con el resto del registro. Todo número proviene de un snapshot fechado, con SHA-256; el agente no estima valores. No es asesoramiento veterinario.",
+      "platforms": ["Claude Code", "Antigravity", "MCP", "CLI"],
+      "tags": ["ensayos clínicos", "medicina veterinaria", "cienciometría", "AVMA", "MCP"]
+    },
     "HumaninFinder": {
       "summary": "Localización y anotación por homología de Humanina y SHLP1-6 en mitogenomas, contigs y ensamblajes nucleares.",
       "details": "Localiza cada péptido por su posición en el gen MT-RNR2 con perfiles HMM, distinguiendo copias mitocondriales de NUMTs. Disponible en PyPI, como contenedor Docker y ejecutable en el navegador.",

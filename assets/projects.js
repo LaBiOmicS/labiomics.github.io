@@ -162,6 +162,22 @@ window.PROJECTS = [
     license: "MIT",
   },
   {
+    name: "veterinary-clinical-trials",
+    repo: "LaBiOmicS/veterinary-clinical-trials",
+    version: "v0.1.0",
+    site: "https://labiomics.github.io/veterinary-clinical-trials/",
+    category: "ia",
+    status: "beta",
+    summary:
+      "Acesso de agentes de IA ao registro de ensaios clínicos veterinários da AVMA, com cienciometria de temas de pesquisa.",
+    details:
+      "Busca estudos que estão recrutando por espécie, doença e local, com critérios de inclusão e exclusão, custos cobertos e centros mais próximos. Para pesquisadores, seleciona e faz a triagem dos estudos de um tema contra critérios explícitos e gera um relatório cienciométrico (HTML, DOCX e PDF) comparado com o restante do registro. Todo número vem de um snapshot datado, com SHA-256; o agente não estima valores. Não é aconselhamento veterinário.",
+    platforms: ["Claude Code", "Antigravity", "MCP", "CLI"],
+    tags: ["ensaios clínicos", "medicina veterinária", "cienciometria", "AVMA", "MCP"],
+    language: "Python",
+    license: "MIT",
+  },
+  {
     name: "HumaninFinder",
     repo: "LaBiOmicS/humaninfinder",
     version: "v1.0.0b5",
