@@ -58,6 +58,9 @@
   "projects": {
     "nextSSR": { "summary": "microsatellite (SSR) nom 'ej lugh wInej, MISA rap; ra' tlhegh pagh De'wI' Qorwagh Daq.", "extraLabel": "Qorwagh Daq yIQap" },
     "q2-periobiome": { "summary": "QIIME 2 luch: Ho' bIng 16S rRNA De' lo'taHvIS Socransky ghom disbiosis mI' je SIm." },
+    "q2-eco-processes": { "summary": "QIIME 2 luch: ghom tIn chenmeH wIv, ghoS, Dech je potlh mI' SIm (βNTI/RCbray NST je)." },
+    "q2-consensus-taxonomy": { "summary": "QIIME 2 luch: law' De' pol Daq Segh pong tlhIl 'ej wa' Segh pong boq chenmoH." },
+    "q2-faprotax": { "summary": "QIIME 2 luch: FAPROTAX lo'taHvIS prokaryote ghom Qu' mI' chenmoH." },
     "academic-peer-review": { "summary": "De'wI' Qub QaHbogh QeD ghItlh nuD ghom; DevwI' nuD ghItlh je." },
     "congress-abstract-review": { "summary": "ghom ghItlh nuD: chut wIpab, Hoch chut mI' nob, ghom vaD mI' tetlh." },
     "whoqol-toolkit": { "summary": "WHO chut lo'taHvIS WHOQOL ghelmey mI', mI' boS QeD je." },

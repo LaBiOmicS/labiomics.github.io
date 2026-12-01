@@ -180,12 +180,18 @@ Biotechnological processes, open scientific software and biotech startups take r
 <span>nextSSR: microsatellites (SSRs) and primers across whole genomes</span>
 ## pr5
 <span>q2-periobiome: Socransky complexes and subgingival dysbiosis in QIIME 2</span>
+## pr5b
+<span>q2-consensus-taxonomy: consensus taxonomy across reference databases in QIIME 2</span>
+## pr5c
+<span>q2-faprotax: functional profiles of prokaryotes with FAPROTAX in QIIME 2</span>
 ## pr6
 <span>Mitochondrial phylogenomics of Neotropical fish</span>
 ## pr7
 <span>Gene co-expression networks from RNA-Seq</span>
 ## pr8
 <span>Benchmarking tools and containerized workflows</span>
+## pr8b
+<span>q2-eco-processes: selection, dispersal and drift in microbial community assembly</span>
 ## pr9
 <span>Gut microbiome signatures in Autism Spectrum Disorder</span>
 ## pr10

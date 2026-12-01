@@ -75,6 +75,21 @@
       "details": "For each sample, it reports the relative abundance of the Socransky complexes, the SMDI (49-species and simplified versions), PC2014_moderate and quality-control measures, each reference traceable to the literature. Validated on 16 public 16S datasets, with an offline HTML report and group comparisons.",
       "tags": ["oral microbiome", "periodontitis", "16S rRNA", "dysbiosis", "QIIME 2"]
     },
+    "q2-eco-processes": {
+      "summary": "QIIME 2 plugin that estimates the weight of selection, dispersal and drift in microbial community assembly (βNTI/RCbray and NST).",
+      "details": "Implements the null models of Stegen et al. (βNTI and RCbray), the five-process classification, the phylogenetic signal correlogram and the normalized stochasticity ratio (NST) of Ning et al. Validated against picante, vegan, iCAMP and NST in R, with confidence intervals and equivalence tests; results are reproducible from the seed and independent of the number of workers.",
+      "tags": ["microbial ecology", "community assembly", "null models", "βNTI", "NST", "QIIME 2"]
+    },
+    "q2-consensus-taxonomy": {
+      "summary": "QIIME 2 plugin that combines taxonomic classifications from several reference databases (SILVA, GTDB, Greengenes2, HOMD...) into one consensus taxonomy.",
+      "details": "Votes rank by rank, weighted by classifier confidence, and truncates the lineage at the first rank without consensus (LCA). Harmonizes nomenclature with LPSN and GTDB (Firmicutes → Bacillota, cluster suffixes) and reports disagreement between databases as ambiguity instead of silently discarding it.",
+      "tags": ["taxonomy", "16S rRNA", "consensus", "LCA", "GTDB", "QIIME 2"]
+    },
+    "q2-faprotax": {
+      "summary": "QIIME 2 plugin that builds functional profiles of prokaryotic communities with FAPROTAX.",
+      "details": "A Python implementation of the official collapse_table.py, with FAPROTAX 1.2.12 bundled unmodified: assignments identical to the official code on four real datasets. For each sample, it reports the reads in each functional group, the fraction of reads annotated, and the features and database entries behind each function.",
+      "tags": ["functional profiling", "FAPROTAX", "16S rRNA", "biogeochemical cycles", "QIIME 2"]
+    },
     "academic-peer-review": {
       "summary": "AI-assisted peer review panel for scientific manuscripts, with a calibrated-severity editorial meta-review.",
       "details": "Deterministic audit before the review (statcheck, citations and retractions via OpenAlex, FAIR, AI provenance, hidden content, journal scope). Reports in Markdown, CSV, JSON and PDF.",

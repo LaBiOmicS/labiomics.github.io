@@ -180,12 +180,18 @@ Procesos biotecnológicos, software científico abierto y startups de base biote
 <span>nextSSR: microsatélites (SSR) y primers en genomas completos</span>
 ## pr5
 <span>q2-periobiome: complejos de Socransky y disbiosis subgingival en QIIME 2</span>
+## pr5b
+<span>q2-consensus-taxonomy: taxonomía de consenso entre bases de referencia en QIIME 2</span>
+## pr5c
+<span>q2-faprotax: perfiles funcionales de procariotas con FAPROTAX en QIIME 2</span>
 ## pr6
 <span>Filogenómica mitocondrial de peces neotropicales</span>
 ## pr7
 <span>Redes de coexpresión génica mediante RNA-Seq</span>
 ## pr8
 <span>Benchmarking de herramientas y workflows en contenedores</span>
+## pr8b
+<span>q2-eco-processes: selección, dispersión y deriva en el ensamblaje de comunidades microbianas</span>
 ## pr9
 <span>Firmas del microbioma intestinal en el Trastorno del Espectro Autista</span>
 ## pr10

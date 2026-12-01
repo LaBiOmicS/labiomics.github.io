@@ -181,12 +181,18 @@ yIn mIw, QeD ngoq poS, Suy' jInmol je Qul Qapmey lungeH ghotpu'Daq Suy'Daq je.
 <span>nextSSR: genome naQ Daq microsatellite (SSR) primer je</span>
 ## pr5
 <span>q2-periobiome: Socransky ghom Ho' rop je, QIIME 2 Daq</span>
+## pr5b
+<span>q2-consensus-taxonomy: law' De' pol Segh pong boq, QIIME 2 Daq</span>
+## pr5c
+<span>q2-faprotax: FAPROTAX lo'taHvIS prokaryote Qu', QIIME 2 Daq</span>
 ## pr6
 <span>neotropical ghotI' mitochondria phylogenomics</span>
 ## pr7
 <span>RNA-Seq gene ghomHom</span>
 ## pr8
 <span>luch container workflow je wInuD</span>
+## pr8b
+<span>q2-eco-processes: ghom tIn chenmeH wIv, ghoS, Dech je</span>
 ## pr9
 <span>Autism ghot chor microbiome mIllogh</span>
 ## pr10

@@ -36,7 +36,7 @@ window.PROJECTS = [
   {
     name: "q2-periobiome",
     repo: "LaBiOmicS/q2-periobiome",
-    version: "2026.10.0",
+    version: "2026.12.1",
     site: "https://labiomics.github.io/q2-periobiome/",
     category: "bio",
     status: "beta",
@@ -46,6 +46,54 @@ window.PROJECTS = [
       "Para cada amostra, reporta a abundância relativa dos complexos de Socransky, o SMDI (49 espécies e versão simplificada), o PC2014_moderate e medidas de controle de qualidade, cada referência rastreável à literatura. Validado em 16 conjuntos públicos de 16S, com relatório HTML offline e comparação entre grupos.",
     platforms: ["QIIME 2", "CLI"],
     tags: ["microbioma oral", "periodontite", "16S rRNA", "disbiose", "QIIME 2"],
+    language: "Python",
+    license: "MIT",
+  },
+  {
+    name: "q2-eco-processes",
+    repo: "LaBiOmicS/q2-eco-processes",
+    version: "2026.12.1",
+    site: "https://labiomics.github.io/q2-eco-processes/",
+    category: "bio",
+    status: "beta",
+    summary:
+      "Plugin do QIIME 2 que estima o peso da seleção, da dispersão e da deriva na montagem de comunidades microbianas (βNTI/RCbray e NST).",
+    details:
+      "Implementa os modelos nulos de Stegen et al. (βNTI e RCbray), a classificação em cinco processos, o correlograma de sinal filogenético e a razão de estocasticidade normalizada (NST) de Ning et al. Validado contra picante, vegan, iCAMP e NST em R, com intervalos de confiança e testes de equivalência; resultados reprodutíveis pela semente e independentes do número de processos.",
+    platforms: ["QIIME 2", "CLI"],
+    tags: ["ecologia microbiana", "montagem de comunidades", "modelos nulos", "βNTI", "NST", "QIIME 2"],
+    language: "Python",
+    license: "MIT",
+  },
+  {
+    name: "q2-consensus-taxonomy",
+    repo: "LaBiOmicS/q2-consensus-taxonomy",
+    version: "2026.12.1",
+    site: "https://labiomics.github.io/q2-consensus-taxonomy/",
+    category: "bio",
+    status: "beta",
+    summary:
+      "Plugin do QIIME 2 que combina classificações taxonômicas de vários bancos de referência (SILVA, GTDB, Greengenes2, HOMD...) em uma taxonomia de consenso.",
+    details:
+      "Vota posto a posto, ponderando pela confiança do classificador, e trunca a linhagem no primeiro posto sem consenso (LCA). Harmoniza a nomenclatura com LPSN e GTDB (Firmicutes → Bacillota, sufixos de clusters) e informa a ambiguidade entre bancos em vez de descartá-la silenciosamente.",
+    platforms: ["QIIME 2", "CLI"],
+    tags: ["taxonomia", "16S rRNA", "consenso", "LCA", "GTDB", "QIIME 2"],
+    language: "Python",
+    license: "MIT",
+  },
+  {
+    name: "q2-faprotax",
+    repo: "LaBiOmicS/q2-faprotax",
+    version: "2026.12.1",
+    site: "https://labiomics.github.io/q2-faprotax/",
+    category: "bio",
+    status: "beta",
+    summary:
+      "Plugin do QIIME 2 que gera perfis funcionais de comunidades procarióticas com o FAPROTAX.",
+    details:
+      "Implementação em Python do collapse_table.py oficial, com o FAPROTAX 1.2.12 incluído sem modificações: atribuições idênticas às do código oficial em quatro conjuntos reais. Para cada amostra, informa as leituras em cada grupo funcional, a fração de leituras anotadas e as features e entradas do banco por trás de cada função.",
+    platforms: ["QIIME 2", "CLI"],
+    tags: ["perfil funcional", "FAPROTAX", "16S rRNA", "ciclos biogeoquímicos", "QIIME 2"],
     language: "Python",
     license: "MIT",
   },

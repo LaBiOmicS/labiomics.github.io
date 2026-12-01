@@ -75,6 +75,21 @@
       "details": "Para cada muestra, informa la abundancia relativa de los complejos de Socransky, el SMDI (49 especies y versión simplificada), el PC2014_moderate y medidas de control de calidad, cada referencia rastreable en la literatura. Validado en 16 conjuntos públicos de 16S, con informe HTML offline y comparación entre grupos.",
       "tags": ["microbioma oral", "periodontitis", "16S rRNA", "disbiosis", "QIIME 2"]
     },
+    "q2-eco-processes": {
+      "summary": "Plugin de QIIME 2 que estima el peso de la selección, la dispersión y la deriva en el ensamblaje de comunidades microbianas (βNTI/RCbray y NST).",
+      "details": "Implementa los modelos nulos de Stegen et al. (βNTI y RCbray), la clasificación en cinco procesos, el correlograma de señal filogenética y la razón de estocasticidad normalizada (NST) de Ning et al. Validado frente a picante, vegan, iCAMP y NST en R, con intervalos de confianza y pruebas de equivalencia; resultados reproducibles a partir de la semilla e independientes del número de procesos.",
+      "tags": ["ecología microbiana", "ensamblaje de comunidades", "modelos nulos", "βNTI", "NST", "QIIME 2"]
+    },
+    "q2-consensus-taxonomy": {
+      "summary": "Plugin de QIIME 2 que combina clasificaciones taxonómicas de varias bases de referencia (SILVA, GTDB, Greengenes2, HOMD...) en una taxonomía de consenso.",
+      "details": "Vota rango por rango, ponderando por la confianza del clasificador, y trunca el linaje en el primer rango sin consenso (LCA). Armoniza la nomenclatura con LPSN y GTDB (Firmicutes → Bacillota, sufijos de clústeres) e informa el desacuerdo entre bases como ambigüedad en lugar de descartarlo en silencio.",
+      "tags": ["taxonomía", "16S rRNA", "consenso", "LCA", "GTDB", "QIIME 2"]
+    },
+    "q2-faprotax": {
+      "summary": "Plugin de QIIME 2 que genera perfiles funcionales de comunidades procariotas con FAPROTAX.",
+      "details": "Implementación en Python del collapse_table.py oficial, con FAPROTAX 1.2.12 incluido sin modificaciones: asignaciones idénticas a las del código oficial en cuatro conjuntos reales. Para cada muestra, informa las lecturas en cada grupo funcional, la fracción de lecturas anotadas y las features y entradas de la base detrás de cada función.",
+      "tags": ["perfil funcional", "FAPROTAX", "16S rRNA", "ciclos biogeoquímicos", "QIIME 2"]
+    },
     "academic-peer-review": {
       "summary": "Panel de revisión por pares asistida por IA para manuscritos científicos, con metarrevisión editorial de severidad calibrada.",
       "details": "Auditoría determinista antes de la revisión (statcheck, citas y retractaciones vía OpenAlex, FAIR, procedencia de IA, contenido oculto, alcance de la revista). Informes en Markdown, CSV, JSON y PDF.",
