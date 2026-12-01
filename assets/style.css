@@ -134,7 +134,10 @@ p, li, dd { text-wrap: pretty; }
 @media (min-width: 1200px) { .logo { height: 100px; } }
 @media (max-width: 1040px) { .logo { height: 64px; } }
 @media (max-width: 520px) { .logo { height: 64px; } }
-@media (max-width: 360px) { .logo { height: 52px; } }
+/* Logo menor em celulares: com 64px (216px de largura) o botão Menu passava da borda em telas de 390px. */
+@media (max-width: 420px) { .logo { height: 52px; } }
+@media (max-width: 340px) { .logo { height: 44px; } }
+@media (max-width: 320px) { .logo { height: 38px; } }
 /* Menu sanduíche em todos os tamanhos de tela. */
 .topbar nav a {
   position: relative; display: block; color: var(--muted); text-decoration: none; font-size: 16px; font-weight: 500;
