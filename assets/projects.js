@@ -178,6 +178,22 @@ window.PROJECTS = [
     license: "MIT",
   },
   {
+    name: "metodologia-cientifica",
+    repo: "LaBiOmicS/metodologia-cientifica",
+    version: "v0.2.3",
+    site: "https://labiomics.github.io/metodologia-cientifica/",
+    category: "ia",
+    status: "beta",
+    summary:
+      "Especialista em metodologia científica assistido por IA, que conduz o projeto de pesquisa do tema ao plano congelado.",
+    details:
+      "Conduz problema, pergunta, objetivos, hipóteses, variáveis, desenho do estudo, cálculo amostral, plano de análise, ética (CEP, TCLE, LGPD) e pré-registro (OSF, PROSPERO, ReBEC). A cada fase, um programa confere a matriz de amarração, e o plano aprovado é congelado com hash, com desvios registrados. Para alunos de graduação e pós, orientadores e pesquisadores; não decide o método nem substitui o orientador.",
+    platforms: ["Claude Code", "Antigravity"],
+    tags: ["metodologia científica", "matriz de amarração", "cálculo amostral", "pré-registro"],
+    language: "Python",
+    license: "MIT",
+  },
+  {
     name: "HumaninFinder",
     repo: "LaBiOmicS/humaninfinder",
     version: "v1.0.0b5",

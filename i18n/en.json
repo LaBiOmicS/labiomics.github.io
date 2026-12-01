@@ -116,6 +116,20 @@
       "platforms": ["Claude Code", "Antigravity", "MCP", "CLI"],
       "tags": ["clinical trials", "veterinary medicine", "scientometrics", "AVMA", "MCP"]
     },
+    "metodologia-cientifica": {
+      "summary": "AI-assisted scientific methodology specialist that takes a research project from the topic to the frozen plan.",
+      "details": "Guides the problem, question, objectives, hypotheses, variables, study design, sample size, analysis plan, ethics (Brazilian ethics committees, informed consent, LGPD) and pre-registration (OSF, PROSPERO, ReBEC). At every phase a program checks the alignment matrix, and the approved plan is frozen with a hash, with deviations logged. For undergraduate and graduate students, supervisors and researchers; it does not decide the method or replace the supervisor.",
+      "platforms": [
+            "Claude Code",
+            "Antigravity"
+      ],
+      "tags": [
+            "research methodology",
+            "alignment matrix",
+            "sample size",
+            "pre-registration"
+      ]
+    },
     "HumaninFinder": {
       "summary": "Homology-based location and annotation of Humanin and SHLP1-6 in mitogenomes, contigs and nuclear assemblies.",
       "details": "Locates each peptide by its position in the MT-RNR2 gene with HMM profiles, telling mitochondrial copies apart from NUMTs. Available on PyPI, as a Docker container and as a browser app.",

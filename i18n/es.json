@@ -116,6 +116,20 @@
       "platforms": ["Claude Code", "Antigravity", "MCP", "CLI"],
       "tags": ["ensayos clínicos", "medicina veterinaria", "cienciometría", "AVMA", "MCP"]
     },
+    "metodologia-cientifica": {
+      "summary": "Especialista en metodología científica asistido por IA, que lleva el proyecto de investigación del tema al plan congelado.",
+      "details": "Conduce el problema, la pregunta, los objetivos, las hipótesis, las variables, el diseño del estudio, el cálculo de muestra, el plan de análisis, la ética (comités de ética brasileños, consentimiento informado, LGPD) y el prerregistro (OSF, PROSPERO, ReBEC). En cada fase, un programa verifica la matriz de congruencia, y el plan aprobado se congela con hash, con los desvíos registrados. Para estudiantes de grado y posgrado, directores e investigadores; no decide el método ni sustituye al director.",
+      "platforms": [
+            "Claude Code",
+            "Antigravity"
+      ],
+      "tags": [
+            "metodología científica",
+            "matriz de congruencia",
+            "cálculo de muestra",
+            "prerregistro"
+      ]
+    },
     "HumaninFinder": {
       "summary": "Localización y anotación por homología de Humanina y SHLP1-6 en mitogenomas, contigs y ensamblajes nucleares.",
       "details": "Localiza cada péptido por su posición en el gen MT-RNR2 con perfiles HMM, distinguiendo copias mitocondriales de NUMTs. Disponible en PyPI, como contenedor Docker y ejecutable en el navegador.",
