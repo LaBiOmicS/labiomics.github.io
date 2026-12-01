@@ -737,14 +737,15 @@ p, li, dd { text-wrap: pretty; }
 }
 .dh-seq span {
   display: grid; place-items: center; aspect-ratio: 1; border-radius: 5px;
-  color: var(--c, #8a7fa3); background: color-mix(in srgb, var(--c, #8a7fa3) 10%, transparent);
+  color: var(--c, #8a7fa3); background: rgb(255 255 255 / .04); background: color-mix(in srgb, var(--c, #8a7fa3) 10%, transparent);
   opacity: .5; transition: background-color .5s, color .5s, opacity .5s, transform .5s var(--ease);
 }
 .dh-seq .k-hyd { --c: #8f96ff; } .dh-seq .k-pol { --c: #4fd6a0; } .dh-seq .k-pos { --c: #f47fb8; }
 .dh-seq .k-neg { --c: #ffb066; } .dh-seq .k-spc { --c: #e47cf5; }
 .dh-seq span.name { opacity: 1; color: #170a2e; background: #b18cff; box-shadow: 0 0 14px rgb(177 140 255 / .55); }
 .dh-seq span.name.pyl { background: #ffb066; box-shadow: 0 0 14px rgb(255 176 102 / .6); }
-.dh-seq span.mut { opacity: 1; transform: scale(1.18); background: color-mix(in srgb, var(--c) 35%, transparent); }
+.dh-seq span.mut { opacity: 1; transform: scale(1.18); background: rgb(255 255 255 / .14); background: color-mix(in srgb, var(--c) 35%, transparent); }
+@media (prefers-reduced-motion: reduce) { .dh-seq span { transition: background-color .5s, color .5s, opacity .5s; } .dh-seq span.mut { transform: none; } }
 .dh-portrait figcaption { max-width: 34ch; margin: 0 auto; text-align: center; font-size: 13px; color: var(--muted); }
 .dh-portrait figcaption b { color: #c2410c; font-family: "IBM Plex Mono", monospace; }
 :root[data-theme="dark"] .dh-portrait figcaption b { color: #ffb066; }

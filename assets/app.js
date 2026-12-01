@@ -1622,8 +1622,8 @@
         cells.push(el);
       }
     }
-    if (reduce || !("IntersectionObserver" in window)) return;
-    var timer = 0;
+    // Com "reduzir movimento" as mutações continuam, mais lentas e só como troca de cor (o CSS tira o zoom).
+    var timer = 0, every = reduce ? 1400 : 650;
     function mutate() {
       var el = free[(Math.random() * free.length) | 0], ch;
       do { ch = rnd(); } while (ch === el.textContent);
@@ -1631,9 +1631,10 @@
       el.classList.add("mut");
       setTimeout(function () { el.classList.remove("mut"); }, 900);
     }
+    if (!("IntersectionObserver" in window)) { timer = setInterval(mutate, every); return; }
     new IntersectionObserver(function (es) {
       clearInterval(timer);
-      if (es[0].isIntersecting) timer = setInterval(mutate, 650);
+      if (es[0].isIntersecting) timer = setInterval(mutate, every);
     }).observe(box);
   })();
 
